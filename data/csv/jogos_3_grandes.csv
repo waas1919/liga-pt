@@ -1,0 +1,2590 @@
+season,date,team,opponent,venue,gf,ga,result,team_round
+2000/01,2000-08-19,Benfica,Porto,Fora,0,2,D,1
+2000/01,2000-08-19,Porto,Benfica,Casa,2,0,V,1
+2000/01,2000-08-20,Sporting,Farense,Casa,1,0,V,1
+2000/01,2000-08-26,Sporting,Vitória SC,Fora,4,1,V,2
+2000/01,2000-08-27,Benfica,Beira-Mar,Casa,4,1,V,2
+2000/01,2000-08-27,Porto,Belenenses,Fora,0,2,D,2
+2000/01,2000-09-08,Sporting,Braga,Fora,2,3,D,3
+2000/01,2000-09-09,Benfica,União de Leiria,Fora,1,1,E,3
+2000/01,2000-09-09,Porto,Paços de Ferreira,Casa,2,1,V,3
+2000/01,2000-09-16,Sporting,Alverca,Casa,1,1,E,4
+2000/01,2000-09-18,Benfica,Estrela da Amadora,Casa,2,1,V,4
+2000/01,2000-09-18,Porto,Campomaiorense,Fora,5,0,V,4
+2000/01,2000-09-23,Benfica,Boavista,Fora,0,1,D,5
+2000/01,2000-09-23,Sporting,Gil Vicente,Fora,2,0,V,5
+2000/01,2000-09-24,Porto,Marítimo,Casa,1,0,V,5
+2000/01,2000-10-01,Sporting,Salgueiros,Casa,2,0,V,6
+2000/01,2000-10-02,Benfica,Braga,Casa,2,2,E,6
+2000/01,2000-10-02,Porto,Farense,Fora,3,1,V,6
+2000/01,2000-10-14,Sporting,Aves,Fora,4,3,V,7
+2000/01,2000-10-15,Benfica,Belenenses,Casa,1,0,V,7
+2000/01,2000-10-15,Porto,Vitória SC,Casa,2,0,V,7
+2000/01,2000-10-21,Benfica,Paços de Ferreira,Fora,0,0,E,8
+2000/01,2000-10-21,Porto,Sporting,Fora,1,0,V,8
+2000/01,2000-10-21,Sporting,Porto,Casa,0,1,D,8
+2000/01,2000-10-29,Benfica,Campomaiorense,Casa,2,0,V,9
+2000/01,2000-10-29,Sporting,Beira-Mar,Fora,1,0,V,9
+2000/01,2000-10-30,Porto,Alverca,Casa,6,0,V,9
+2000/01,2000-11-03,Sporting,União de Leiria,Casa,4,0,V,10
+2000/01,2000-11-04,Porto,Gil Vicente,Fora,2,2,E,10
+2000/01,2000-11-05,Benfica,Marítimo,Fora,0,3,D,10
+2000/01,2000-11-11,Sporting,Estrela da Amadora,Fora,2,1,V,11
+2000/01,2000-11-12,Benfica,Farense,Casa,2,1,V,11
+2000/01,2000-11-13,Porto,Salgueiros,Casa,5,1,V,11
+2000/01,2000-11-18,Benfica,Vitória SC,Fora,4,0,V,12
+2000/01,2000-11-19,Porto,Aves,Fora,1,0,V,12
+2000/01,2000-11-19,Sporting,Boavista,Casa,0,0,E,12
+2000/01,2000-12-02,Porto,Braga,Fora,1,2,D,13
+2000/01,2000-12-03,Benfica,Sporting,Casa,3,0,V,13
+2000/01,2000-12-03,Sporting,Benfica,Fora,0,3,D,13
+2000/01,2000-12-09,Sporting,Belenenses,Casa,2,1,V,14
+2000/01,2000-12-10,Benfica,Alverca,Fora,1,2,D,14
+2000/01,2000-12-11,Porto,Beira-Mar,Casa,2,0,V,14
+2000/01,2000-12-16,Porto,União de Leiria,Fora,1,3,D,15
+2000/01,2000-12-17,Benfica,Gil Vicente,Casa,0,0,E,15
+2000/01,2000-12-17,Sporting,Paços de Ferreira,Fora,0,0,E,15
+2000/01,2001-01-06,Porto,Estrela da Amadora,Casa,2,1,V,16
+2000/01,2001-01-06,Sporting,Campomaiorense,Casa,2,1,V,16
+2000/01,2001-01-07,Benfica,Salgueiros,Fora,2,1,V,16
+2000/01,2001-01-12,Sporting,Marítimo,Fora,2,0,V,17
+2000/01,2001-01-13,Benfica,Aves,Casa,5,1,V,17
+2000/01,2001-01-13,Porto,Boavista,Fora,0,1,D,17
+2000/01,2001-01-21,Benfica,Porto,Casa,2,1,V,18
+2000/01,2001-01-21,Porto,Benfica,Fora,1,2,D,18
+2000/01,2001-01-21,Sporting,Farense,Fora,1,2,D,18
+2000/01,2001-01-27,Porto,Belenenses,Casa,0,0,E,19
+2000/01,2001-01-27,Sporting,Vitória SC,Casa,3,1,V,19
+2000/01,2001-01-28,Benfica,Beira-Mar,Fora,3,1,V,19
+2000/01,2001-02-04,Benfica,União de Leiria,Casa,3,2,V,20
+2000/01,2001-02-04,Sporting,Braga,Casa,1,2,D,20
+2000/01,2001-02-05,Porto,Paços de Ferreira,Fora,0,1,D,20
+2000/01,2001-02-16,Benfica,Estrela da Amadora,Fora,2,1,V,21
+2000/01,2001-02-17,Sporting,Alverca,Fora,1,3,D,21
+2000/01,2001-02-18,Porto,Campomaiorense,Casa,3,1,V,21
+2000/01,2001-02-24,Sporting,Gil Vicente,Casa,3,1,V,22
+2000/01,2001-02-25,Benfica,Boavista,Casa,0,0,E,22
+2000/01,2001-03-03,Sporting,Salgueiros,Fora,5,2,V,23
+2000/01,2001-03-04,Benfica,Braga,Fora,1,3,D,23
+2000/01,2001-03-04,Porto,Farense,Casa,2,0,V,22
+2000/01,2001-03-10,Benfica,Belenenses,Fora,0,1,D,24
+2000/01,2001-03-11,Sporting,Aves,Casa,2,0,V,24
+2000/01,2001-03-12,Porto,Vitória SC,Fora,2,2,E,23
+2000/01,2001-03-18,Benfica,Paços de Ferreira,Casa,2,3,D,25
+2000/01,2001-03-19,Porto,Sporting,Casa,2,2,E,24
+2000/01,2001-03-19,Sporting,Porto,Fora,2,2,E,25
+2000/01,2001-03-31,Benfica,Campomaiorense,Fora,1,1,E,26
+2000/01,2001-04-01,Porto,Alverca,Fora,3,1,V,25
+2000/01,2001-04-02,Sporting,Beira-Mar,Casa,2,1,V,26
+2000/01,2001-04-07,Sporting,União de Leiria,Fora,0,2,D,27
+2000/01,2001-04-08,Benfica,Marítimo,Casa,3,0,V,27
+2000/01,2001-04-09,Porto,Gil Vicente,Casa,2,0,V,26
+2000/01,2001-04-13,Benfica,Farense,Fora,2,2,E,28
+2000/01,2001-04-14,Porto,Salgueiros,Fora,1,0,V,27
+2000/01,2001-04-14,Sporting,Estrela da Amadora,Casa,1,0,V,28
+2000/01,2001-04-18,Porto,Marítimo,Fora,1,0,V,28
+2000/01,2001-04-21,Sporting,Boavista,Fora,0,1,D,29
+2000/01,2001-04-22,Benfica,Vitória SC,Casa,1,0,V,29
+2000/01,2001-04-22,Porto,Aves,Casa,4,0,V,29
+2000/01,2001-04-29,Benfica,Sporting,Fora,0,3,D,30
+2000/01,2001-04-29,Porto,Braga,Casa,3,2,V,30
+2000/01,2001-04-29,Sporting,Benfica,Casa,3,0,V,30
+2000/01,2001-05-04,Benfica,Alverca,Casa,0,2,D,31
+2000/01,2001-05-06,Porto,Beira-Mar,Fora,3,0,V,31
+2000/01,2001-05-06,Sporting,Belenenses,Fora,1,1,E,31
+2000/01,2001-05-11,Sporting,Paços de Ferreira,Casa,1,3,D,32
+2000/01,2001-05-12,Porto,União de Leiria,Casa,3,0,V,32
+2000/01,2001-05-13,Benfica,Gil Vicente,Fora,0,3,D,32
+2000/01,2001-05-20,Benfica,Salgueiros,Casa,1,1,E,33
+2000/01,2001-05-20,Sporting,Campomaiorense,Fora,0,1,D,33
+2000/01,2001-05-21,Porto,Estrela da Amadora,Fora,3,2,V,33
+2000/01,2001-05-27,Benfica,Aves,Fora,4,4,E,34
+2000/01,2001-05-27,Porto,Boavista,Casa,4,0,V,34
+2000/01,2001-05-27,Sporting,Marítimo,Casa,1,0,V,34
+2001/02,2001-08-11,Benfica,Varzim,Fora,2,2,E,1
+2001/02,2001-08-12,Porto,Sporting,Fora,0,1,D,1
+2001/02,2001-08-12,Sporting,Porto,Casa,1,0,V,1
+2001/02,2001-08-18,Sporting,Belenenses,Fora,0,3,D,2
+2001/02,2001-08-19,Benfica,Salgueiros,Casa,2,0,V,2
+2001/02,2001-08-19,Porto,Boavista,Casa,4,1,V,2
+2001/02,2001-08-25,Benfica,Vitória FC,Casa,3,2,V,3
+2001/02,2001-08-25,Sporting,Alverca,Casa,0,1,D,3
+2001/02,2001-08-27,Porto,Marítimo,Fora,3,1,V,3
+2001/02,2001-09-08,Sporting,União de Leiria,Fora,1,1,E,4
+2001/02,2001-09-09,Benfica,Beira-Mar,Fora,3,3,E,4
+2001/02,2001-09-09,Porto,Varzim,Casa,3,0,V,4
+2001/02,2001-09-15,Benfica,Porto,Casa,0,0,E,5
+2001/02,2001-09-15,Porto,Benfica,Fora,0,0,E,5
+2001/02,2001-09-16,Sporting,Gil Vicente,Casa,3,1,V,5
+2001/02,2001-09-22,Porto,Vitória FC,Casa,3,0,V,6
+2001/02,2001-09-23,Benfica,Belenenses,Fora,1,1,E,6
+2001/02,2001-09-23,Sporting,Farense,Fora,3,1,V,6
+2001/02,2001-09-29,Porto,Beira-Mar,Fora,0,2,D,7
+2001/02,2001-09-30,Benfica,Alverca,Casa,3,2,V,7
+2001/02,2001-10-01,Sporting,Vitória SC,Casa,5,0,V,7
+2001/02,2001-10-13,Benfica,União de Leiria,Fora,1,1,E,8
+2001/02,2001-10-13,Porto,Salgueiros,Casa,3,0,V,8
+2001/02,2001-10-13,Sporting,Braga,Fora,1,2,D,8
+2001/02,2001-10-20,Benfica,Gil Vicente,Casa,2,0,V,9
+2001/02,2001-10-20,Porto,Belenenses,Casa,1,2,D,9
+2001/02,2001-10-22,Sporting,Santa Clara,Casa,0,0,E,9
+2001/02,2001-10-26,Benfica,Farense,Fora,2,0,V,10
+2001/02,2001-10-27,Sporting,Paços de Ferreira,Fora,6,0,V,10
+2001/02,2001-10-28,Porto,Alverca,Fora,1,0,V,10
+2001/02,2001-11-03,Benfica,Vitória SC,Casa,0,0,E,11
+2001/02,2001-11-04,Porto,União de Leiria,Casa,2,1,V,11
+2001/02,2001-11-05,Sporting,Salgueiros,Fora,5,1,V,11
+2001/02,2001-11-24,Benfica,Braga,Fora,1,0,V,12
+2001/02,2001-11-25,Porto,Gil Vicente,Fora,5,2,V,12
+2001/02,2001-11-26,Sporting,Boavista,Casa,2,0,V,12
+2001/02,2001-11-30,Porto,Farense,Casa,2,0,V,13
+2001/02,2001-12-01,Sporting,Marítimo,Fora,2,0,V,13
+2001/02,2001-12-02,Benfica,Santa Clara,Casa,2,1,V,13
+2001/02,2001-12-08,Benfica,Paços de Ferreira,Fora,1,2,D,14
+2001/02,2001-12-08,Porto,Vitória SC,Fora,0,2,D,14
+2001/02,2001-12-09,Sporting,Varzim,Casa,4,0,V,14
+2001/02,2001-12-15,Benfica,Sporting,Casa,2,2,E,15
+2001/02,2001-12-15,Porto,Braga,Casa,0,0,E,15
+2001/02,2001-12-15,Sporting,Benfica,Fora,2,2,E,15
+2001/02,2001-12-22,Porto,Santa Clara,Fora,1,2,D,16
+2001/02,2001-12-22,Sporting,Vitória FC,Casa,1,0,V,16
+2001/02,2001-12-23,Benfica,Boavista,Fora,0,1,D,16
+2001/02,2002-01-05,Benfica,Marítimo,Casa,1,1,E,17
+2001/02,2002-01-05,Sporting,Beira-Mar,Fora,2,1,V,17
+2001/02,2002-01-06,Porto,Paços de Ferreira,Casa,1,0,V,17
+2001/02,2002-01-12,Benfica,Varzim,Casa,3,2,V,18
+2001/02,2002-01-12,Porto,Sporting,Casa,2,2,E,18
+2001/02,2002-01-12,Sporting,Porto,Fora,2,2,E,18
+2001/02,2002-01-19,Benfica,Salgueiros,Fora,4,1,V,19
+2001/02,2002-01-20,Porto,Boavista,Fora,0,2,D,19
+2001/02,2002-01-20,Sporting,Belenenses,Casa,2,0,V,19
+2001/02,2002-01-26,Porto,Marítimo,Casa,2,1,V,20
+2001/02,2002-01-26,Sporting,Alverca,Fora,3,1,V,20
+2001/02,2002-01-27,Benfica,Vitória FC,Fora,1,1,E,20
+2001/02,2002-02-02,Sporting,União de Leiria,Casa,4,1,V,21
+2001/02,2002-02-03,Benfica,Beira-Mar,Casa,4,1,V,21
+2001/02,2002-02-03,Porto,Varzim,Fora,1,0,V,21
+2001/02,2002-02-10,Benfica,Porto,Fora,2,3,D,22
+2001/02,2002-02-10,Porto,Benfica,Casa,3,2,V,22
+2001/02,2002-02-10,Sporting,Gil Vicente,Fora,1,1,E,22
+2001/02,2002-02-16,Porto,Vitória FC,Fora,4,1,V,23
+2001/02,2002-02-17,Benfica,Belenenses,Casa,2,1,V,23
+2001/02,2002-02-17,Sporting,Farense,Casa,1,0,V,23
+2001/02,2002-02-22,Sporting,Vitória SC,Fora,1,0,V,24
+2001/02,2002-02-23,Porto,Beira-Mar,Casa,2,3,D,24
+2001/02,2002-02-24,Benfica,Alverca,Fora,3,1,V,24
+2001/02,2002-03-02,Benfica,União de Leiria,Casa,0,2,D,25
+2001/02,2002-03-02,Sporting,Braga,Casa,2,2,E,25
+2001/02,2002-03-03,Porto,Salgueiros,Fora,3,0,V,25
+2001/02,2002-03-08,Porto,Belenenses,Fora,0,3,D,26
+2001/02,2002-03-09,Benfica,Gil Vicente,Fora,2,0,V,26
+2001/02,2002-03-10,Sporting,Santa Clara,Fora,3,0,V,26
+2001/02,2002-03-16,Porto,Alverca,Casa,0,0,E,27
+2001/02,2002-03-16,Sporting,Paços de Ferreira,Casa,3,0,V,27
+2001/02,2002-03-18,Benfica,Farense,Casa,5,0,V,27
+2001/02,2002-03-23,Benfica,Vitória SC,Fora,4,1,V,28
+2001/02,2002-03-23,Sporting,Salgueiros,Casa,2,0,V,28
+2001/02,2002-03-24,Porto,União de Leiria,Fora,1,1,E,28
+2001/02,2002-03-30,Benfica,Braga,Casa,1,1,E,29
+2001/02,2002-03-30,Porto,Gil Vicente,Casa,2,1,V,29
+2001/02,2002-03-30,Sporting,Boavista,Fora,0,0,E,29
+2001/02,2002-04-06,Benfica,Santa Clara,Fora,0,0,E,30
+2001/02,2002-04-06,Porto,Farense,Fora,3,0,V,30
+2001/02,2002-04-07,Sporting,Marítimo,Casa,4,0,V,30
+2001/02,2002-04-13,Porto,Vitória SC,Casa,3,0,V,31
+2001/02,2002-04-13,Sporting,Varzim,Fora,3,1,V,31
+2001/02,2002-04-14,Benfica,Paços de Ferreira,Casa,4,0,V,31
+2001/02,2002-04-20,Porto,Braga,Fora,4,0,V,32
+2001/02,2002-04-21,Benfica,Sporting,Fora,1,1,E,32
+2001/02,2002-04-21,Sporting,Benfica,Casa,1,1,E,32
+2001/02,2002-04-27,Porto,Santa Clara,Casa,5,3,V,33
+2001/02,2002-04-27,Sporting,Vitória FC,Fora,2,2,E,33
+2001/02,2002-04-28,Benfica,Boavista,Casa,2,1,V,33
+2001/02,2002-05-05,Benfica,Marítimo,Fora,2,3,D,34
+2001/02,2002-05-05,Porto,Paços de Ferreira,Fora,2,1,V,34
+2001/02,2002-05-05,Sporting,Beira-Mar,Casa,2,1,V,34
+2002/03,2002-08-23,Sporting,Académica,Fora,2,0,V,1
+2002/03,2002-08-24,Benfica,Marítimo,Casa,3,0,V,1
+2002/03,2002-08-25,Porto,Belenenses,Casa,2,2,E,1
+2002/03,2002-08-31,Benfica,Beira-Mar,Fora,2,0,V,2
+2002/03,2002-09-01,Sporting,Santa Clara,Casa,2,1,V,2
+2002/03,2002-09-02,Porto,Boavista,Fora,1,0,V,2
+2002/03,2002-09-14,Benfica,Moreirense,Fora,3,2,V,3
+2002/03,2002-09-14,Sporting,Paços de Ferreira,Fora,0,4,D,3
+2002/03,2002-09-15,Porto,Gil Vicente,Casa,3,1,V,3
+2002/03,2002-09-21,Benfica,União de Leiria,Casa,3,1,V,4
+2002/03,2002-09-23,Porto,Vitória SC,Fora,2,0,V,4
+2002/03,2002-09-23,Sporting,Varzim,Casa,0,0,E,4
+2002/03,2002-09-28,Benfica,Nacional,Fora,0,1,D,5
+2002/03,2002-09-28,Porto,Marítimo,Casa,1,0,V,5
+2002/03,2002-09-29,Sporting,Braga,Fora,2,4,D,5
+2002/03,2002-10-05,Benfica,Vitória FC,Casa,1,1,E,6
+2002/03,2002-10-07,Porto,Beira-Mar,Fora,1,1,E,6
+2002/03,2002-10-07,Sporting,Moreirense,Casa,3,0,V,6
+2002/03,2002-10-20,Benfica,Porto,Fora,1,2,D,7
+2002/03,2002-10-20,Porto,Benfica,Casa,2,1,V,7
+2002/03,2002-10-20,Sporting,Belenenses,Casa,2,0,V,7
+2002/03,2002-10-26,Benfica,Académica,Casa,1,1,E,8
+2002/03,2002-10-26,Porto,União de Leiria,Fora,2,2,E,8
+2002/03,2002-10-26,Sporting,Boavista,Fora,2,1,V,8
+2002/03,2002-11-02,Sporting,Gil Vicente,Casa,0,3,D,9
+2002/03,2002-11-03,Benfica,Santa Clara,Fora,2,1,V,9
+2002/03,2002-11-04,Porto,Nacional,Casa,5,2,V,9
+2002/03,2002-11-08,Sporting,Vitória SC,Fora,3,1,V,10
+2002/03,2002-11-09,Porto,Vitória FC,Fora,1,0,V,10
+2002/03,2002-11-10,Benfica,Paços de Ferreira,Casa,7,0,V,10
+2002/03,2002-11-15,Sporting,Marítimo,Casa,2,0,V,11
+2002/03,2002-11-16,Benfica,Varzim,Fora,1,2,D,11
+2002/03,2002-11-18,Porto,Moreirense,Fora,1,0,V,11
+2002/03,2002-11-30,Benfica,Braga,Casa,3,0,V,12
+2002/03,2002-11-30,Sporting,Beira-Mar,Fora,3,1,V,12
+2002/03,2002-12-02,Porto,Académica,Casa,4,1,V,12
+2002/03,2002-12-04,Benfica,Gil Vicente,Casa,3,1,V,13
+2002/03,2002-12-07,Benfica,Sporting,Fora,2,0,V,14
+2002/03,2002-12-07,Sporting,Benfica,Casa,0,2,D,13
+2002/03,2002-12-08,Porto,Santa Clara,Fora,3,1,V,13
+2002/03,2002-12-14,Benfica,Belenenses,Casa,1,0,V,15
+2002/03,2002-12-14,Sporting,União de Leiria,Fora,2,3,D,14
+2002/03,2002-12-16,Porto,Paços de Ferreira,Casa,2,1,V,14
+2002/03,2002-12-21,Benfica,Boavista,Fora,0,0,E,16
+2002/03,2002-12-22,Porto,Varzim,Fora,2,0,V,15
+2002/03,2002-12-22,Sporting,Nacional,Casa,2,0,V,15
+2002/03,2003-01-04,Sporting,Vitória FC,Fora,2,1,V,16
+2002/03,2003-01-05,Porto,Braga,Casa,3,0,V,16
+2002/03,2003-01-11,Benfica,Vitória SC,Fora,1,1,E,17
+2002/03,2003-01-11,Porto,Sporting,Fora,1,0,V,17
+2002/03,2003-01-11,Sporting,Porto,Casa,0,1,D,17
+2002/03,2003-01-18,Benfica,Marítimo,Fora,2,1,V,18
+2002/03,2003-01-19,Porto,Belenenses,Fora,3,1,V,18
+2002/03,2003-01-25,Porto,Boavista,Casa,1,0,V,19
+2002/03,2003-01-25,Sporting,Santa Clara,Fora,1,0,V,18
+2002/03,2003-01-26,Benfica,Beira-Mar,Casa,1,0,V,19
+2002/03,2003-02-02,Porto,Gil Vicente,Fora,5,3,V,20
+2002/03,2003-02-02,Sporting,Paços de Ferreira,Casa,4,0,V,19
+2002/03,2003-02-03,Benfica,Moreirense,Casa,1,1,E,20
+2002/03,2003-02-05,Sporting,Académica,Casa,1,0,V,20
+2002/03,2003-02-08,Benfica,União de Leiria,Fora,3,0,V,21
+2002/03,2003-02-08,Sporting,Varzim,Fora,1,1,E,21
+2002/03,2003-02-09,Porto,Vitória SC,Casa,2,1,V,21
+2002/03,2003-02-15,Porto,Marítimo,Fora,1,2,D,22
+2002/03,2003-02-16,Benfica,Nacional,Casa,2,0,V,22
+2002/03,2003-02-16,Sporting,Braga,Casa,2,0,V,22
+2002/03,2003-02-22,Benfica,Vitória FC,Fora,6,2,V,23
+2002/03,2003-02-23,Porto,Beira-Mar,Casa,3,0,V,23
+2002/03,2003-02-24,Sporting,Moreirense,Fora,2,1,V,23
+2002/03,2003-03-01,Sporting,Belenenses,Fora,1,1,E,24
+2002/03,2003-03-04,Benfica,Porto,Casa,0,1,D,24
+2002/03,2003-03-04,Porto,Benfica,Fora,1,0,V,24
+2002/03,2003-03-15,Benfica,Académica,Fora,4,1,V,25
+2002/03,2003-03-16,Porto,União de Leiria,Casa,2,0,V,25
+2002/03,2003-03-16,Sporting,Boavista,Casa,1,1,E,25
+2002/03,2003-03-21,Sporting,Gil Vicente,Fora,0,1,D,26
+2002/03,2003-03-22,Benfica,Santa Clara,Casa,1,0,V,26
+2002/03,2003-03-24,Porto,Nacional,Fora,2,1,V,26
+2002/03,2003-04-05,Benfica,Paços de Ferreira,Fora,3,1,V,27
+2002/03,2003-04-06,Porto,Vitória FC,Casa,3,0,V,27
+2002/03,2003-04-06,Sporting,Vitória SC,Casa,1,1,E,27
+2002/03,2003-04-19,Porto,Moreirense,Casa,2,1,V,28
+2002/03,2003-04-19,Sporting,Marítimo,Fora,3,0,V,28
+2002/03,2003-04-21,Benfica,Varzim,Casa,2,1,V,28
+2002/03,2003-04-25,Sporting,Beira-Mar,Casa,1,1,E,29
+2002/03,2003-04-26,Benfica,Braga,Fora,3,1,V,29
+2002/03,2003-04-28,Porto,Académica,Fora,1,1,E,29
+2002/03,2003-05-03,Benfica,Sporting,Casa,1,2,D,30
+2002/03,2003-05-03,Sporting,Benfica,Fora,2,1,V,30
+2002/03,2003-05-04,Porto,Santa Clara,Casa,5,0,V,30
+2002/03,2003-05-10,Benfica,Belenenses,Fora,4,2,V,31
+2002/03,2003-05-11,Porto,Paços de Ferreira,Fora,0,1,D,31
+2002/03,2003-05-12,Sporting,União de Leiria,Casa,1,1,E,31
+2002/03,2003-05-17,Porto,Varzim,Casa,3,2,V,32
+2002/03,2003-05-17,Sporting,Nacional,Fora,1,1,E,32
+2002/03,2003-05-18,Benfica,Boavista,Casa,1,1,E,32
+2002/03,2003-05-24,Sporting,Vitória FC,Casa,3,4,D,33
+2002/03,2003-05-25,Benfica,Gil Vicente,Fora,2,0,V,33
+2002/03,2003-05-25,Porto,Braga,Fora,1,1,E,33
+2002/03,2003-06-01,Benfica,Vitória SC,Casa,4,0,V,34
+2002/03,2003-06-01,Porto,Sporting,Casa,2,0,V,34
+2002/03,2003-06-01,Sporting,Porto,Fora,0,2,D,34
+2003/04,2003-08-16,Sporting,Académica,Fora,2,1,V,1
+2003/04,2003-08-17,Benfica,Boavista,Fora,0,0,E,1
+2003/04,2003-08-17,Porto,Braga,Casa,2,0,V,1
+2003/04,2003-08-23,Benfica,Vitória SC,Casa,2,0,V,2
+2003/04,2003-08-23,Sporting,Belenenses,Casa,4,2,V,2
+2003/04,2003-08-24,Porto,Estrela da Amadora,Fora,1,1,E,2
+2003/04,2003-09-02,Porto,Sporting,Casa,4,1,V,3
+2003/04,2003-09-02,Sporting,Porto,Fora,1,4,D,3
+2003/04,2003-09-13,Porto,União de Leiria,Fora,3,1,V,4
+2003/04,2003-09-14,Benfica,Belenenses,Casa,3,3,E,3
+2003/04,2003-09-14,Sporting,Nacional,Casa,2,0,V,4
+2003/04,2003-09-20,Sporting,Moreirense,Fora,0,1,D,5
+2003/04,2003-09-21,Benfica,Porto,Fora,0,2,D,4
+2003/04,2003-09-21,Porto,Benfica,Casa,2,0,V,5
+2003/04,2003-09-27,Porto,Vitória SC,Fora,2,1,V,6
+2003/04,2003-09-28,Benfica,Nacional,Casa,1,0,V,5
+2003/04,2003-09-29,Sporting,Gil Vicente,Casa,1,0,V,6
+2003/04,2003-10-04,Benfica,Moreirense,Fora,4,1,V,6
+2003/04,2003-10-04,Sporting,Marítimo,Fora,1,2,D,7
+2003/04,2003-10-05,Porto,Académica,Casa,4,1,V,7
+2003/04,2003-10-18,Porto,Belenenses,Fora,4,1,V,8
+2003/04,2003-10-19,Benfica,Gil Vicente,Casa,2,1,V,7
+2003/04,2003-10-20,Sporting,Beira-Mar,Casa,3,1,V,8
+2003/04,2003-10-26,Sporting,Alverca,Fora,2,1,V,9
+2003/04,2003-10-27,Porto,Boavista,Fora,1,0,V,9
+2003/04,2003-10-29,Benfica,Académica,Fora,3,1,V,8
+2003/04,2003-10-31,Porto,Nacional,Casa,1,0,V,10
+2003/04,2003-11-01,Sporting,Rio Ave,Casa,1,1,E,10
+2003/04,2003-11-02,Benfica,Beira-Mar,Casa,1,2,D,9
+2003/04,2003-11-09,Benfica,Alverca,Fora,3,0,V,10
+2003/04,2003-11-09,Porto,Moreirense,Fora,1,1,E,11
+2003/04,2003-11-10,Sporting,Paços de Ferreira,Fora,2,1,V,11
+2003/04,2003-11-12,Benfica,Marítimo,Fora,1,1,E,11
+2003/04,2003-11-30,Porto,Gil Vicente,Casa,4,1,V,12
+2003/04,2003-12-01,Benfica,Rio Ave,Casa,2,0,V,12
+2003/04,2003-12-01,Sporting,Braga,Casa,2,0,V,12
+2003/04,2003-12-05,Porto,Marítimo,Fora,2,2,E,13
+2003/04,2003-12-07,Benfica,Paços de Ferreira,Fora,3,0,V,13
+2003/04,2003-12-07,Sporting,Estrela da Amadora,Fora,4,1,V,13
+2003/04,2003-12-13,Benfica,Braga,Casa,2,0,V,14
+2003/04,2003-12-13,Sporting,Boavista,Casa,1,0,V,14
+2003/04,2003-12-14,Porto,Beira-Mar,Casa,3,0,V,14
+2003/04,2003-12-20,Sporting,União de Leiria,Casa,2,0,V,15
+2003/04,2003-12-21,Benfica,Estrela da Amadora,Fora,3,0,V,15
+2003/04,2003-12-22,Porto,Alverca,Fora,2,1,V,15
+2003/04,2004-01-04,Benfica,Sporting,Casa,1,3,D,16
+2003/04,2004-01-04,Sporting,Benfica,Fora,3,1,V,16
+2003/04,2004-01-05,Porto,Rio Ave,Casa,1,0,V,16
+2003/04,2004-01-09,Sporting,Vitória SC,Casa,2,1,V,17
+2003/04,2004-01-10,Porto,Paços de Ferreira,Fora,2,0,V,17
+2003/04,2004-01-11,Benfica,União de Leiria,Fora,3,3,E,17
+2003/04,2004-01-17,Porto,Braga,Fora,3,0,V,18
+2003/04,2004-01-17,Sporting,Académica,Casa,2,0,V,18
+2003/04,2004-01-18,Benfica,Boavista,Casa,3,2,V,18
+2003/04,2004-01-24,Porto,Estrela da Amadora,Casa,2,0,V,19
+2003/04,2004-01-24,Sporting,Belenenses,Fora,3,1,V,19
+2003/04,2004-01-25,Benfica,Vitória SC,Fora,1,0,V,19
+2003/04,2004-01-31,Porto,Sporting,Fora,1,1,E,20
+2003/04,2004-01-31,Sporting,Porto,Casa,1,1,E,20
+2003/04,2004-02-03,Benfica,Académica,Casa,2,0,V,20
+2003/04,2004-02-07,Porto,União de Leiria,Casa,2,1,V,21
+2003/04,2004-02-07,Sporting,Nacional,Fora,3,3,E,21
+2003/04,2004-02-08,Benfica,Belenenses,Fora,2,0,V,21
+2003/04,2004-02-13,Sporting,Moreirense,Casa,1,0,V,22
+2003/04,2004-02-15,Benfica,Porto,Casa,1,1,E,22
+2003/04,2004-02-15,Porto,Benfica,Fora,1,1,E,22
+2003/04,2004-02-21,Porto,Vitória SC,Casa,3,0,V,23
+2003/04,2004-02-22,Benfica,Nacional,Fora,2,3,D,23
+2003/04,2004-02-22,Sporting,Gil Vicente,Fora,1,1,E,23
+2003/04,2004-02-28,Sporting,Marítimo,Casa,1,0,V,24
+2003/04,2004-02-29,Benfica,Moreirense,Casa,1,1,E,24
+2003/04,2004-03-01,Porto,Académica,Fora,1,0,V,24
+2003/04,2004-03-05,Porto,Belenenses,Casa,4,1,V,25
+2003/04,2004-03-06,Sporting,Beira-Mar,Fora,2,0,V,25
+2003/04,2004-03-07,Benfica,Gil Vicente,Fora,2,1,V,25
+2003/04,2004-03-13,Porto,Boavista,Casa,1,0,V,26
+2003/04,2004-03-14,Benfica,Marítimo,Casa,1,0,V,26
+2003/04,2004-03-15,Sporting,Alverca,Casa,2,0,V,26
+2003/04,2004-03-20,Sporting,Rio Ave,Fora,0,4,D,27
+2003/04,2004-03-21,Benfica,Beira-Mar,Fora,1,0,V,27
+2003/04,2004-03-27,Sporting,Paços de Ferreira,Casa,1,0,V,28
+2003/04,2004-03-28,Benfica,Alverca,Casa,2,0,V,28
+2003/04,2004-03-28,Porto,Moreirense,Casa,1,0,V,27
+2003/04,2004-04-03,Porto,Gil Vicente,Fora,0,2,D,28
+2003/04,2004-04-04,Benfica,Rio Ave,Fora,1,1,E,29
+2003/04,2004-04-04,Sporting,Braga,Fora,3,2,V,29
+2003/04,2004-04-10,Benfica,Paços de Ferreira,Casa,2,1,V,30
+2003/04,2004-04-10,Porto,Marítimo,Casa,1,0,V,29
+2003/04,2004-04-10,Sporting,Estrela da Amadora,Casa,4,0,V,30
+2003/04,2004-04-14,Porto,Nacional,Fora,0,0,E,30
+2003/04,2004-04-17,Benfica,Braga,Fora,3,0,V,31
+2003/04,2004-04-17,Sporting,Boavista,Fora,1,2,D,31
+2003/04,2004-04-18,Porto,Beira-Mar,Fora,0,0,E,31
+2003/04,2004-04-24,Benfica,Estrela da Amadora,Casa,3,1,V,32
+2003/04,2004-04-24,Sporting,União de Leiria,Fora,0,1,D,32
+2003/04,2004-04-25,Porto,Alverca,Casa,1,0,V,32
+2003/04,2004-04-30,Porto,Rio Ave,Fora,0,1,D,33
+2003/04,2004-05-02,Benfica,Sporting,Fora,1,0,V,33
+2003/04,2004-05-02,Sporting,Benfica,Casa,0,1,D,33
+2003/04,2004-05-09,Benfica,União de Leiria,Casa,0,0,E,34
+2003/04,2004-05-09,Porto,Paços de Ferreira,Casa,3,1,V,34
+2003/04,2004-05-09,Sporting,Vitória SC,Fora,2,0,V,34
+2004/05,2004-08-28,Sporting,Gil Vicente,Casa,3,2,V,1
+2004/05,2004-08-29,Benfica,Beira-Mar,Fora,3,2,V,1
+2004/05,2004-09-11,Benfica,Moreirense,Casa,2,0,V,2
+2004/05,2004-09-11,Porto,Braga,Fora,1,1,E,1
+2004/05,2004-09-12,Sporting,Vitória FC,Fora,0,2,D,2
+2004/05,2004-09-18,Porto,Estoril,Casa,2,2,E,2
+2004/05,2004-09-19,Benfica,Académica,Fora,1,0,V,3
+2004/05,2004-09-20,Sporting,Marítimo,Casa,0,1,D,3
+2004/05,2004-09-22,Porto,União de Leiria,Casa,1,1,E,3
+2004/05,2004-09-25,Porto,Vitória SC,Fora,1,0,V,4
+2004/05,2004-09-26,Benfica,Braga,Casa,0,0,E,4
+2004/05,2004-09-26,Sporting,Rio Ave,Fora,0,0,E,4
+2004/05,2004-10-03,Benfica,Vitória SC,Fora,2,1,V,5
+2004/05,2004-10-03,Porto,Belenenses,Casa,3,0,V,5
+2004/05,2004-10-04,Sporting,União de Leiria,Casa,2,2,E,5
+2004/05,2004-10-16,Sporting,Estoril,Fora,4,1,V,6
+2004/05,2004-10-17,Benfica,Porto,Casa,0,1,D,6
+2004/05,2004-10-17,Porto,Benfica,Fora,1,0,V,6
+2004/05,2004-10-23,Sporting,Belenenses,Casa,2,0,V,7
+2004/05,2004-10-24,Benfica,Nacional,Casa,2,1,V,7
+2004/05,2004-10-24,Porto,Penafiel,Casa,2,0,V,7
+2004/05,2004-10-30,Porto,Nacional,Fora,2,2,E,8
+2004/05,2004-10-30,Sporting,Penafiel,Fora,3,0,V,8
+2004/05,2004-10-31,Benfica,Gil Vicente,Fora,1,1,E,8
+2004/05,2004-11-07,Benfica,Vitória FC,Casa,4,0,V,9
+2004/05,2004-11-08,Porto,Sporting,Casa,3,0,V,9
+2004/05,2004-11-08,Sporting,Porto,Fora,0,3,D,9
+2004/05,2004-11-13,Benfica,Marítimo,Fora,1,1,E,10
+2004/05,2004-11-13,Porto,Gil Vicente,Fora,2,0,V,10
+2004/05,2004-11-14,Sporting,Boavista,Casa,6,1,V,10
+2004/05,2004-11-20,Porto,Boavista,Casa,0,1,D,11
+2004/05,2004-11-20,Sporting,Beira-Mar,Fora,2,2,E,11
+2004/05,2004-11-21,Benfica,Rio Ave,Casa,3,3,E,11
+2004/05,2004-11-28,Benfica,União de Leiria,Fora,0,1,D,12
+2004/05,2004-11-28,Sporting,Moreirense,Casa,4,1,V,12
+2004/05,2004-11-29,Porto,Vitória FC,Fora,1,0,V,12
+2004/05,2004-12-03,Porto,Beira-Mar,Casa,0,1,D,13
+2004/05,2004-12-05,Sporting,Académica,Fora,3,2,V,13
+2004/05,2004-12-06,Benfica,Estoril,Casa,2,1,V,13
+2004/05,2004-12-11,Sporting,Braga,Casa,0,0,E,14
+2004/05,2004-12-12,Benfica,Belenenses,Fora,1,4,D,14
+2004/05,2004-12-17,Porto,Moreirense,Casa,1,0,V,14
+2004/05,2004-12-18,Benfica,Penafiel,Casa,1,0,V,15
+2004/05,2004-12-20,Sporting,Vitória SC,Fora,4,2,V,15
+2004/05,2004-12-22,Porto,Marítimo,Fora,1,1,E,15
+2004/05,2005-01-08,Benfica,Sporting,Fora,1,2,D,16
+2004/05,2005-01-08,Sporting,Benfica,Casa,2,1,V,16
+2004/05,2005-01-09,Porto,Rio Ave,Casa,1,1,E,16
+2004/05,2005-01-15,Porto,Académica,Fora,0,0,E,17
+2004/05,2005-01-16,Benfica,Boavista,Casa,4,0,V,17
+2004/05,2005-01-16,Sporting,Nacional,Fora,2,3,D,17
+2004/05,2005-01-22,Benfica,Beira-Mar,Casa,0,2,D,18
+2004/05,2005-01-23,Porto,União de Leiria,Fora,1,0,V,18
+2004/05,2005-01-23,Sporting,Gil Vicente,Fora,3,0,V,18
+2004/05,2005-01-29,Benfica,Moreirense,Fora,2,1,V,19
+2004/05,2005-01-30,Porto,Braga,Casa,1,3,D,19
+2004/05,2005-01-31,Sporting,Vitória FC,Casa,1,1,E,19
+2004/05,2005-02-05,Porto,Estoril,Fora,2,1,V,20
+2004/05,2005-02-06,Benfica,Académica,Casa,3,0,V,20
+2004/05,2005-02-06,Sporting,Marítimo,Fora,0,3,D,20
+2004/05,2005-02-12,Benfica,Braga,Fora,0,0,E,21
+2004/05,2005-02-13,Porto,Vitória SC,Casa,0,0,E,21
+2004/05,2005-02-13,Sporting,Rio Ave,Casa,5,0,V,21
+2004/05,2005-02-18,Porto,Belenenses,Fora,1,0,V,22
+2004/05,2005-02-19,Sporting,União de Leiria,Fora,0,0,E,22
+2004/05,2005-02-21,Benfica,Vitória SC,Casa,2,1,V,22
+2004/05,2005-02-28,Benfica,Porto,Fora,1,1,E,23
+2004/05,2005-02-28,Porto,Benfica,Casa,1,1,E,23
+2004/05,2005-02-28,Sporting,Estoril,Casa,4,0,V,23
+2004/05,2005-03-05,Porto,Penafiel,Fora,2,1,V,24
+2004/05,2005-03-06,Benfica,Nacional,Fora,1,0,V,24
+2004/05,2005-03-06,Sporting,Belenenses,Fora,0,1,D,24
+2004/05,2005-03-11,Porto,Nacional,Casa,0,4,D,25
+2004/05,2005-03-12,Benfica,Gil Vicente,Casa,2,0,V,25
+2004/05,2005-03-13,Sporting,Penafiel,Casa,0,2,D,25
+2004/05,2005-03-19,Benfica,Vitória FC,Fora,2,0,V,26
+2004/05,2005-03-21,Porto,Sporting,Fora,0,2,D,26
+2004/05,2005-03-21,Sporting,Porto,Casa,2,0,V,26
+2004/05,2005-04-02,Sporting,Boavista,Fora,4,0,V,27
+2004/05,2005-04-03,Benfica,Marítimo,Casa,4,3,V,27
+2004/05,2005-04-03,Porto,Gil Vicente,Casa,1,0,V,27
+2004/05,2005-04-09,Porto,Boavista,Fora,0,1,D,28
+2004/05,2005-04-10,Benfica,Rio Ave,Fora,0,1,D,28
+2004/05,2005-04-10,Sporting,Beira-Mar,Casa,1,0,V,28
+2004/05,2005-04-16,Benfica,União de Leiria,Casa,1,1,E,29
+2004/05,2005-04-16,Porto,Vitória FC,Casa,2,1,V,29
+2004/05,2005-04-18,Sporting,Moreirense,Fora,3,1,V,29
+2004/05,2005-04-23,Sporting,Académica,Casa,0,0,E,30
+2004/05,2005-04-24,Benfica,Estoril,Fora,2,1,V,30
+2004/05,2005-04-24,Porto,Beira-Mar,Fora,1,0,V,30
+2004/05,2005-04-30,Benfica,Belenenses,Casa,1,0,V,31
+2004/05,2005-04-30,Porto,Marítimo,Casa,1,0,V,31
+2004/05,2005-05-01,Sporting,Braga,Fora,3,0,V,31
+2004/05,2005-05-07,Benfica,Penafiel,Fora,0,1,D,32
+2004/05,2005-05-08,Porto,Moreirense,Fora,1,1,E,32
+2004/05,2005-05-09,Sporting,Vitória SC,Casa,1,0,V,32
+2004/05,2005-05-14,Benfica,Sporting,Casa,1,0,V,33
+2004/05,2005-05-14,Porto,Rio Ave,Fora,2,0,V,33
+2004/05,2005-05-14,Sporting,Benfica,Fora,0,1,D,33
+2004/05,2005-05-22,Benfica,Boavista,Fora,1,1,E,34
+2004/05,2005-05-22,Porto,Académica,Casa,1,1,E,34
+2004/05,2005-05-22,Sporting,Nacional,Casa,2,4,D,34
+2005/06,2005-08-19,Sporting,Belenenses,Casa,2,1,V,1
+2005/06,2005-08-20,Benfica,Académica,Fora,0,0,E,1
+2005/06,2005-08-21,Porto,Estrela da Amadora,Casa,1,0,V,1
+2005/06,2005-08-26,Porto,Naval,Fora,3,2,V,2
+2005/06,2005-08-27,Benfica,Gil Vicente,Casa,0,2,D,2
+2005/06,2005-08-28,Sporting,Marítimo,Fora,2,1,V,2
+2005/06,2005-09-10,Benfica,Sporting,Fora,1,2,D,3
+2005/06,2005-09-10,Porto,Rio Ave,Casa,3,0,V,3
+2005/06,2005-09-10,Sporting,Benfica,Casa,2,1,V,3
+2005/06,2005-09-18,Benfica,União de Leiria,Casa,4,0,V,4
+2005/06,2005-09-18,Porto,Braga,Fora,0,0,E,4
+2005/06,2005-09-19,Sporting,Nacional,Fora,1,2,D,4
+2005/06,2005-09-23,Benfica,Penafiel,Fora,3,1,V,5
+2005/06,2005-09-24,Porto,Belenenses,Casa,2,0,V,5
+2005/06,2005-09-25,Sporting,Vitória FC,Casa,1,0,V,5
+2005/06,2005-10-02,Porto,Marítimo,Fora,2,2,E,6
+2005/06,2005-10-02,Sporting,Paços de Ferreira,Fora,0,3,D,6
+2005/06,2005-10-03,Benfica,Vitória SC,Casa,2,1,V,6
+2005/06,2005-10-15,Benfica,Porto,Fora,2,0,V,7
+2005/06,2005-10-15,Porto,Benfica,Casa,0,2,D,7
+2005/06,2005-10-16,Sporting,Académica,Casa,0,1,D,7
+2005/06,2005-10-22,Benfica,Estrela da Amadora,Casa,2,0,V,8
+2005/06,2005-10-23,Porto,Nacional,Fora,1,0,V,8
+2005/06,2005-10-23,Sporting,Gil Vicente,Fora,2,2,E,8
+2005/06,2005-10-29,Benfica,Naval,Fora,1,1,E,9
+2005/06,2005-10-29,Porto,Vitória FC,Casa,0,0,E,9
+2005/06,2005-10-30,Sporting,Boavista,Fora,2,2,E,9
+2005/06,2005-11-04,Sporting,União de Leiria,Casa,2,1,V,10
+2005/06,2005-11-06,Benfica,Rio Ave,Casa,2,2,E,10
+2005/06,2005-11-06,Porto,Paços de Ferreira,Fora,1,0,V,10
+2005/06,2005-11-19,Benfica,Braga,Fora,2,3,D,11
+2005/06,2005-11-19,Porto,Académica,Casa,5,1,V,11
+2005/06,2005-11-20,Sporting,Penafiel,Fora,1,0,V,11
+2005/06,2005-11-27,Benfica,Belenenses,Casa,0,0,E,12
+2005/06,2005-11-27,Sporting,Vitória SC,Casa,2,0,V,12
+2005/06,2005-11-28,Porto,Gil Vicente,Fora,1,0,V,12
+2005/06,2005-12-02,Porto,Sporting,Casa,1,1,E,13
+2005/06,2005-12-02,Sporting,Porto,Fora,1,1,E,13
+2005/06,2005-12-03,Benfica,Marítimo,Fora,1,0,V,13
+2005/06,2005-12-09,Sporting,Estrela da Amadora,Casa,0,1,D,14
+2005/06,2005-12-10,Porto,União de Leiria,Fora,3,1,V,14
+2005/06,2005-12-11,Benfica,Boavista,Casa,1,0,V,14
+2005/06,2005-12-16,Sporting,Naval,Fora,2,0,V,15
+2005/06,2005-12-17,Benfica,Nacional,Casa,1,0,V,15
+2005/06,2005-12-17,Porto,Penafiel,Casa,3,1,V,15
+2005/06,2005-12-20,Sporting,Rio Ave,Casa,3,0,V,16
+2005/06,2005-12-21,Benfica,Vitória FC,Fora,1,0,V,16
+2005/06,2005-12-22,Porto,Vitória SC,Fora,2,0,V,16
+2005/06,2006-01-07,Sporting,Braga,Fora,2,3,D,17
+2005/06,2006-01-08,Benfica,Paços de Ferreira,Casa,2,0,V,17
+2005/06,2006-01-08,Porto,Boavista,Casa,1,0,V,17
+2005/06,2006-01-14,Sporting,Belenenses,Fora,1,0,V,18
+2005/06,2006-01-15,Benfica,Académica,Casa,3,0,V,18
+2005/06,2006-01-15,Porto,Estrela da Amadora,Fora,1,2,D,18
+2005/06,2006-01-20,Benfica,Gil Vicente,Fora,3,1,V,19
+2005/06,2006-01-21,Porto,Naval,Casa,1,0,V,19
+2005/06,2006-01-21,Sporting,Marítimo,Casa,1,1,E,19
+2005/06,2006-01-28,Benfica,Sporting,Casa,1,3,D,20
+2005/06,2006-01-28,Sporting,Benfica,Fora,3,1,V,20
+2005/06,2006-01-29,Porto,Rio Ave,Fora,0,0,E,20
+2005/06,2006-02-04,Benfica,União de Leiria,Fora,1,3,D,21
+2005/06,2006-02-04,Sporting,Nacional,Casa,1,0,V,21
+2005/06,2006-02-06,Porto,Braga,Casa,1,1,E,21
+2005/06,2006-02-11,Porto,Belenenses,Fora,2,0,V,22
+2005/06,2006-02-12,Benfica,Penafiel,Casa,4,0,V,22
+2005/06,2006-02-12,Sporting,Vitória FC,Fora,2,1,V,22
+2005/06,2006-02-18,Benfica,Vitória SC,Fora,0,2,D,23
+2005/06,2006-02-18,Sporting,Paços de Ferreira,Casa,3,0,V,23
+2005/06,2006-02-19,Porto,Marítimo,Casa,1,0,V,23
+2005/06,2006-02-25,Sporting,Académica,Fora,3,0,V,24
+2005/06,2006-02-26,Benfica,Porto,Casa,1,0,V,24
+2005/06,2006-02-26,Porto,Benfica,Fora,0,1,D,24
+2005/06,2006-03-04,Benfica,Estrela da Amadora,Fora,2,1,V,25
+2005/06,2006-03-05,Porto,Nacional,Casa,3,0,V,25
+2005/06,2006-03-05,Sporting,Gil Vicente,Casa,2,0,V,25
+2005/06,2006-03-10,Porto,Vitória FC,Fora,2,0,V,26
+2005/06,2006-03-11,Sporting,Boavista,Casa,1,0,V,26
+2005/06,2006-03-12,Benfica,Naval,Casa,0,0,E,26
+2005/06,2006-03-18,Porto,Paços de Ferreira,Casa,3,0,V,27
+2005/06,2006-03-19,Benfica,Rio Ave,Fora,1,0,V,27
+2005/06,2006-03-19,Sporting,União de Leiria,Fora,1,0,V,27
+2005/06,2006-03-25,Benfica,Braga,Casa,1,0,V,28
+2005/06,2006-03-26,Porto,Académica,Fora,1,0,V,28
+2005/06,2006-03-26,Sporting,Penafiel,Casa,2,0,V,28
+2005/06,2006-04-01,Benfica,Belenenses,Fora,2,1,V,29
+2005/06,2006-04-01,Sporting,Vitória SC,Fora,1,0,V,29
+2005/06,2006-04-02,Porto,Gil Vicente,Casa,3,0,V,29
+2005/06,2006-04-08,Porto,Sporting,Fora,1,0,V,30
+2005/06,2006-04-08,Sporting,Porto,Casa,0,1,D,30
+2005/06,2006-04-09,Benfica,Marítimo,Casa,2,2,E,30
+2005/06,2006-04-14,Porto,União de Leiria,Casa,1,0,V,31
+2005/06,2006-04-15,Benfica,Boavista,Fora,2,0,V,31
+2005/06,2006-04-15,Sporting,Estrela da Amadora,Fora,0,0,E,31
+2005/06,2006-04-22,Porto,Penafiel,Fora,1,0,V,32
+2005/06,2006-04-23,Benfica,Nacional,Fora,1,1,E,32
+2005/06,2006-04-23,Sporting,Naval,Casa,0,0,E,32
+2005/06,2006-04-30,Benfica,Vitória FC,Casa,1,0,V,33
+2005/06,2006-04-30,Porto,Vitória SC,Casa,3,1,V,33
+2005/06,2006-04-30,Sporting,Rio Ave,Fora,3,1,V,33
+2005/06,2006-05-06,Porto,Boavista,Fora,1,1,E,34
+2005/06,2006-05-07,Benfica,Paços de Ferreira,Fora,1,3,D,34
+2005/06,2006-05-07,Sporting,Braga,Casa,1,0,V,34
+2006/07,2006-08-25,Porto,União de Leiria,Casa,2,1,V,1
+2006/07,2006-08-26,Sporting,Boavista,Casa,3,2,V,1
+2006/07,2006-09-09,Benfica,Boavista,Fora,0,3,D,1
+2006/07,2006-09-09,Sporting,Nacional,Fora,1,0,V,2
+2006/07,2006-09-10,Porto,Estrela da Amadora,Fora,3,0,V,2
+2006/07,2006-09-16,Sporting,Paços de Ferreira,Casa,0,1,D,3
+2006/07,2006-09-17,Benfica,Nacional,Casa,1,0,V,2
+2006/07,2006-09-17,Porto,Naval,Fora,2,0,V,3
+2006/07,2006-09-22,Benfica,Paços de Ferreira,Fora,1,1,E,3
+2006/07,2006-09-22,Porto,Beira-Mar,Casa,3,0,V,4
+2006/07,2006-09-23,Sporting,Aves,Fora,2,0,V,4
+2006/07,2006-10-01,Benfica,Aves,Casa,4,1,V,4
+2006/07,2006-10-02,Porto,Braga,Fora,1,2,D,5
+2006/07,2006-10-02,Sporting,União de Leiria,Casa,2,0,V,5
+2006/07,2006-10-14,Benfica,União de Leiria,Fora,4,0,V,5
+2006/07,2006-10-14,Porto,Marítimo,Casa,3,0,V,6
+2006/07,2006-10-15,Sporting,Estrela da Amadora,Fora,1,0,V,6
+2006/07,2006-10-22,Benfica,Estrela da Amadora,Casa,3,1,V,6
+2006/07,2006-10-22,Porto,Sporting,Fora,1,1,E,7
+2006/07,2006-10-22,Sporting,Porto,Casa,1,1,E,7
+2006/07,2006-10-27,Sporting,Beira-Mar,Fora,3,3,E,8
+2006/07,2006-10-28,Benfica,Porto,Fora,2,3,D,7
+2006/07,2006-10-28,Porto,Benfica,Casa,3,2,V,8
+2006/07,2006-11-05,Benfica,Beira-Mar,Casa,3,0,V,8
+2006/07,2006-11-06,Porto,Vitória FC,Fora,3,0,V,9
+2006/07,2006-11-06,Sporting,Braga,Casa,3,0,V,9
+2006/07,2006-11-18,Benfica,Braga,Fora,1,3,D,9
+2006/07,2006-11-18,Porto,Académica,Casa,2,1,V,10
+2006/07,2006-11-19,Sporting,Marítimo,Fora,1,0,V,10
+2006/07,2006-11-25,Benfica,Marítimo,Casa,2,1,V,10
+2006/07,2006-11-26,Porto,Belenenses,Fora,1,0,V,11
+2006/07,2006-11-26,Sporting,Naval,Fora,1,0,V,11
+2006/07,2006-12-01,Benfica,Sporting,Fora,2,0,V,11
+2006/07,2006-12-01,Sporting,Benfica,Casa,0,2,D,12
+2006/07,2006-12-02,Porto,Boavista,Casa,2,0,V,12
+2006/07,2006-12-09,Sporting,Vitória FC,Fora,3,0,V,13
+2006/07,2006-12-10,Benfica,Naval,Fora,0,0,E,12
+2006/07,2006-12-11,Porto,Nacional,Fora,2,1,V,13
+2006/07,2006-12-16,Benfica,Vitória FC,Casa,3,0,V,13
+2006/07,2006-12-16,Sporting,Académica,Casa,1,0,V,14
+2006/07,2006-12-17,Porto,Paços de Ferreira,Casa,4,0,V,14
+2006/07,2006-12-21,Benfica,Belenenses,Casa,4,0,V,14
+2006/07,2007-01-13,Sporting,Belenenses,Fora,0,0,E,15
+2006/07,2007-01-14,Porto,Aves,Fora,2,0,V,15
+2006/07,2007-01-15,Benfica,Académica,Fora,2,0,V,15
+2006/07,2007-01-26,Porto,União de Leiria,Fora,0,1,D,16
+2006/07,2007-01-28,Benfica,Belenenses,Fora,2,1,V,16
+2006/07,2007-01-28,Sporting,Boavista,Fora,1,1,E,16
+2006/07,2007-02-02,Benfica,Boavista,Casa,0,0,E,17
+2006/07,2007-02-03,Porto,Estrela da Amadora,Casa,0,1,D,17
+2006/07,2007-02-03,Sporting,Nacional,Casa,5,1,V,17
+2006/07,2007-02-16,Porto,Naval,Casa,4,0,V,18
+2006/07,2007-02-17,Sporting,Paços de Ferreira,Fora,1,1,E,18
+2006/07,2007-02-18,Benfica,Nacional,Fora,2,0,V,18
+2006/07,2007-02-23,Sporting,Aves,Casa,0,0,E,19
+2006/07,2007-02-25,Porto,Beira-Mar,Fora,5,0,V,19
+2006/07,2007-02-26,Benfica,Paços de Ferreira,Casa,3,1,V,19
+2006/07,2007-03-03,Benfica,Aves,Fora,1,0,V,20
+2006/07,2007-03-03,Porto,Braga,Casa,1,0,V,20
+2006/07,2007-03-04,Sporting,União de Leiria,Fora,0,0,E,20
+2006/07,2007-03-10,Sporting,Estrela da Amadora,Casa,3,1,V,21
+2006/07,2007-03-11,Porto,Marítimo,Fora,2,1,V,21
+2006/07,2007-03-12,Benfica,União de Leiria,Casa,2,0,V,21
+2006/07,2007-03-17,Porto,Sporting,Casa,0,1,D,22
+2006/07,2007-03-17,Sporting,Porto,Fora,1,0,V,22
+2006/07,2007-03-19,Benfica,Estrela da Amadora,Fora,1,0,V,22
+2006/07,2007-04-01,Benfica,Porto,Casa,1,1,E,23
+2006/07,2007-04-01,Porto,Benfica,Fora,1,1,E,23
+2006/07,2007-04-02,Sporting,Beira-Mar,Casa,2,0,V,23
+2006/07,2007-04-06,Porto,Vitória FC,Casa,5,1,V,24
+2006/07,2007-04-07,Sporting,Braga,Fora,1,0,V,24
+2006/07,2007-04-09,Benfica,Beira-Mar,Fora,2,2,E,24
+2006/07,2007-04-13,Sporting,Marítimo,Casa,4,0,V,25
+2006/07,2007-04-14,Porto,Académica,Fora,2,1,V,25
+2006/07,2007-04-16,Benfica,Braga,Casa,0,0,E,25
+2006/07,2007-04-21,Benfica,Marítimo,Fora,3,0,V,26
+2006/07,2007-04-22,Porto,Belenenses,Casa,3,1,V,26
+2006/07,2007-04-22,Sporting,Naval,Casa,4,0,V,26
+2006/07,2007-04-28,Porto,Boavista,Fora,1,2,D,27
+2006/07,2007-04-29,Benfica,Sporting,Casa,1,1,E,27
+2006/07,2007-04-29,Sporting,Benfica,Fora,1,1,E,27
+2006/07,2007-05-05,Benfica,Naval,Casa,2,1,V,28
+2006/07,2007-05-05,Porto,Nacional,Casa,2,0,V,28
+2006/07,2007-05-06,Sporting,Vitória FC,Casa,3,1,V,28
+2006/07,2007-05-13,Benfica,Vitória FC,Fora,1,0,V,29
+2006/07,2007-05-13,Porto,Paços de Ferreira,Fora,1,1,E,29
+2006/07,2007-05-13,Sporting,Académica,Fora,2,0,V,29
+2006/07,2007-05-20,Benfica,Académica,Casa,2,0,V,30
+2006/07,2007-05-20,Porto,Aves,Casa,4,1,V,30
+2006/07,2007-05-20,Sporting,Belenenses,Casa,4,0,V,30
+2007/08,2007-08-17,Sporting,Académica,Casa,4,1,V,1
+2007/08,2007-08-18,Benfica,Leixões,Fora,1,1,E,1
+2007/08,2007-08-18,Porto,Braga,Fora,2,1,V,1
+2007/08,2007-08-25,Benfica,Vitória SC,Casa,0,0,E,2
+2007/08,2007-08-26,Porto,Sporting,Casa,1,0,V,2
+2007/08,2007-08-26,Sporting,Porto,Fora,0,1,D,2
+2007/08,2007-09-02,Benfica,Nacional,Fora,3,0,V,3
+2007/08,2007-09-02,Porto,União de Leiria,Fora,3,0,V,3
+2007/08,2007-09-02,Sporting,Belenenses,Casa,1,0,V,3
+2007/08,2007-09-15,Benfica,Naval,Casa,3,0,V,4
+2007/08,2007-09-15,Porto,Marítimo,Casa,1,0,V,4
+2007/08,2007-09-16,Sporting,Estrela da Amadora,Fora,2,0,V,4
+2007/08,2007-09-23,Benfica,Braga,Fora,0,0,E,5
+2007/08,2007-09-23,Porto,Paços de Ferreira,Fora,2,0,V,5
+2007/08,2007-09-23,Sporting,Vitória FC,Casa,2,2,E,5
+2007/08,2007-09-29,Benfica,Sporting,Casa,0,0,E,6
+2007/08,2007-09-29,Porto,Boavista,Casa,2,0,V,6
+2007/08,2007-09-29,Sporting,Benfica,Fora,0,0,E,6
+2007/08,2007-10-06,Sporting,Vitória SC,Casa,3,0,V,7
+2007/08,2007-10-07,Benfica,União de Leiria,Fora,2,1,V,7
+2007/08,2007-10-07,Porto,Académica,Fora,1,0,V,7
+2007/08,2007-10-27,Sporting,Nacional,Fora,0,0,E,8
+2007/08,2007-10-28,Benfica,Marítimo,Casa,2,1,V,8
+2007/08,2007-10-29,Porto,Leixões,Casa,3,0,V,8
+2007/08,2007-11-02,Porto,Belenenses,Casa,1,1,E,9
+2007/08,2007-11-03,Benfica,Paços de Ferreira,Fora,2,1,V,9
+2007/08,2007-11-04,Sporting,Naval,Casa,4,1,V,9
+2007/08,2007-11-11,Benfica,Boavista,Casa,6,1,V,10
+2007/08,2007-11-11,Porto,Estrela da Amadora,Fora,2,2,E,10
+2007/08,2007-11-11,Sporting,Braga,Fora,0,3,D,10
+2007/08,2007-11-24,Benfica,Académica,Fora,3,1,V,11
+2007/08,2007-11-24,Sporting,Leixões,Fora,1,1,E,11
+2007/08,2007-11-25,Porto,Vitória FC,Casa,2,0,V,11
+2007/08,2007-12-01,Benfica,Porto,Casa,0,1,D,12
+2007/08,2007-12-01,Porto,Benfica,Fora,1,0,V,12
+2007/08,2007-12-02,Sporting,União de Leiria,Casa,1,1,E,12
+2007/08,2007-12-15,Benfica,Belenenses,Fora,0,1,D,13
+2007/08,2007-12-15,Porto,Vitória SC,Casa,2,0,V,13
+2007/08,2007-12-16,Sporting,Marítimo,Fora,2,1,V,13
+2007/08,2007-12-18,Benfica,Estrela da Amadora,Casa,3,0,V,14
+2007/08,2007-12-21,Porto,Nacional,Fora,0,1,D,14
+2007/08,2007-12-22,Sporting,Paços de Ferreira,Casa,2,1,V,14
+2007/08,2008-01-05,Benfica,Vitória FC,Fora,1,1,E,15
+2007/08,2008-01-05,Sporting,Boavista,Fora,0,2,D,15
+2007/08,2008-01-06,Porto,Naval,Casa,1,0,V,15
+2007/08,2008-01-12,Benfica,Leixões,Casa,0,0,E,16
+2007/08,2008-01-12,Porto,Braga,Casa,4,0,V,16
+2007/08,2008-01-13,Sporting,Académica,Fora,1,1,E,16
+2007/08,2008-01-26,Benfica,Vitória SC,Fora,3,1,V,17
+2007/08,2008-01-27,Porto,Sporting,Fora,0,2,D,17
+2007/08,2008-01-27,Sporting,Porto,Casa,2,0,V,17
+2007/08,2008-02-02,Benfica,Nacional,Casa,0,0,E,18
+2007/08,2008-02-02,Porto,União de Leiria,Casa,4,0,V,18
+2007/08,2008-02-03,Sporting,Belenenses,Fora,0,1,D,18
+2007/08,2008-02-15,Porto,Marítimo,Fora,3,0,V,19
+2007/08,2008-02-17,Benfica,Naval,Fora,2,0,V,19
+2007/08,2008-02-17,Sporting,Estrela da Amadora,Casa,2,0,V,19
+2007/08,2008-02-23,Porto,Paços de Ferreira,Casa,3,0,V,20
+2007/08,2008-02-24,Benfica,Braga,Casa,1,1,E,20
+2007/08,2008-02-24,Sporting,Vitória FC,Fora,0,1,D,20
+2007/08,2008-03-01,Porto,Boavista,Fora,0,0,E,21
+2007/08,2008-03-02,Benfica,Sporting,Fora,1,1,E,21
+2007/08,2008-03-02,Sporting,Benfica,Casa,1,1,E,21
+2007/08,2008-03-09,Benfica,União de Leiria,Casa,2,2,E,22
+2007/08,2008-03-09,Porto,Académica,Casa,1,0,V,22
+2007/08,2008-03-09,Sporting,Vitória SC,Fora,0,2,D,22
+2007/08,2008-03-15,Porto,Leixões,Fora,2,1,V,23
+2007/08,2008-03-16,Benfica,Marítimo,Fora,1,1,E,23
+2007/08,2008-03-17,Sporting,Nacional,Casa,4,1,V,23
+2007/08,2008-03-30,Benfica,Paços de Ferreira,Casa,4,1,V,24
+2007/08,2008-03-30,Porto,Belenenses,Fora,2,1,V,24
+2007/08,2008-03-30,Sporting,Naval,Fora,4,1,V,24
+2007/08,2008-04-05,Porto,Estrela da Amadora,Casa,6,0,V,25
+2007/08,2008-04-06,Benfica,Boavista,Fora,0,0,E,25
+2007/08,2008-04-06,Sporting,Braga,Casa,2,0,V,25
+2007/08,2008-04-11,Benfica,Académica,Casa,0,3,D,26
+2007/08,2008-04-12,Porto,Vitória FC,Fora,2,1,V,26
+2007/08,2008-04-13,Sporting,Leixões,Casa,2,0,V,26
+2007/08,2008-04-20,Benfica,Porto,Fora,0,2,D,27
+2007/08,2008-04-20,Porto,Benfica,Casa,2,0,V,27
+2007/08,2008-04-20,Sporting,União de Leiria,Fora,1,4,D,27
+2007/08,2008-04-26,Benfica,Belenenses,Casa,2,0,V,28
+2007/08,2008-04-27,Porto,Vitória SC,Fora,5,0,V,28
+2007/08,2008-04-27,Sporting,Marítimo,Casa,2,1,V,28
+2007/08,2008-05-03,Porto,Nacional,Casa,0,3,D,29
+2007/08,2008-05-04,Benfica,Estrela da Amadora,Fora,0,0,E,29
+2007/08,2008-05-04,Sporting,Paços de Ferreira,Fora,1,0,V,29
+2007/08,2008-05-10,Porto,Naval,Fora,2,0,V,30
+2007/08,2008-05-11,Benfica,Vitória FC,Casa,3,0,V,30
+2007/08,2008-05-11,Sporting,Boavista,Casa,2,1,V,30
+2008/09,2008-08-23,Sporting,Trofense,Casa,3,1,V,1
+2008/09,2008-08-24,Benfica,Rio Ave,Fora,1,1,E,1
+2008/09,2008-08-24,Porto,Belenenses,Casa,2,0,V,1
+2008/09,2008-08-30,Benfica,Porto,Casa,1,1,E,2
+2008/09,2008-08-30,Porto,Benfica,Fora,1,1,E,2
+2008/09,2008-09-01,Sporting,Braga,Fora,1,0,V,2
+2008/09,2008-09-20,Sporting,Belenenses,Casa,2,0,V,3
+2008/09,2008-09-21,Porto,Rio Ave,Fora,0,0,E,3
+2008/09,2008-09-22,Benfica,Paços de Ferreira,Fora,4,3,V,3
+2008/09,2008-09-26,Porto,Paços de Ferreira,Casa,2,0,V,4
+2008/09,2008-09-27,Benfica,Sporting,Casa,2,0,V,4
+2008/09,2008-09-27,Sporting,Benfica,Fora,0,2,D,4
+2008/09,2008-10-05,Porto,Sporting,Fora,2,1,V,5
+2008/09,2008-10-05,Sporting,Porto,Casa,1,2,D,5
+2008/09,2008-10-06,Benfica,Leixões,Fora,1,1,E,5
+2008/09,2008-10-25,Porto,Leixões,Casa,2,3,D,6
+2008/09,2008-10-26,Benfica,Naval,Casa,2,1,V,6
+2008/09,2008-10-26,Sporting,Paços de Ferreira,Fora,0,0,E,6
+2008/09,2008-11-01,Porto,Naval,Fora,0,1,D,7
+2008/09,2008-11-01,Sporting,Rio Ave,Fora,1,0,V,7
+2008/09,2008-11-02,Benfica,Vitória SC,Fora,2,1,V,7
+2008/09,2008-11-15,Porto,Vitória SC,Casa,2,0,V,8
+2008/09,2008-11-15,Sporting,Leixões,Casa,0,1,D,8
+2008/09,2008-11-16,Benfica,Estrela da Amadora,Casa,1,0,V,8
+2008/09,2008-11-22,Sporting,Naval,Fora,1,0,V,9
+2008/09,2008-11-23,Benfica,Académica,Fora,2,0,V,9
+2008/09,2008-11-30,Sporting,Vitória SC,Casa,2,0,V,10
+2008/09,2008-12-01,Benfica,Vitória FC,Casa,2,2,E,10
+2008/09,2008-12-01,Porto,Académica,Casa,2,1,V,9
+2008/09,2008-12-05,Sporting,Estrela da Amadora,Fora,3,1,V,11
+2008/09,2008-12-06,Porto,Vitória FC,Fora,3,0,V,10
+2008/09,2008-12-07,Benfica,Marítimo,Fora,6,0,V,11
+2008/09,2008-12-17,Porto,Estrela da Amadora,Fora,4,2,V,11
+2008/09,2008-12-20,Sporting,Académica,Casa,0,0,E,12
+2008/09,2008-12-21,Porto,Marítimo,Casa,0,0,E,12
+2008/09,2008-12-22,Benfica,Nacional,Casa,0,0,E,12
+2008/09,2009-01-03,Sporting,Vitória FC,Fora,2,0,V,13
+2008/09,2009-01-04,Benfica,Trofense,Fora,0,2,D,13
+2008/09,2009-01-04,Porto,Nacional,Fora,4,2,V,13
+2008/09,2009-01-10,Sporting,Marítimo,Casa,2,0,V,14
+2008/09,2009-01-11,Benfica,Braga,Casa,1,0,V,14
+2008/09,2009-01-11,Porto,Trofense,Casa,0,0,E,14
+2008/09,2009-01-23,Benfica,Belenenses,Fora,0,0,E,15
+2008/09,2009-01-24,Porto,Braga,Fora,2,0,V,15
+2008/09,2009-01-24,Sporting,Nacional,Fora,1,1,E,15
+2008/09,2009-01-31,Benfica,Rio Ave,Casa,1,0,V,16
+2008/09,2009-01-31,Sporting,Trofense,Fora,0,0,E,16
+2008/09,2009-02-01,Porto,Belenenses,Fora,3,1,V,16
+2008/09,2009-02-08,Benfica,Porto,Fora,1,1,E,17
+2008/09,2009-02-08,Porto,Benfica,Casa,1,1,E,17
+2008/09,2009-02-08,Sporting,Braga,Casa,2,3,D,17
+2008/09,2009-02-14,Sporting,Belenenses,Fora,2,1,V,18
+2008/09,2009-02-15,Benfica,Paços de Ferreira,Casa,3,2,V,18
+2008/09,2009-02-15,Porto,Rio Ave,Casa,3,1,V,18
+2008/09,2009-02-20,Porto,Paços de Ferreira,Fora,2,0,V,19
+2008/09,2009-02-21,Benfica,Sporting,Fora,2,3,D,19
+2008/09,2009-02-21,Sporting,Benfica,Casa,3,2,V,19
+2008/09,2009-02-27,Benfica,Leixões,Casa,2,1,V,20
+2008/09,2009-02-28,Porto,Sporting,Casa,0,0,E,20
+2008/09,2009-02-28,Sporting,Porto,Fora,0,0,E,20
+2008/09,2009-03-07,Porto,Leixões,Fora,4,1,V,21
+2008/09,2009-03-07,Sporting,Paços de Ferreira,Casa,2,0,V,21
+2008/09,2009-03-08,Benfica,Naval,Fora,2,1,V,21
+2008/09,2009-03-14,Benfica,Vitória SC,Casa,0,1,D,22
+2008/09,2009-03-14,Sporting,Rio Ave,Casa,2,0,V,22
+2008/09,2009-03-15,Porto,Naval,Casa,2,0,V,22
+2008/09,2009-04-04,Porto,Vitória SC,Fora,3,1,V,23
+2008/09,2009-04-05,Benfica,Estrela da Amadora,Fora,2,1,V,23
+2008/09,2009-04-05,Sporting,Leixões,Fora,1,0,V,23
+2008/09,2009-04-11,Benfica,Académica,Casa,0,1,D,24
+2008/09,2009-04-11,Porto,Estrela da Amadora,Casa,3,0,V,24
+2008/09,2009-04-11,Sporting,Naval,Casa,3,1,V,24
+2008/09,2009-04-18,Sporting,Vitória SC,Fora,2,1,V,25
+2008/09,2009-04-19,Benfica,Vitória FC,Fora,4,0,V,25
+2008/09,2009-04-19,Porto,Académica,Fora,3,0,V,25
+2008/09,2009-04-25,Sporting,Estrela da Amadora,Casa,2,1,V,26
+2008/09,2009-04-26,Benfica,Marítimo,Casa,3,2,V,26
+2008/09,2009-04-26,Porto,Vitória FC,Casa,2,0,V,26
+2008/09,2009-05-02,Benfica,Nacional,Fora,1,3,D,27
+2008/09,2009-05-02,Sporting,Académica,Fora,0,0,E,27
+2008/09,2009-05-03,Porto,Marítimo,Fora,3,0,V,27
+2008/09,2009-05-09,Benfica,Trofense,Casa,2,2,E,28
+2008/09,2009-05-09,Sporting,Vitória FC,Casa,2,1,V,28
+2008/09,2009-05-10,Porto,Nacional,Casa,1,0,V,28
+2008/09,2009-05-16,Porto,Trofense,Fora,4,1,V,29
+2008/09,2009-05-16,Sporting,Marítimo,Fora,2,1,V,29
+2008/09,2009-05-17,Benfica,Braga,Fora,3,1,V,29
+2008/09,2009-05-23,Benfica,Belenenses,Casa,3,1,V,30
+2008/09,2009-05-24,Porto,Braga,Casa,1,1,E,30
+2008/09,2009-05-24,Sporting,Nacional,Casa,3,1,V,30
+2009/10,2009-08-15,Sporting,Nacional,Fora,1,1,E,1
+2009/10,2009-08-16,Benfica,Marítimo,Casa,1,1,E,1
+2009/10,2009-08-16,Porto,Paços de Ferreira,Fora,1,1,E,1
+2009/10,2009-08-22,Sporting,Braga,Casa,1,2,D,2
+2009/10,2009-08-23,Benfica,Vitória SC,Fora,1,0,V,2
+2009/10,2009-08-23,Porto,Nacional,Casa,3,0,V,2
+2009/10,2009-08-29,Porto,Naval,Fora,3,1,V,3
+2009/10,2009-08-30,Sporting,Académica,Fora,2,0,V,3
+2009/10,2009-08-31,Benfica,Vitória FC,Casa,8,1,V,3
+2009/10,2009-09-12,Porto,Leixões,Casa,4,1,V,4
+2009/10,2009-09-13,Benfica,Belenenses,Fora,4,0,V,4
+2009/10,2009-09-13,Sporting,Paços de Ferreira,Casa,1,0,V,4
+2009/10,2009-09-19,Porto,Braga,Fora,0,1,D,5
+2009/10,2009-09-20,Benfica,União de Leiria,Fora,2,1,V,5
+2009/10,2009-09-21,Sporting,Olhanense,Casa,3,2,V,5
+2009/10,2009-09-26,Benfica,Leixões,Casa,5,0,V,6
+2009/10,2009-09-26,Porto,Sporting,Casa,1,0,V,6
+2009/10,2009-09-26,Sporting,Porto,Fora,0,1,D,6
+2009/10,2009-10-04,Porto,Olhanense,Fora,3,0,V,7
+2009/10,2009-10-04,Sporting,Belenenses,Casa,0,0,E,7
+2009/10,2009-10-05,Benfica,Paços de Ferreira,Fora,3,1,V,7
+2009/10,2009-10-25,Porto,Académica,Casa,3,2,V,8
+2009/10,2009-10-26,Benfica,Nacional,Casa,6,1,V,8
+2009/10,2009-10-27,Sporting,Vitória SC,Fora,1,1,E,8
+2009/10,2009-10-30,Porto,Belenenses,Casa,1,1,E,9
+2009/10,2009-10-31,Benfica,Braga,Fora,0,2,D,9
+2009/10,2009-11-01,Sporting,Marítimo,Casa,1,1,E,9
+2009/10,2009-11-08,Porto,Marítimo,Fora,0,1,D,10
+2009/10,2009-11-08,Sporting,Rio Ave,Fora,2,2,E,10
+2009/10,2009-11-09,Benfica,Naval,Casa,1,0,V,10
+2009/10,2009-11-28,Benfica,Sporting,Fora,0,0,E,11
+2009/10,2009-11-28,Sporting,Benfica,Casa,0,0,E,11
+2009/10,2009-11-29,Porto,Rio Ave,Casa,2,1,V,11
+2009/10,2009-12-04,Porto,Vitória SC,Fora,4,1,V,12
+2009/10,2009-12-06,Benfica,Académica,Casa,4,0,V,12
+2009/10,2009-12-07,Sporting,Vitória FC,Fora,2,0,V,12
+2009/10,2009-12-12,Benfica,Olhanense,Fora,2,2,E,13
+2009/10,2009-12-12,Sporting,União de Leiria,Casa,0,1,D,13
+2009/10,2009-12-13,Porto,Vitória FC,Casa,2,0,V,13
+2009/10,2009-12-19,Sporting,Naval,Fora,1,0,V,14
+2009/10,2009-12-20,Benfica,Porto,Casa,1,0,V,14
+2009/10,2009-12-20,Porto,Benfica,Fora,0,1,D,14
+2009/10,2010-01-09,Benfica,Rio Ave,Fora,1,0,V,15
+2009/10,2010-01-09,Sporting,Leixões,Casa,1,0,V,15
+2009/10,2010-01-10,Porto,União de Leiria,Casa,3,2,V,15
+2009/10,2010-01-16,Porto,Paços de Ferreira,Casa,1,1,E,16
+2009/10,2010-01-16,Sporting,Nacional,Casa,3,2,V,16
+2009/10,2010-01-17,Benfica,Marítimo,Fora,5,0,V,16
+2009/10,2010-01-29,Sporting,Braga,Fora,0,1,D,17
+2009/10,2010-01-30,Benfica,Vitória SC,Casa,3,1,V,17
+2009/10,2010-01-30,Porto,Nacional,Fora,4,0,V,17
+2009/10,2010-02-03,Benfica,União de Leiria,Casa,3,0,V,18
+2009/10,2010-02-06,Benfica,Vitória FC,Fora,1,1,E,19
+2009/10,2010-02-06,Sporting,Académica,Casa,1,2,D,18
+2009/10,2010-02-07,Porto,Naval,Casa,3,0,V,18
+2009/10,2010-02-12,Sporting,Paços de Ferreira,Fora,0,0,E,19
+2009/10,2010-02-13,Benfica,Belenenses,Casa,1,0,V,20
+2009/10,2010-02-13,Porto,Leixões,Fora,0,0,E,19
+2009/10,2010-02-20,Sporting,Olhanense,Fora,0,0,E,20
+2009/10,2010-02-21,Porto,Braga,Casa,5,1,V,20
+2009/10,2010-02-27,Benfica,Leixões,Fora,4,0,V,21
+2009/10,2010-02-28,Porto,Sporting,Fora,0,3,D,21
+2009/10,2010-02-28,Sporting,Porto,Casa,3,0,V,21
+2009/10,2010-03-06,Porto,Olhanense,Casa,2,2,E,22
+2009/10,2010-03-07,Benfica,Paços de Ferreira,Casa,3,1,V,22
+2009/10,2010-03-07,Sporting,Belenenses,Fora,4,0,V,22
+2009/10,2010-03-13,Porto,Académica,Fora,2,1,V,23
+2009/10,2010-03-14,Benfica,Nacional,Fora,1,0,V,23
+2009/10,2010-03-14,Sporting,Vitória SC,Casa,3,1,V,23
+2009/10,2010-03-26,Sporting,Marítimo,Fora,2,3,D,24
+2009/10,2010-03-27,Benfica,Braga,Casa,1,0,V,24
+2009/10,2010-03-28,Porto,Belenenses,Fora,3,0,V,24
+2009/10,2010-04-02,Sporting,Rio Ave,Casa,5,0,V,25
+2009/10,2010-04-03,Porto,Marítimo,Casa,4,1,V,25
+2009/10,2010-04-05,Benfica,Naval,Fora,4,2,V,25
+2009/10,2010-04-10,Porto,Rio Ave,Fora,1,0,V,26
+2009/10,2010-04-13,Benfica,Sporting,Casa,2,0,V,26
+2009/10,2010-04-13,Sporting,Benfica,Fora,0,2,D,26
+2009/10,2010-04-18,Benfica,Académica,Fora,3,2,V,27
+2009/10,2010-04-18,Porto,Vitória SC,Casa,3,0,V,27
+2009/10,2010-04-19,Sporting,Vitória FC,Casa,2,1,V,27
+2009/10,2010-04-24,Benfica,Olhanense,Casa,5,0,V,28
+2009/10,2010-04-24,Porto,Vitória FC,Fora,5,2,V,28
+2009/10,2010-04-25,Sporting,União de Leiria,Fora,1,1,E,28
+2009/10,2010-05-02,Benfica,Porto,Fora,1,3,D,29
+2009/10,2010-05-02,Porto,Benfica,Casa,3,1,V,29
+2009/10,2010-05-02,Sporting,Naval,Casa,0,1,D,29
+2009/10,2010-05-08,Porto,União de Leiria,Fora,4,1,V,30
+2009/10,2010-05-08,Sporting,Leixões,Fora,2,1,V,30
+2009/10,2010-05-09,Benfica,Rio Ave,Casa,2,1,V,30
+2010/11,2010-08-14,Porto,Naval,Fora,1,0,V,1
+2010/11,2010-08-14,Sporting,Paços de Ferreira,Fora,0,1,D,1
+2010/11,2010-08-15,Benfica,Académica,Casa,1,2,D,1
+2010/11,2010-08-21,Benfica,Nacional,Fora,1,2,D,2
+2010/11,2010-08-22,Porto,Beira-Mar,Casa,3,0,V,2
+2010/11,2010-08-22,Sporting,Marítimo,Casa,1,0,V,2
+2010/11,2010-08-28,Benfica,Vitória FC,Casa,3,0,V,3
+2010/11,2010-08-29,Porto,Rio Ave,Fora,2,0,V,3
+2010/11,2010-08-30,Sporting,Naval,Fora,3,1,V,3
+2010/11,2010-09-10,Benfica,Vitória SC,Fora,1,2,D,4
+2010/11,2010-09-11,Porto,Braga,Casa,3,2,V,4
+2010/11,2010-09-11,Sporting,Olhanense,Casa,0,0,E,4
+2010/11,2010-09-19,Benfica,Sporting,Casa,2,0,V,5
+2010/11,2010-09-19,Sporting,Benfica,Fora,0,2,D,5
+2010/11,2010-09-20,Porto,Nacional,Fora,2,0,V,5
+2010/11,2010-09-25,Benfica,Marítimo,Fora,1,0,V,6
+2010/11,2010-09-25,Porto,Olhanense,Casa,2,0,V,6
+2010/11,2010-09-26,Sporting,Nacional,Casa,1,1,E,6
+2010/11,2010-10-03,Benfica,Braga,Casa,1,0,V,7
+2010/11,2010-10-04,Porto,Vitória SC,Fora,1,1,E,7
+2010/11,2010-10-04,Sporting,Beira-Mar,Fora,1,1,E,7
+2010/11,2010-10-24,Benfica,Portimonense,Fora,1,0,V,8
+2010/11,2010-10-24,Sporting,Rio Ave,Casa,1,0,V,8
+2010/11,2010-10-25,Porto,União de Leiria,Casa,5,1,V,8
+2010/11,2010-10-29,Benfica,Paços de Ferreira,Casa,2,0,V,9
+2010/11,2010-10-30,Porto,Académica,Fora,1,0,V,9
+2010/11,2010-10-31,Sporting,União de Leiria,Fora,2,1,V,9
+2010/11,2010-11-07,Benfica,Porto,Fora,0,5,D,10
+2010/11,2010-11-07,Porto,Benfica,Casa,5,0,V,10
+2010/11,2010-11-08,Sporting,Vitória SC,Casa,2,3,D,10
+2010/11,2010-11-13,Sporting,Académica,Fora,2,1,V,11
+2010/11,2010-11-14,Benfica,Naval,Casa,4,0,V,11
+2010/11,2010-11-14,Porto,Portimonense,Casa,2,0,V,11
+2010/11,2010-11-27,Porto,Sporting,Fora,1,1,E,12
+2010/11,2010-11-27,Sporting,Porto,Casa,1,1,E,12
+2010/11,2010-11-28,Benfica,Beira-Mar,Fora,3,1,V,12
+2010/11,2010-12-03,Benfica,Olhanense,Casa,2,0,V,13
+2010/11,2010-12-05,Sporting,Portimonense,Fora,3,1,V,13
+2010/11,2010-12-06,Porto,Vitória FC,Casa,1,0,V,13
+2010/11,2010-12-18,Benfica,Rio Ave,Casa,5,2,V,14
+2010/11,2010-12-19,Porto,Paços de Ferreira,Fora,3,0,V,14
+2010/11,2010-12-20,Sporting,Vitória FC,Fora,3,0,V,14
+2010/11,2011-01-08,Porto,Marítimo,Casa,4,1,V,15
+2010/11,2011-01-08,Sporting,Braga,Casa,2,1,V,15
+2010/11,2011-01-09,Benfica,União de Leiria,Fora,3,0,V,15
+2010/11,2011-01-15,Sporting,Paços de Ferreira,Casa,2,3,D,16
+2010/11,2011-01-16,Benfica,Académica,Fora,1,0,V,16
+2010/11,2011-01-16,Porto,Naval,Casa,3,1,V,16
+2010/11,2011-01-22,Benfica,Nacional,Casa,4,2,V,17
+2010/11,2011-01-22,Porto,Beira-Mar,Fora,1,0,V,17
+2010/11,2011-01-24,Sporting,Marítimo,Fora,3,0,V,17
+2010/11,2011-01-26,Porto,Nacional,Casa,3,0,V,18
+2010/11,2011-02-04,Sporting,Naval,Casa,3,3,E,18
+2010/11,2011-02-06,Benfica,Vitória FC,Fora,2,0,V,18
+2010/11,2011-02-06,Porto,Rio Ave,Casa,1,0,V,19
+2010/11,2011-02-12,Sporting,Olhanense,Fora,2,2,E,19
+2010/11,2011-02-13,Benfica,Vitória SC,Casa,3,0,V,19
+2010/11,2011-02-13,Porto,Braga,Fora,2,0,V,20
+2010/11,2011-02-21,Benfica,Sporting,Fora,2,0,V,20
+2010/11,2011-02-21,Sporting,Benfica,Casa,0,2,D,20
+2010/11,2011-02-26,Porto,Olhanense,Fora,3,0,V,21
+2010/11,2011-02-27,Benfica,Marítimo,Casa,2,1,V,21
+2010/11,2011-02-27,Sporting,Nacional,Fora,0,1,D,21
+2010/11,2011-03-05,Porto,Vitória SC,Casa,2,0,V,22
+2010/11,2011-03-06,Benfica,Braga,Fora,1,2,D,22
+2010/11,2011-03-06,Sporting,Beira-Mar,Casa,1,0,V,22
+2010/11,2011-03-12,Sporting,Rio Ave,Fora,0,0,E,23
+2010/11,2011-03-13,Benfica,Portimonense,Casa,1,1,E,23
+2010/11,2011-03-14,Porto,União de Leiria,Fora,2,0,V,23
+2010/11,2011-03-19,Sporting,União de Leiria,Casa,0,0,E,24
+2010/11,2011-03-20,Porto,Académica,Casa,3,1,V,24
+2010/11,2011-03-21,Benfica,Paços de Ferreira,Fora,5,1,V,24
+2010/11,2011-04-03,Benfica,Porto,Casa,1,2,D,25
+2010/11,2011-04-03,Porto,Benfica,Fora,2,1,V,25
+2010/11,2011-04-03,Sporting,Vitória SC,Fora,1,1,E,25
+2010/11,2011-04-09,Sporting,Académica,Casa,2,0,V,26
+2010/11,2011-04-10,Benfica,Naval,Fora,1,2,D,26
+2010/11,2011-04-10,Porto,Portimonense,Fora,3,2,V,26
+2010/11,2011-04-17,Benfica,Beira-Mar,Casa,2,1,V,27
+2010/11,2011-04-17,Porto,Sporting,Casa,3,2,V,27
+2010/11,2011-04-17,Sporting,Porto,Fora,2,3,D,27
+2010/11,2011-04-30,Sporting,Portimonense,Casa,2,1,V,28
+2010/11,2011-05-01,Benfica,Olhanense,Fora,1,1,E,28
+2010/11,2011-05-01,Porto,Vitória FC,Fora,4,0,V,28
+2010/11,2011-05-08,Benfica,Rio Ave,Fora,2,1,V,29
+2010/11,2011-05-08,Porto,Paços de Ferreira,Casa,3,3,E,29
+2010/11,2011-05-08,Sporting,Vitória FC,Casa,0,1,D,29
+2010/11,2011-05-14,Benfica,União de Leiria,Casa,3,3,E,30
+2010/11,2011-05-14,Porto,Marítimo,Fora,2,0,V,30
+2010/11,2011-05-14,Sporting,Braga,Fora,1,0,V,30
+2011/12,2011-08-12,Benfica,Gil Vicente,Fora,2,2,E,1
+2011/12,2011-08-13,Sporting,Olhanense,Casa,1,1,E,1
+2011/12,2011-08-14,Porto,Vitória SC,Fora,1,0,V,1
+2011/12,2011-08-19,Porto,Gil Vicente,Casa,3,1,V,2
+2011/12,2011-08-20,Benfica,Feirense,Casa,3,1,V,2
+2011/12,2011-08-21,Sporting,Beira-Mar,Fora,0,0,E,2
+2011/12,2011-08-28,Sporting,Marítimo,Casa,2,3,D,3
+2011/12,2011-08-29,Benfica,Nacional,Fora,2,0,V,3
+2011/12,2011-09-06,Porto,União de Leiria,Fora,5,2,V,3
+2011/12,2011-09-09,Porto,Vitória FC,Casa,3,0,V,4
+2011/12,2011-09-10,Benfica,Vitória SC,Casa,2,1,V,4
+2011/12,2011-09-10,Sporting,Paços de Ferreira,Fora,3,2,V,4
+2011/12,2011-09-18,Benfica,Académica,Casa,4,1,V,5
+2011/12,2011-09-18,Porto,Feirense,Fora,0,0,E,5
+2011/12,2011-09-19,Sporting,Rio Ave,Fora,3,2,V,5
+2011/12,2011-09-23,Benfica,Porto,Fora,2,2,E,6
+2011/12,2011-09-23,Porto,Benfica,Casa,2,2,E,6
+2011/12,2011-09-24,Sporting,Vitória FC,Casa,3,0,V,6
+2011/12,2011-10-01,Benfica,Paços de Ferreira,Casa,4,1,V,7
+2011/12,2011-10-02,Porto,Académica,Fora,3,0,V,7
+2011/12,2011-10-02,Sporting,Vitória SC,Fora,1,0,V,7
+2011/12,2011-10-22,Benfica,Beira-Mar,Fora,1,0,V,8
+2011/12,2011-10-23,Porto,Nacional,Casa,5,0,V,8
+2011/12,2011-10-24,Sporting,Gil Vicente,Casa,6,1,V,8
+2011/12,2011-10-28,Porto,Paços de Ferreira,Casa,3,0,V,9
+2011/12,2011-10-29,Benfica,Olhanense,Casa,2,1,V,9
+2011/12,2011-10-30,Sporting,Feirense,Fora,2,0,V,9
+2011/12,2011-11-05,Porto,Olhanense,Fora,0,0,E,10
+2011/12,2011-11-06,Benfica,Braga,Fora,1,1,E,10
+2011/12,2011-11-06,Sporting,União de Leiria,Casa,3,1,V,10
+2011/12,2011-11-26,Benfica,Sporting,Casa,1,0,V,11
+2011/12,2011-11-26,Sporting,Benfica,Fora,0,1,D,11
+2011/12,2011-11-27,Porto,Braga,Casa,3,2,V,11
+2011/12,2011-12-10,Porto,Beira-Mar,Fora,2,1,V,12
+2011/12,2011-12-10,Sporting,Nacional,Casa,1,0,V,12
+2011/12,2011-12-11,Benfica,Marítimo,Fora,1,0,V,12
+2011/12,2011-12-16,Benfica,Rio Ave,Casa,5,1,V,13
+2011/12,2011-12-17,Porto,Marítimo,Casa,2,0,V,13
+2011/12,2011-12-18,Sporting,Académica,Fora,1,1,E,13
+2011/12,2012-01-07,Porto,Sporting,Fora,0,0,E,14
+2011/12,2012-01-07,Sporting,Porto,Casa,0,0,E,14
+2011/12,2012-01-08,Benfica,União de Leiria,Fora,4,0,V,14
+2011/12,2012-01-14,Benfica,Vitória FC,Casa,4,1,V,15
+2011/12,2012-01-14,Porto,Rio Ave,Casa,2,0,V,15
+2011/12,2012-01-15,Sporting,Braga,Fora,1,2,D,15
+2011/12,2012-01-22,Benfica,Gil Vicente,Casa,3,1,V,16
+2011/12,2012-01-22,Porto,Vitória SC,Casa,3,1,V,16
+2011/12,2012-01-23,Sporting,Olhanense,Fora,0,0,E,16
+2011/12,2012-01-28,Benfica,Feirense,Fora,2,1,V,17
+2011/12,2012-01-29,Porto,Gil Vicente,Fora,1,3,D,17
+2011/12,2012-01-29,Sporting,Beira-Mar,Casa,2,0,V,17
+2011/12,2012-02-11,Benfica,Nacional,Casa,4,1,V,18
+2011/12,2012-02-11,Sporting,Marítimo,Fora,0,2,D,18
+2011/12,2012-02-12,Porto,União de Leiria,Casa,4,0,V,18
+2011/12,2012-02-19,Porto,Vitória FC,Fora,3,1,V,19
+2011/12,2012-02-19,Sporting,Paços de Ferreira,Casa,1,0,V,19
+2011/12,2012-02-20,Benfica,Vitória SC,Fora,0,1,D,19
+2011/12,2012-02-25,Benfica,Académica,Fora,0,0,E,20
+2011/12,2012-02-26,Porto,Feirense,Casa,2,0,V,20
+2011/12,2012-02-26,Sporting,Rio Ave,Casa,1,0,V,20
+2011/12,2012-03-02,Benfica,Porto,Casa,2,3,D,21
+2011/12,2012-03-02,Porto,Benfica,Fora,3,2,V,21
+2011/12,2012-03-03,Sporting,Vitória FC,Fora,0,1,D,21
+2011/12,2012-03-10,Porto,Académica,Casa,1,1,E,22
+2011/12,2012-03-11,Benfica,Paços de Ferreira,Fora,2,1,V,22
+2011/12,2012-03-11,Sporting,Vitória SC,Casa,5,0,V,22
+2011/12,2012-03-16,Benfica,Beira-Mar,Casa,3,1,V,23
+2011/12,2012-03-16,Porto,Nacional,Fora,2,0,V,23
+2011/12,2012-03-19,Sporting,Gil Vicente,Fora,0,2,D,23
+2011/12,2012-03-23,Benfica,Olhanense,Fora,0,0,E,24
+2011/12,2012-03-24,Sporting,Feirense,Casa,1,0,V,24
+2011/12,2012-03-25,Porto,Paços de Ferreira,Fora,1,1,E,24
+2011/12,2012-03-31,Benfica,Braga,Casa,2,1,V,25
+2011/12,2012-03-31,Porto,Olhanense,Casa,2,0,V,25
+2011/12,2012-04-01,Sporting,União de Leiria,Fora,1,0,V,25
+2011/12,2012-04-07,Porto,Braga,Fora,1,0,V,26
+2011/12,2012-04-09,Benfica,Sporting,Fora,0,1,D,26
+2011/12,2012-04-09,Sporting,Benfica,Casa,1,0,V,26
+2011/12,2012-04-21,Benfica,Marítimo,Casa,4,1,V,27
+2011/12,2012-04-21,Porto,Beira-Mar,Casa,3,0,V,27
+2011/12,2012-04-22,Sporting,Nacional,Fora,3,2,V,27
+2011/12,2012-04-28,Porto,Marítimo,Fora,2,0,V,28
+2011/12,2012-04-29,Benfica,Rio Ave,Fora,2,2,E,28
+2011/12,2012-04-30,Sporting,Académica,Casa,2,1,V,28
+2011/12,2012-05-05,Benfica,União de Leiria,Casa,1,0,V,29
+2011/12,2012-05-05,Porto,Sporting,Casa,2,0,V,29
+2011/12,2012-05-05,Sporting,Porto,Fora,0,2,D,29
+2011/12,2012-05-12,Benfica,Vitória FC,Fora,3,1,V,30
+2011/12,2012-05-12,Porto,Rio Ave,Fora,5,2,V,30
+2011/12,2012-05-12,Sporting,Braga,Casa,3,2,V,30
+2012/13,2012-08-18,Benfica,Braga,Casa,2,2,E,1
+2012/13,2012-08-19,Porto,Gil Vicente,Fora,0,0,E,1
+2012/13,2012-08-19,Sporting,Vitória SC,Fora,0,0,E,1
+2012/13,2012-08-25,Porto,Vitória SC,Casa,4,0,V,2
+2012/13,2012-08-26,Benfica,Vitória FC,Fora,5,0,V,2
+2012/13,2012-08-27,Sporting,Rio Ave,Casa,0,1,D,2
+2012/13,2012-09-01,Porto,Olhanense,Fora,3,2,V,3
+2012/13,2012-09-02,Benfica,Nacional,Casa,3,0,V,3
+2012/13,2012-09-16,Sporting,Marítimo,Fora,1,1,E,3
+2012/13,2012-09-22,Porto,Beira-Mar,Casa,4,0,V,4
+2012/13,2012-09-23,Benfica,Académica,Fora,2,2,E,4
+2012/13,2012-09-24,Sporting,Gil Vicente,Casa,2,1,V,4
+2012/13,2012-09-28,Benfica,Paços de Ferreira,Fora,2,1,V,5
+2012/13,2012-09-29,Porto,Rio Ave,Fora,2,2,E,5
+2012/13,2012-09-29,Sporting,Estoril,Casa,2,2,E,5
+2012/13,2012-10-06,Benfica,Beira-Mar,Casa,2,1,V,6
+2012/13,2012-10-07,Porto,Sporting,Casa,2,0,V,6
+2012/13,2012-10-07,Sporting,Porto,Fora,0,2,D,6
+2012/13,2012-10-27,Benfica,Gil Vicente,Fora,3,0,V,7
+2012/13,2012-10-28,Porto,Estoril,Fora,2,1,V,7
+2012/13,2012-10-29,Sporting,Académica,Casa,0,0,E,7
+2012/13,2012-11-02,Porto,Marítimo,Casa,5,0,V,8
+2012/13,2012-11-03,Benfica,Vitória SC,Casa,3,0,V,8
+2012/13,2012-11-04,Sporting,Vitória FC,Fora,1,2,D,8
+2012/13,2012-11-11,Benfica,Rio Ave,Fora,1,0,V,9
+2012/13,2012-11-11,Porto,Académica,Casa,2,1,V,9
+2012/13,2012-11-11,Sporting,Braga,Casa,1,0,V,9
+2012/13,2012-11-24,Benfica,Olhanense,Casa,2,0,V,10
+2012/13,2012-11-25,Porto,Braga,Fora,2,0,V,10
+2012/13,2012-11-26,Sporting,Moreirense,Fora,2,2,E,10
+2012/13,2012-12-08,Porto,Moreirense,Casa,1,0,V,11
+2012/13,2012-12-10,Benfica,Sporting,Fora,3,1,V,11
+2012/13,2012-12-10,Sporting,Benfica,Casa,1,3,D,11
+2012/13,2012-12-15,Benfica,Marítimo,Casa,4,1,V,12
+2012/13,2012-12-15,Sporting,Nacional,Fora,1,1,E,12
+2012/13,2013-01-05,Porto,Nacional,Casa,1,0,V,12
+2012/13,2013-01-05,Sporting,Paços de Ferreira,Casa,0,1,D,13
+2012/13,2013-01-06,Benfica,Estoril,Fora,3,1,V,13
+2012/13,2013-01-13,Benfica,Porto,Casa,2,2,E,14
+2012/13,2013-01-13,Porto,Benfica,Fora,2,2,E,13
+2012/13,2013-01-13,Sporting,Olhanense,Fora,2,0,V,14
+2012/13,2013-01-18,Sporting,Beira-Mar,Casa,1,0,V,15
+2012/13,2013-01-19,Porto,Paços de Ferreira,Casa,2,0,V,14
+2012/13,2013-01-21,Benfica,Moreirense,Fora,2,0,V,15
+2012/13,2013-01-23,Porto,Vitória FC,Fora,3,0,V,15
+2012/13,2013-01-26,Benfica,Braga,Fora,2,1,V,16
+2012/13,2013-01-27,Sporting,Vitória SC,Casa,1,1,E,16
+2012/13,2013-01-28,Porto,Gil Vicente,Casa,5,0,V,16
+2012/13,2013-02-02,Porto,Vitória SC,Fora,4,0,V,17
+2012/13,2013-02-02,Sporting,Rio Ave,Fora,1,2,D,17
+2012/13,2013-02-03,Benfica,Vitória FC,Casa,3,0,V,17
+2012/13,2013-02-10,Benfica,Nacional,Fora,2,2,E,18
+2012/13,2013-02-10,Porto,Olhanense,Casa,1,1,E,18
+2012/13,2013-02-10,Sporting,Marítimo,Casa,0,1,D,18
+2012/13,2013-02-15,Porto,Beira-Mar,Fora,2,0,V,19
+2012/13,2013-02-16,Sporting,Gil Vicente,Fora,3,2,V,19
+2012/13,2013-02-17,Benfica,Académica,Casa,1,0,V,19
+2012/13,2013-02-22,Sporting,Estoril,Fora,1,3,D,20
+2012/13,2013-02-23,Porto,Rio Ave,Casa,2,1,V,20
+2012/13,2013-02-24,Benfica,Paços de Ferreira,Casa,3,0,V,20
+2012/13,2013-03-02,Porto,Sporting,Fora,0,0,E,21
+2012/13,2013-03-02,Sporting,Porto,Casa,0,0,E,21
+2012/13,2013-03-03,Benfica,Beira-Mar,Fora,1,0,V,21
+2012/13,2013-03-08,Porto,Estoril,Casa,2,0,V,22
+2012/13,2013-03-09,Sporting,Académica,Fora,1,1,E,22
+2012/13,2013-03-10,Benfica,Gil Vicente,Casa,5,0,V,22
+2012/13,2013-03-16,Sporting,Vitória FC,Casa,2,1,V,23
+2012/13,2013-03-17,Benfica,Vitória SC,Fora,4,0,V,23
+2012/13,2013-03-17,Porto,Marítimo,Fora,1,1,E,23
+2012/13,2013-03-30,Benfica,Rio Ave,Casa,6,1,V,24
+2012/13,2013-03-30,Porto,Académica,Fora,3,0,V,24
+2012/13,2013-04-01,Sporting,Braga,Fora,3,2,V,24
+2012/13,2013-04-06,Sporting,Moreirense,Casa,3,2,V,25
+2012/13,2013-04-07,Benfica,Olhanense,Fora,2,0,V,25
+2012/13,2013-04-08,Porto,Braga,Casa,3,1,V,25
+2012/13,2013-04-20,Porto,Moreirense,Fora,3,0,V,26
+2012/13,2013-04-21,Benfica,Sporting,Casa,2,0,V,26
+2012/13,2013-04-21,Sporting,Benfica,Fora,0,2,D,26
+2012/13,2013-04-27,Porto,Vitória FC,Casa,2,0,V,27
+2012/13,2013-04-28,Sporting,Nacional,Casa,2,1,V,27
+2012/13,2013-04-29,Benfica,Marítimo,Fora,2,1,V,27
+2012/13,2013-05-04,Porto,Nacional,Fora,3,1,V,28
+2012/13,2013-05-05,Sporting,Paços de Ferreira,Fora,0,1,D,28
+2012/13,2013-05-06,Benfica,Estoril,Casa,1,1,E,28
+2012/13,2013-05-11,Benfica,Porto,Fora,1,2,D,29
+2012/13,2013-05-11,Porto,Benfica,Casa,2,1,V,29
+2012/13,2013-05-11,Sporting,Olhanense,Casa,1,0,V,29
+2012/13,2013-05-19,Benfica,Moreirense,Casa,3,1,V,30
+2012/13,2013-05-19,Porto,Paços de Ferreira,Fora,2,0,V,30
+2012/13,2013-05-19,Sporting,Beira-Mar,Fora,4,1,V,30
+2013/14,2013-08-18,Benfica,Marítimo,Fora,1,2,D,1
+2013/14,2013-08-18,Porto,Vitória FC,Fora,3,1,V,1
+2013/14,2013-08-18,Sporting,Arouca,Casa,5,1,V,1
+2013/14,2013-08-24,Sporting,Académica,Fora,4,0,V,2
+2013/14,2013-08-25,Benfica,Gil Vicente,Casa,2,1,V,2
+2013/14,2013-08-25,Porto,Marítimo,Casa,3,0,V,2
+2013/14,2013-08-31,Benfica,Sporting,Fora,1,1,E,3
+2013/14,2013-08-31,Sporting,Benfica,Casa,1,1,E,3
+2013/14,2013-09-01,Porto,Paços de Ferreira,Fora,1,0,V,3
+2013/14,2013-09-14,Benfica,Paços de Ferreira,Casa,3,1,V,4
+2013/14,2013-09-14,Porto,Gil Vicente,Casa,2,0,V,4
+2013/14,2013-09-15,Sporting,Olhanense,Fora,2,0,V,4
+2013/14,2013-09-21,Sporting,Rio Ave,Casa,1,1,E,5
+2013/14,2013-09-22,Benfica,Vitória SC,Fora,1,0,V,5
+2013/14,2013-09-22,Porto,Estoril,Fora,2,2,E,5
+2013/14,2013-09-27,Porto,Vitória SC,Casa,1,0,V,6
+2013/14,2013-09-28,Benfica,Belenenses,Casa,1,1,E,6
+2013/14,2013-09-28,Sporting,Braga,Fora,2,1,V,6
+2013/14,2013-10-05,Sporting,Vitória FC,Casa,4,0,V,7
+2013/14,2013-10-06,Benfica,Estoril,Fora,2,1,V,7
+2013/14,2013-10-06,Porto,Arouca,Fora,3,1,V,7
+2013/14,2013-10-27,Benfica,Nacional,Casa,2,0,V,8
+2013/14,2013-10-27,Porto,Sporting,Casa,3,1,V,8
+2013/14,2013-10-27,Sporting,Porto,Fora,1,3,D,8
+2013/14,2013-11-01,Benfica,Académica,Fora,3,0,V,9
+2013/14,2013-11-02,Porto,Belenenses,Fora,1,1,E,9
+2013/14,2013-11-02,Sporting,Marítimo,Casa,3,2,V,9
+2013/14,2013-11-23,Benfica,Braga,Casa,1,0,V,10
+2013/14,2013-11-23,Porto,Nacional,Casa,1,1,E,10
+2013/14,2013-11-24,Sporting,Vitória SC,Fora,1,0,V,10
+2013/14,2013-11-30,Porto,Académica,Fora,0,1,D,11
+2013/14,2013-12-01,Benfica,Rio Ave,Fora,3,1,V,11
+2013/14,2013-12-01,Sporting,Paços de Ferreira,Casa,4,0,V,11
+2013/14,2013-12-06,Benfica,Arouca,Casa,2,2,E,12
+2013/14,2013-12-07,Porto,Braga,Casa,2,0,V,12
+2013/14,2013-12-08,Sporting,Gil Vicente,Fora,2,0,V,12
+2013/14,2013-12-14,Sporting,Belenenses,Casa,3,0,V,13
+2013/14,2013-12-15,Benfica,Olhanense,Fora,3,2,V,13
+2013/14,2013-12-15,Porto,Rio Ave,Fora,3,1,V,13
+2013/14,2013-12-20,Benfica,Vitória FC,Fora,2,0,V,14
+2013/14,2013-12-20,Porto,Olhanense,Casa,4,0,V,14
+2013/14,2013-12-21,Sporting,Nacional,Casa,0,0,E,14
+2013/14,2014-01-11,Sporting,Estoril,Fora,0,0,E,15
+2013/14,2014-01-12,Benfica,Porto,Casa,2,0,V,15
+2013/14,2014-01-12,Porto,Benfica,Fora,0,2,D,15
+2013/14,2014-01-18,Sporting,Arouca,Fora,2,1,V,16
+2013/14,2014-01-19,Benfica,Marítimo,Casa,2,0,V,16
+2013/14,2014-01-19,Porto,Vitória FC,Casa,3,0,V,16
+2013/14,2014-02-01,Benfica,Gil Vicente,Fora,1,1,E,17
+2013/14,2014-02-01,Porto,Marítimo,Fora,0,1,D,17
+2013/14,2014-02-02,Sporting,Académica,Casa,0,0,E,17
+2013/14,2014-02-09,Porto,Paços de Ferreira,Casa,3,0,V,18
+2013/14,2014-02-11,Benfica,Sporting,Casa,2,0,V,18
+2013/14,2014-02-11,Sporting,Benfica,Fora,0,2,D,18
+2013/14,2014-02-15,Sporting,Olhanense,Casa,1,0,V,19
+2013/14,2014-02-16,Benfica,Paços de Ferreira,Fora,2,0,V,19
+2013/14,2014-02-16,Porto,Gil Vicente,Fora,2,1,V,19
+2013/14,2014-02-22,Sporting,Rio Ave,Fora,2,1,V,20
+2013/14,2014-02-23,Porto,Estoril,Casa,0,1,D,20
+2013/14,2014-02-24,Benfica,Vitória SC,Casa,1,0,V,20
+2013/14,2014-03-01,Sporting,Braga,Casa,2,1,V,21
+2013/14,2014-03-02,Benfica,Belenenses,Fora,1,0,V,21
+2013/14,2014-03-02,Porto,Vitória SC,Fora,2,2,E,21
+2013/14,2014-03-09,Benfica,Estoril,Casa,2,0,V,22
+2013/14,2014-03-09,Porto,Arouca,Casa,4,1,V,22
+2013/14,2014-03-09,Sporting,Vitória FC,Fora,2,2,E,22
+2013/14,2014-03-16,Porto,Sporting,Fora,0,1,D,23
+2013/14,2014-03-16,Sporting,Porto,Casa,1,0,V,23
+2013/14,2014-03-17,Benfica,Nacional,Fora,4,2,V,23
+2013/14,2014-03-22,Sporting,Marítimo,Fora,3,1,V,24
+2013/14,2014-03-23,Benfica,Académica,Casa,3,0,V,24
+2013/14,2014-03-23,Porto,Belenenses,Casa,1,0,V,24
+2013/14,2014-03-29,Sporting,Vitória SC,Casa,1,0,V,25
+2013/14,2014-03-30,Benfica,Braga,Fora,1,0,V,25
+2013/14,2014-03-30,Porto,Nacional,Fora,1,2,D,25
+2013/14,2014-04-05,Sporting,Paços de Ferreira,Fora,3,1,V,26
+2013/14,2014-04-06,Porto,Académica,Casa,3,1,V,26
+2013/14,2014-04-07,Benfica,Rio Ave,Casa,4,0,V,26
+2013/14,2014-04-12,Sporting,Gil Vicente,Casa,2,0,V,27
+2013/14,2014-04-13,Benfica,Arouca,Fora,2,0,V,27
+2013/14,2014-04-13,Porto,Braga,Fora,3,1,V,27
+2013/14,2014-04-19,Benfica,Olhanense,Casa,2,0,V,28
+2013/14,2014-04-19,Sporting,Belenenses,Fora,1,0,V,28
+2013/14,2014-04-21,Porto,Rio Ave,Casa,3,0,V,28
+2013/14,2014-05-03,Sporting,Nacional,Fora,1,1,E,29
+2013/14,2014-05-04,Benfica,Vitória FC,Casa,1,1,E,29
+2013/14,2014-05-04,Porto,Olhanense,Fora,1,2,D,29
+2013/14,2014-05-10,Benfica,Porto,Fora,1,2,D,30
+2013/14,2014-05-10,Porto,Benfica,Casa,2,1,V,30
+2013/14,2014-05-11,Sporting,Estoril,Casa,0,1,D,30
+2014/15,2014-08-15,Porto,Marítimo,Casa,2,0,V,1
+2014/15,2014-08-16,Sporting,Académica,Fora,1,1,E,1
+2014/15,2014-08-17,Benfica,Paços de Ferreira,Casa,2,0,V,1
+2014/15,2014-08-23,Porto,Paços de Ferreira,Fora,1,0,V,2
+2014/15,2014-08-23,Sporting,Arouca,Casa,1,0,V,2
+2014/15,2014-08-24,Benfica,Boavista,Fora,1,0,V,2
+2014/15,2014-08-31,Benfica,Sporting,Casa,1,1,E,3
+2014/15,2014-08-31,Porto,Moreirense,Casa,3,0,V,3
+2014/15,2014-08-31,Sporting,Benfica,Fora,1,1,E,3
+2014/15,2014-09-12,Benfica,Vitória FC,Fora,5,0,V,4
+2014/15,2014-09-13,Sporting,Belenenses,Casa,1,1,E,4
+2014/15,2014-09-14,Porto,Vitória SC,Fora,1,1,E,4
+2014/15,2014-09-21,Benfica,Moreirense,Casa,3,1,V,5
+2014/15,2014-09-21,Porto,Boavista,Casa,0,0,E,5
+2014/15,2014-09-21,Sporting,Gil Vicente,Fora,4,0,V,5
+2014/15,2014-09-26,Porto,Sporting,Fora,1,1,E,6
+2014/15,2014-09-26,Sporting,Porto,Casa,1,1,E,6
+2014/15,2014-09-27,Benfica,Estoril,Fora,3,2,V,6
+2014/15,2014-10-04,Sporting,Penafiel,Fora,4,0,V,7
+2014/15,2014-10-05,Benfica,Arouca,Casa,4,0,V,7
+2014/15,2014-10-05,Porto,Braga,Casa,2,1,V,7
+2014/15,2014-10-25,Porto,Arouca,Fora,5,0,V,8
+2014/15,2014-10-26,Benfica,Braga,Fora,1,2,D,8
+2014/15,2014-10-26,Sporting,Marítimo,Casa,4,2,V,8
+2014/15,2014-10-31,Benfica,Rio Ave,Casa,1,0,V,9
+2014/15,2014-11-01,Porto,Nacional,Casa,2,0,V,9
+2014/15,2014-11-01,Sporting,Vitória SC,Fora,0,3,D,9
+2014/15,2014-11-09,Benfica,Nacional,Fora,2,1,V,10
+2014/15,2014-11-09,Porto,Estoril,Fora,2,2,E,10
+2014/15,2014-11-09,Sporting,Paços de Ferreira,Casa,1,1,E,10
+2014/15,2014-11-29,Sporting,Vitória FC,Casa,3,0,V,11
+2014/15,2014-11-30,Benfica,Académica,Fora,2,0,V,11
+2014/15,2014-11-30,Porto,Rio Ave,Casa,5,0,V,11
+2014/15,2014-12-05,Sporting,Boavista,Fora,3,1,V,12
+2014/15,2014-12-06,Benfica,Belenenses,Casa,3,0,V,12
+2014/15,2014-12-06,Porto,Académica,Fora,3,0,V,12
+2014/15,2014-12-14,Benfica,Porto,Fora,2,0,V,13
+2014/15,2014-12-14,Porto,Benfica,Casa,0,2,D,13
+2014/15,2014-12-14,Sporting,Moreirense,Casa,1,1,E,13
+2014/15,2014-12-19,Porto,Vitória FC,Casa,4,0,V,14
+2014/15,2014-12-21,Benfica,Gil Vicente,Casa,1,0,V,14
+2014/15,2014-12-21,Sporting,Nacional,Fora,1,0,V,14
+2014/15,2015-01-03,Porto,Gil Vicente,Fora,5,1,V,15
+2014/15,2015-01-03,Sporting,Estoril,Casa,3,0,V,15
+2014/15,2015-01-04,Benfica,Penafiel,Fora,3,0,V,15
+2014/15,2015-01-10,Benfica,Vitória SC,Casa,3,0,V,16
+2014/15,2015-01-10,Porto,Belenenses,Casa,3,0,V,16
+2014/15,2015-01-11,Sporting,Braga,Fora,1,0,V,16
+2014/15,2015-01-17,Porto,Penafiel,Fora,3,1,V,17
+2014/15,2015-01-18,Benfica,Marítimo,Fora,4,0,V,17
+2014/15,2015-01-18,Sporting,Rio Ave,Casa,4,2,V,17
+2014/15,2015-01-25,Porto,Marítimo,Fora,0,1,D,18
+2014/15,2015-01-25,Sporting,Académica,Casa,1,0,V,18
+2014/15,2015-01-26,Benfica,Paços de Ferreira,Fora,0,1,D,18
+2014/15,2015-01-31,Benfica,Boavista,Casa,3,0,V,19
+2014/15,2015-02-01,Porto,Paços de Ferreira,Casa,5,0,V,19
+2014/15,2015-02-01,Sporting,Arouca,Fora,3,1,V,19
+2014/15,2015-02-07,Porto,Moreirense,Fora,2,0,V,20
+2014/15,2015-02-08,Benfica,Sporting,Fora,1,1,E,20
+2014/15,2015-02-08,Sporting,Benfica,Casa,1,1,E,20
+2014/15,2015-02-13,Porto,Vitória SC,Casa,1,0,V,21
+2014/15,2015-02-14,Sporting,Belenenses,Fora,1,1,E,21
+2014/15,2015-02-15,Benfica,Vitória FC,Casa,3,0,V,21
+2014/15,2015-02-21,Benfica,Moreirense,Fora,3,1,V,22
+2014/15,2015-02-22,Sporting,Gil Vicente,Casa,2,0,V,22
+2014/15,2015-02-23,Porto,Boavista,Fora,2,0,V,22
+2014/15,2015-02-28,Benfica,Estoril,Casa,6,0,V,23
+2014/15,2015-03-01,Porto,Sporting,Casa,3,0,V,23
+2014/15,2015-03-01,Sporting,Porto,Fora,0,3,D,23
+2014/15,2015-03-06,Porto,Braga,Fora,1,0,V,24
+2014/15,2015-03-08,Benfica,Arouca,Fora,3,1,V,24
+2014/15,2015-03-09,Sporting,Penafiel,Casa,3,2,V,24
+2014/15,2015-03-14,Benfica,Braga,Casa,2,0,V,25
+2014/15,2015-03-15,Porto,Arouca,Casa,1,0,V,25
+2014/15,2015-03-15,Sporting,Marítimo,Fora,1,0,V,25
+2014/15,2015-03-21,Benfica,Rio Ave,Fora,1,2,D,26
+2014/15,2015-03-21,Porto,Nacional,Fora,1,1,E,26
+2014/15,2015-03-22,Sporting,Vitória SC,Casa,4,1,V,26
+2014/15,2015-04-04,Benfica,Nacional,Casa,3,1,V,27
+2014/15,2015-04-04,Sporting,Paços de Ferreira,Fora,1,1,E,27
+2014/15,2015-04-06,Porto,Estoril,Casa,5,0,V,27
+2014/15,2015-04-11,Benfica,Académica,Casa,5,1,V,28
+2014/15,2015-04-11,Porto,Rio Ave,Fora,3,1,V,28
+2014/15,2015-04-12,Sporting,Vitória FC,Fora,2,1,V,28
+2014/15,2015-04-18,Benfica,Belenenses,Fora,2,0,V,29
+2014/15,2015-04-18,Porto,Académica,Casa,1,0,V,29
+2014/15,2015-04-19,Sporting,Boavista,Casa,2,1,V,29
+2014/15,2015-04-26,Benfica,Porto,Casa,0,0,E,30
+2014/15,2015-04-26,Porto,Benfica,Fora,0,0,E,30
+2014/15,2015-04-27,Sporting,Moreirense,Fora,4,1,V,30
+2014/15,2015-05-02,Benfica,Gil Vicente,Fora,5,0,V,31
+2014/15,2015-05-02,Sporting,Nacional,Casa,2,0,V,31
+2014/15,2015-05-03,Porto,Vitória FC,Fora,2,0,V,31
+2014/15,2015-05-09,Benfica,Penafiel,Casa,4,0,V,32
+2014/15,2015-05-10,Porto,Gil Vicente,Casa,2,0,V,32
+2014/15,2015-05-10,Sporting,Estoril,Fora,1,1,E,32
+2014/15,2015-05-17,Benfica,Vitória SC,Fora,0,0,E,33
+2014/15,2015-05-17,Porto,Belenenses,Fora,1,1,E,33
+2014/15,2015-05-17,Sporting,Braga,Casa,4,1,V,33
+2014/15,2015-05-22,Porto,Penafiel,Casa,2,0,V,34
+2014/15,2015-05-23,Benfica,Marítimo,Casa,4,1,V,34
+2014/15,2015-05-23,Sporting,Rio Ave,Fora,1,0,V,34
+2015/16,2015-08-14,Sporting,Tondela,Fora,2,1,V,1
+2015/16,2015-08-15,Porto,Vitória SC,Casa,3,0,V,1
+2015/16,2015-08-16,Benfica,Estoril,Casa,4,0,V,1
+2015/16,2015-08-22,Porto,Marítimo,Fora,1,1,E,2
+2015/16,2015-08-22,Sporting,Paços de Ferreira,Casa,1,1,E,2
+2015/16,2015-08-23,Benfica,Arouca,Fora,0,1,D,2
+2015/16,2015-08-29,Benfica,Moreirense,Casa,3,2,V,3
+2015/16,2015-08-29,Porto,Estoril,Casa,2,0,V,3
+2015/16,2015-08-30,Sporting,Académica,Fora,3,1,V,3
+2015/16,2015-09-11,Benfica,Belenenses,Casa,6,0,V,4
+2015/16,2015-09-12,Porto,Arouca,Fora,3,1,V,4
+2015/16,2015-09-13,Sporting,Rio Ave,Fora,2,1,V,4
+2015/16,2015-09-20,Benfica,Porto,Fora,0,1,D,5
+2015/16,2015-09-20,Porto,Benfica,Casa,1,0,V,5
+2015/16,2015-09-21,Sporting,Nacional,Casa,1,0,V,5
+2015/16,2015-09-25,Porto,Moreirense,Fora,2,2,E,6
+2015/16,2015-09-26,Benfica,Paços de Ferreira,Casa,3,0,V,6
+2015/16,2015-09-26,Sporting,Boavista,Fora,0,0,E,6
+2015/16,2015-10-04,Porto,Belenenses,Casa,4,0,V,7
+2015/16,2015-10-04,Sporting,Vitória SC,Casa,5,1,V,7
+2015/16,2015-10-25,Benfica,Sporting,Casa,0,3,D,7
+2015/16,2015-10-25,Porto,Braga,Casa,0,0,E,8
+2015/16,2015-10-25,Sporting,Benfica,Fora,3,0,V,8
+2015/16,2015-10-30,Benfica,Tondela,Fora,4,0,V,8
+2015/16,2015-10-31,Sporting,Estoril,Casa,1,0,V,9
+2015/16,2015-11-08,Benfica,Boavista,Casa,2,0,V,9
+2015/16,2015-11-08,Porto,Vitória FC,Casa,2,0,V,9
+2015/16,2015-11-08,Sporting,Arouca,Fora,1,0,V,10
+2015/16,2015-11-28,Porto,Tondela,Fora,1,0,V,10
+2015/16,2015-11-30,Benfica,Braga,Fora,2,0,V,10
+2015/16,2015-11-30,Sporting,Belenenses,Casa,1,0,V,11
+2015/16,2015-12-02,Porto,União da Madeira,Fora,4,0,V,11
+2015/16,2015-12-04,Benfica,Académica,Casa,3,0,V,11
+2015/16,2015-12-05,Porto,Paços de Ferreira,Casa,2,1,V,12
+2015/16,2015-12-05,Sporting,Marítimo,Fora,1,0,V,12
+2015/16,2015-12-12,Benfica,Vitória FC,Fora,4,2,V,12
+2015/16,2015-12-13,Sporting,Moreirense,Casa,3,1,V,13
+2015/16,2015-12-14,Porto,Nacional,Fora,2,1,V,13
+2015/16,2015-12-15,Benfica,União da Madeira,Fora,0,0,E,13
+2015/16,2015-12-20,Benfica,Rio Ave,Casa,3,1,V,14
+2015/16,2015-12-20,Porto,Académica,Casa,3,1,V,14
+2015/16,2015-12-20,Sporting,União da Madeira,Fora,0,1,D,14
+2015/16,2016-01-02,Benfica,Vitória SC,Fora,1,0,V,15
+2015/16,2016-01-02,Porto,Sporting,Fora,0,2,D,15
+2015/16,2016-01-02,Sporting,Porto,Casa,2,0,V,15
+2015/16,2016-01-06,Benfica,Marítimo,Casa,6,0,V,16
+2015/16,2016-01-06,Porto,Rio Ave,Casa,1,1,E,16
+2015/16,2016-01-06,Sporting,Vitória FC,Fora,6,0,V,16
+2015/16,2016-01-10,Porto,Boavista,Fora,5,0,V,17
+2015/16,2016-01-10,Sporting,Braga,Casa,3,2,V,17
+2015/16,2016-01-11,Benfica,Nacional,Fora,4,1,V,17
+2015/16,2016-01-15,Sporting,Tondela,Casa,2,2,E,18
+2015/16,2016-01-16,Benfica,Estoril,Fora,2,1,V,18
+2015/16,2016-01-17,Porto,Vitória SC,Fora,0,1,D,18
+2015/16,2016-01-23,Benfica,Arouca,Casa,3,1,V,19
+2015/16,2016-01-23,Sporting,Paços de Ferreira,Fora,3,1,V,19
+2015/16,2016-01-24,Porto,Marítimo,Casa,1,0,V,19
+2015/16,2016-01-30,Porto,Estoril,Fora,3,1,V,20
+2015/16,2016-01-30,Sporting,Académica,Casa,3,2,V,20
+2015/16,2016-01-31,Benfica,Moreirense,Fora,4,1,V,20
+2015/16,2016-02-05,Benfica,Belenenses,Fora,5,0,V,21
+2015/16,2016-02-07,Porto,Arouca,Casa,1,2,D,21
+2015/16,2016-02-08,Sporting,Rio Ave,Casa,0,0,E,21
+2015/16,2016-02-12,Benfica,Porto,Casa,1,2,D,22
+2015/16,2016-02-12,Porto,Benfica,Fora,2,1,V,22
+2015/16,2016-02-13,Sporting,Nacional,Fora,4,0,V,22
+2015/16,2016-02-20,Benfica,Paços de Ferreira,Fora,3,1,V,23
+2015/16,2016-02-21,Porto,Moreirense,Casa,3,2,V,23
+2015/16,2016-02-22,Sporting,Boavista,Casa,2,0,V,23
+2015/16,2016-02-28,Porto,Belenenses,Fora,2,1,V,24
+2015/16,2016-02-29,Benfica,União da Madeira,Casa,2,0,V,24
+2015/16,2016-02-29,Sporting,Vitória SC,Fora,0,0,E,24
+2015/16,2016-03-05,Benfica,Sporting,Fora,1,0,V,25
+2015/16,2016-03-05,Sporting,Benfica,Casa,0,1,D,25
+2015/16,2016-03-06,Porto,Braga,Fora,1,3,D,25
+2015/16,2016-03-12,Porto,União da Madeira,Casa,3,2,V,26
+2015/16,2016-03-12,Sporting,Estoril,Fora,2,1,V,26
+2015/16,2016-03-14,Benfica,Tondela,Casa,4,1,V,26
+2015/16,2016-03-19,Porto,Vitória FC,Fora,1,0,V,27
+2015/16,2016-03-19,Sporting,Arouca,Casa,5,1,V,27
+2015/16,2016-03-20,Benfica,Boavista,Fora,1,0,V,27
+2015/16,2016-04-01,Benfica,Braga,Casa,5,1,V,28
+2015/16,2016-04-04,Porto,Tondela,Casa,0,1,D,28
+2015/16,2016-04-04,Sporting,Belenenses,Fora,5,2,V,28
+2015/16,2016-04-09,Benfica,Académica,Fora,2,1,V,29
+2015/16,2016-04-09,Sporting,Marítimo,Casa,3,1,V,29
+2015/16,2016-04-10,Porto,Paços de Ferreira,Fora,0,1,D,29
+2015/16,2016-04-16,Sporting,Moreirense,Fora,1,0,V,30
+2015/16,2016-04-17,Porto,Nacional,Casa,4,0,V,30
+2015/16,2016-04-18,Benfica,Vitória FC,Casa,2,1,V,30
+2015/16,2016-04-23,Porto,Académica,Fora,2,1,V,31
+2015/16,2016-04-23,Sporting,União da Madeira,Casa,2,0,V,31
+2015/16,2016-04-24,Benfica,Rio Ave,Fora,1,0,V,31
+2015/16,2016-04-29,Benfica,Vitória SC,Casa,1,0,V,32
+2015/16,2016-04-30,Porto,Sporting,Casa,1,3,D,32
+2015/16,2016-04-30,Sporting,Porto,Fora,3,1,V,32
+2015/16,2016-05-07,Porto,Rio Ave,Fora,3,1,V,33
+2015/16,2016-05-07,Sporting,Vitória FC,Casa,5,0,V,33
+2015/16,2016-05-08,Benfica,Marítimo,Fora,2,0,V,33
+2015/16,2016-05-14,Porto,Boavista,Casa,4,0,V,34
+2015/16,2016-05-15,Benfica,Nacional,Casa,4,1,V,34
+2015/16,2016-05-15,Sporting,Braga,Fora,4,0,V,34
+2016/17,2016-08-12,Porto,Rio Ave,Fora,3,1,V,1
+2016/17,2016-08-13,Benfica,Tondela,Fora,2,0,V,1
+2016/17,2016-08-13,Sporting,Marítimo,Casa,2,0,V,1
+2016/17,2016-08-20,Porto,Estoril,Casa,1,0,V,2
+2016/17,2016-08-20,Sporting,Paços de Ferreira,Fora,1,0,V,2
+2016/17,2016-08-21,Benfica,Vitória FC,Casa,1,1,E,2
+2016/17,2016-08-27,Benfica,Nacional,Fora,3,1,V,3
+2016/17,2016-08-28,Porto,Sporting,Fora,1,2,D,3
+2016/17,2016-08-28,Sporting,Porto,Casa,2,1,V,3
+2016/17,2016-09-09,Benfica,Arouca,Fora,2,1,V,4
+2016/17,2016-09-10,Porto,Vitória SC,Casa,3,0,V,4
+2016/17,2016-09-10,Sporting,Moreirense,Casa,3,0,V,4
+2016/17,2016-09-18,Porto,Tondela,Fora,0,0,E,5
+2016/17,2016-09-18,Sporting,Rio Ave,Fora,1,3,D,5
+2016/17,2016-09-19,Benfica,Braga,Casa,3,1,V,5
+2016/17,2016-09-23,Porto,Boavista,Casa,3,1,V,6
+2016/17,2016-09-23,Sporting,Estoril,Casa,4,2,V,6
+2016/17,2016-09-24,Benfica,Chaves,Fora,2,0,V,6
+2016/17,2016-10-01,Porto,Nacional,Fora,4,0,V,7
+2016/17,2016-10-01,Sporting,Vitória SC,Fora,3,3,E,7
+2016/17,2016-10-02,Benfica,Feirense,Casa,4,0,V,7
+2016/17,2016-10-22,Porto,Arouca,Casa,3,0,V,8
+2016/17,2016-10-22,Sporting,Tondela,Casa,1,1,E,8
+2016/17,2016-10-23,Benfica,Belenenses,Fora,2,0,V,8
+2016/17,2016-10-28,Benfica,Paços de Ferreira,Casa,3,0,V,9
+2016/17,2016-10-28,Sporting,Nacional,Fora,0,0,E,9
+2016/17,2016-10-29,Porto,Vitória FC,Fora,0,0,E,9
+2016/17,2016-11-06,Benfica,Porto,Fora,1,1,E,10
+2016/17,2016-11-06,Porto,Benfica,Casa,1,1,E,10
+2016/17,2016-11-06,Sporting,Arouca,Casa,3,0,V,10
+2016/17,2016-11-26,Porto,Belenenses,Fora,0,0,E,11
+2016/17,2016-11-26,Sporting,Boavista,Fora,1,0,V,11
+2016/17,2016-11-27,Benfica,Moreirense,Casa,3,0,V,11
+2016/17,2016-12-02,Benfica,Marítimo,Fora,1,2,D,12
+2016/17,2016-12-03,Porto,Braga,Casa,1,0,V,12
+2016/17,2016-12-03,Sporting,Vitória FC,Casa,2,0,V,12
+2016/17,2016-12-11,Benfica,Sporting,Casa,2,1,V,13
+2016/17,2016-12-11,Porto,Feirense,Fora,4,0,V,13
+2016/17,2016-12-11,Sporting,Benfica,Fora,1,2,D,13
+2016/17,2016-12-15,Porto,Marítimo,Casa,2,1,V,14
+2016/17,2016-12-17,Benfica,Estoril,Fora,1,0,V,14
+2016/17,2016-12-18,Sporting,Braga,Casa,0,1,D,14
+2016/17,2016-12-19,Porto,Chaves,Casa,2,1,V,15
+2016/17,2016-12-21,Benfica,Rio Ave,Casa,2,0,V,15
+2016/17,2016-12-22,Sporting,Belenenses,Fora,1,0,V,15
+2016/17,2017-01-07,Benfica,Vitória SC,Fora,2,0,V,16
+2016/17,2017-01-07,Porto,Paços de Ferreira,Fora,0,0,E,16
+2016/17,2017-01-08,Sporting,Feirense,Casa,2,1,V,16
+2016/17,2017-01-14,Benfica,Boavista,Casa,3,3,E,17
+2016/17,2017-01-14,Sporting,Chaves,Fora,2,2,E,17
+2016/17,2017-01-15,Porto,Moreirense,Casa,3,0,V,17
+2016/17,2017-01-21,Porto,Rio Ave,Casa,4,2,V,18
+2016/17,2017-01-21,Sporting,Marítimo,Fora,2,2,E,18
+2016/17,2017-01-22,Benfica,Tondela,Casa,4,0,V,18
+2016/17,2017-01-28,Porto,Estoril,Fora,2,1,V,19
+2016/17,2017-01-28,Sporting,Paços de Ferreira,Casa,4,2,V,19
+2016/17,2017-01-30,Benfica,Vitória FC,Fora,0,1,D,19
+2016/17,2017-02-04,Porto,Sporting,Casa,2,1,V,20
+2016/17,2017-02-04,Sporting,Porto,Fora,1,2,D,20
+2016/17,2017-02-05,Benfica,Nacional,Casa,3,0,V,20
+2016/17,2017-02-10,Benfica,Arouca,Casa,3,0,V,21
+2016/17,2017-02-11,Porto,Vitória SC,Fora,2,0,V,21
+2016/17,2017-02-12,Sporting,Moreirense,Fora,3,2,V,21
+2016/17,2017-02-17,Porto,Tondela,Casa,4,0,V,22
+2016/17,2017-02-18,Sporting,Rio Ave,Casa,1,0,V,22
+2016/17,2017-02-19,Benfica,Braga,Fora,1,0,V,22
+2016/17,2017-02-24,Benfica,Chaves,Casa,3,1,V,23
+2016/17,2017-02-25,Sporting,Estoril,Fora,2,0,V,23
+2016/17,2017-02-26,Porto,Boavista,Fora,1,0,V,23
+2016/17,2017-03-04,Benfica,Feirense,Fora,1,0,V,24
+2016/17,2017-03-04,Porto,Nacional,Casa,7,0,V,24
+2016/17,2017-03-05,Sporting,Vitória SC,Casa,1,1,E,24
+2016/17,2017-03-10,Porto,Arouca,Fora,4,0,V,25
+2016/17,2017-03-11,Sporting,Tondela,Fora,4,1,V,25
+2016/17,2017-03-13,Benfica,Belenenses,Casa,4,0,V,25
+2016/17,2017-03-18,Benfica,Paços de Ferreira,Fora,0,0,E,26
+2016/17,2017-03-18,Sporting,Nacional,Casa,2,0,V,26
+2016/17,2017-03-19,Porto,Vitória FC,Casa,1,1,E,26
+2016/17,2017-04-01,Benfica,Porto,Casa,1,1,E,27
+2016/17,2017-04-01,Porto,Benfica,Fora,1,1,E,27
+2016/17,2017-04-02,Sporting,Arouca,Fora,2,1,V,27
+2016/17,2017-04-08,Porto,Belenenses,Casa,3,0,V,28
+2016/17,2017-04-08,Sporting,Boavista,Casa,4,0,V,28
+2016/17,2017-04-09,Benfica,Moreirense,Fora,1,0,V,28
+2016/17,2017-04-14,Benfica,Marítimo,Casa,3,0,V,29
+2016/17,2017-04-14,Sporting,Vitória FC,Fora,3,0,V,29
+2016/17,2017-04-15,Porto,Braga,Fora,1,1,E,29
+2016/17,2017-04-22,Benfica,Sporting,Fora,1,1,E,30
+2016/17,2017-04-22,Sporting,Benfica,Casa,1,1,E,30
+2016/17,2017-04-23,Porto,Feirense,Casa,0,0,E,30
+2016/17,2017-04-29,Benfica,Estoril,Casa,2,1,V,31
+2016/17,2017-04-29,Porto,Chaves,Fora,2,0,V,31
+2016/17,2017-04-30,Sporting,Braga,Fora,3,2,V,31
+2016/17,2017-05-06,Porto,Marítimo,Fora,1,1,E,32
+2016/17,2017-05-07,Benfica,Rio Ave,Fora,1,0,V,32
+2016/17,2017-05-07,Sporting,Belenenses,Casa,1,3,D,32
+2016/17,2017-05-13,Benfica,Vitória SC,Casa,5,0,V,33
+2016/17,2017-05-13,Sporting,Feirense,Fora,1,2,D,33
+2016/17,2017-05-14,Porto,Paços de Ferreira,Casa,4,1,V,33
+2016/17,2017-05-20,Benfica,Boavista,Fora,2,2,E,34
+2016/17,2017-05-21,Porto,Moreirense,Fora,1,3,D,34
+2016/17,2017-05-21,Sporting,Chaves,Casa,4,1,V,34
+2017/18,2017-08-06,Sporting,Aves,Fora,2,0,V,1
+2017/18,2017-08-09,Benfica,Braga,Casa,3,1,V,1
+2017/18,2017-08-09,Porto,Estoril,Casa,4,0,V,1
+2017/18,2017-08-11,Sporting,Vitória FC,Casa,1,0,V,2
+2017/18,2017-08-13,Porto,Tondela,Fora,1,0,V,2
+2017/18,2017-08-14,Benfica,Chaves,Fora,1,0,V,2
+2017/18,2017-08-19,Benfica,Belenenses,Casa,5,0,V,3
+2017/18,2017-08-19,Sporting,Vitória SC,Fora,5,0,V,3
+2017/18,2017-08-20,Porto,Moreirense,Casa,3,0,V,3
+2017/18,2017-08-26,Benfica,Rio Ave,Fora,1,1,E,4
+2017/18,2017-08-27,Porto,Braga,Fora,1,0,V,4
+2017/18,2017-08-27,Sporting,Estoril,Casa,2,1,V,4
+2017/18,2017-09-08,Benfica,Portimonense,Casa,2,1,V,5
+2017/18,2017-09-08,Sporting,Feirense,Fora,3,2,V,5
+2017/18,2017-09-09,Porto,Chaves,Casa,3,0,V,5
+2017/18,2017-09-16,Benfica,Boavista,Fora,1,2,D,6
+2017/18,2017-09-16,Sporting,Tondela,Casa,2,0,V,6
+2017/18,2017-09-17,Porto,Rio Ave,Fora,2,1,V,6
+2017/18,2017-09-22,Porto,Portimonense,Casa,5,2,V,7
+2017/18,2017-09-23,Benfica,Paços de Ferreira,Casa,2,0,V,7
+2017/18,2017-09-23,Sporting,Moreirense,Fora,1,1,E,7
+2017/18,2017-10-01,Benfica,Marítimo,Fora,1,1,E,8
+2017/18,2017-10-01,Porto,Sporting,Fora,0,0,E,8
+2017/18,2017-10-01,Sporting,Porto,Casa,0,0,E,8
+2017/18,2017-10-21,Porto,Paços de Ferreira,Casa,6,1,V,9
+2017/18,2017-10-22,Benfica,Aves,Fora,3,1,V,9
+2017/18,2017-10-22,Sporting,Chaves,Casa,5,1,V,9
+2017/18,2017-10-27,Benfica,Feirense,Casa,1,0,V,10
+2017/18,2017-10-27,Sporting,Rio Ave,Fora,1,0,V,10
+2017/18,2017-10-28,Porto,Boavista,Fora,3,0,V,10
+2017/18,2017-11-04,Porto,Belenenses,Casa,2,0,V,11
+2017/18,2017-11-05,Benfica,Vitória SC,Fora,3,1,V,11
+2017/18,2017-11-05,Sporting,Braga,Casa,2,2,E,11
+2017/18,2017-11-25,Porto,Aves,Fora,1,1,E,12
+2017/18,2017-11-26,Benfica,Vitória FC,Casa,6,0,V,12
+2017/18,2017-11-26,Sporting,Paços de Ferreira,Fora,2,1,V,12
+2017/18,2017-12-01,Benfica,Porto,Fora,0,0,E,13
+2017/18,2017-12-01,Porto,Benfica,Casa,0,0,E,13
+2017/18,2017-12-01,Sporting,Belenenses,Casa,1,0,V,13
+2017/18,2017-12-09,Benfica,Estoril,Casa,3,1,V,14
+2017/18,2017-12-09,Sporting,Boavista,Fora,3,1,V,14
+2017/18,2017-12-10,Porto,Vitória FC,Fora,5,0,V,14
+2017/18,2017-12-17,Benfica,Tondela,Fora,5,1,V,15
+2017/18,2017-12-17,Sporting,Portimonense,Casa,2,0,V,15
+2017/18,2017-12-18,Porto,Marítimo,Casa,3,1,V,15
+2017/18,2018-01-03,Benfica,Sporting,Casa,1,1,E,16
+2017/18,2018-01-03,Porto,Feirense,Fora,2,1,V,16
+2017/18,2018-01-03,Sporting,Benfica,Fora,1,1,E,16
+2017/18,2018-01-07,Benfica,Moreirense,Fora,2,0,V,17
+2017/18,2018-01-07,Porto,Vitória SC,Casa,4,2,V,17
+2017/18,2018-01-07,Sporting,Marítimo,Casa,5,0,V,17
+2017/18,2018-01-13,Benfica,Braga,Fora,3,1,V,18
+2017/18,2018-01-14,Sporting,Aves,Casa,3,0,V,18
+2017/18,2018-01-19,Porto,Tondela,Casa,1,0,V,18
+2017/18,2018-01-19,Sporting,Vitória FC,Fora,1,1,E,19
+2017/18,2018-01-20,Benfica,Chaves,Casa,3,0,V,19
+2017/18,2018-01-29,Benfica,Belenenses,Fora,1,1,E,20
+2017/18,2018-01-30,Porto,Moreirense,Fora,0,0,E,19
+2017/18,2018-01-31,Sporting,Vitória SC,Casa,1,0,V,20
+2017/18,2018-02-03,Benfica,Rio Ave,Casa,5,1,V,21
+2017/18,2018-02-03,Porto,Braga,Casa,3,1,V,20
+2017/18,2018-02-04,Sporting,Estoril,Fora,0,2,D,21
+2017/18,2018-02-10,Benfica,Portimonense,Fora,3,1,V,22
+2017/18,2018-02-11,Porto,Chaves,Fora,4,0,V,21
+2017/18,2018-02-11,Sporting,Feirense,Casa,2,0,V,22
+2017/18,2018-02-17,Benfica,Boavista,Casa,4,0,V,23
+2017/18,2018-02-18,Porto,Rio Ave,Casa,5,0,V,22
+2017/18,2018-02-19,Sporting,Tondela,Fora,2,1,V,23
+2017/18,2018-02-21,Porto,Estoril,Fora,3,1,V,23
+2017/18,2018-02-24,Benfica,Paços de Ferreira,Fora,3,1,V,24
+2017/18,2018-02-25,Porto,Portimonense,Fora,5,1,V,24
+2017/18,2018-02-26,Sporting,Moreirense,Casa,1,0,V,24
+2017/18,2018-03-02,Porto,Sporting,Casa,2,1,V,25
+2017/18,2018-03-02,Sporting,Porto,Fora,1,2,D,25
+2017/18,2018-03-03,Benfica,Marítimo,Casa,5,0,V,25
+2017/18,2018-03-10,Benfica,Aves,Casa,2,0,V,26
+2017/18,2018-03-11,Porto,Paços de Ferreira,Fora,0,1,D,26
+2017/18,2018-03-12,Sporting,Chaves,Fora,2,1,V,26
+2017/18,2018-03-17,Benfica,Feirense,Fora,2,0,V,27
+2017/18,2018-03-17,Porto,Boavista,Casa,2,0,V,27
+2017/18,2018-03-18,Sporting,Rio Ave,Casa,2,0,V,27
+2017/18,2018-03-31,Benfica,Vitória SC,Casa,2,0,V,28
+2017/18,2018-03-31,Sporting,Braga,Fora,0,1,D,28
+2017/18,2018-04-02,Porto,Belenenses,Fora,0,2,D,28
+2017/18,2018-04-07,Benfica,Vitória FC,Fora,2,1,V,29
+2017/18,2018-04-08,Porto,Aves,Casa,2,0,V,29
+2017/18,2018-04-08,Sporting,Paços de Ferreira,Casa,2,0,V,29
+2017/18,2018-04-15,Benfica,Porto,Casa,0,1,D,30
+2017/18,2018-04-15,Porto,Benfica,Fora,1,0,V,30
+2017/18,2018-04-15,Sporting,Belenenses,Fora,4,3,V,30
+2017/18,2018-04-21,Benfica,Estoril,Fora,2,1,V,31
+2017/18,2018-04-22,Sporting,Boavista,Casa,1,0,V,31
+2017/18,2018-04-23,Porto,Vitória FC,Casa,5,1,V,31
+2017/18,2018-04-28,Benfica,Tondela,Casa,2,3,D,32
+2017/18,2018-04-28,Sporting,Portimonense,Fora,2,1,V,32
+2017/18,2018-04-29,Porto,Marítimo,Fora,1,0,V,32
+2017/18,2018-05-05,Benfica,Sporting,Fora,0,0,E,33
+2017/18,2018-05-05,Sporting,Benfica,Casa,0,0,E,33
+2017/18,2018-05-06,Porto,Feirense,Casa,2,1,V,33
+2017/18,2018-05-12,Porto,Vitória SC,Fora,1,0,V,34
+2017/18,2018-05-13,Benfica,Moreirense,Casa,1,0,V,34
+2017/18,2018-05-13,Sporting,Marítimo,Fora,1,2,D,34
+2018/19,2018-08-10,Benfica,Vitória SC,Casa,3,2,V,1
+2018/19,2018-08-11,Porto,Chaves,Casa,5,0,V,1
+2018/19,2018-08-12,Sporting,Moreirense,Fora,3,1,V,1
+2018/19,2018-08-18,Benfica,Boavista,Fora,2,0,V,2
+2018/19,2018-08-18,Sporting,Vitória FC,Casa,2,1,V,2
+2018/19,2018-08-19,Porto,Belenenses,Fora,3,2,V,2
+2018/19,2018-08-25,Benfica,Sporting,Casa,1,1,E,3
+2018/19,2018-08-25,Porto,Vitória SC,Casa,2,3,D,3
+2018/19,2018-08-25,Sporting,Benfica,Fora,1,1,E,3
+2018/19,2018-09-01,Sporting,Feirense,Casa,1,0,V,4
+2018/19,2018-09-02,Benfica,Nacional,Fora,4,0,V,4
+2018/19,2018-09-02,Porto,Moreirense,Casa,3,0,V,4
+2018/19,2018-09-22,Porto,Vitória FC,Fora,2,0,V,5
+2018/19,2018-09-23,Benfica,Aves,Casa,2,0,V,5
+2018/19,2018-09-24,Sporting,Braga,Fora,0,1,D,5
+2018/19,2018-09-27,Benfica,Chaves,Fora,2,2,E,6
+2018/19,2018-09-28,Porto,Tondela,Casa,1,0,V,6
+2018/19,2018-09-29,Sporting,Marítimo,Casa,2,0,V,6
+2018/19,2018-10-07,Benfica,Porto,Casa,1,0,V,7
+2018/19,2018-10-07,Porto,Benfica,Fora,0,1,D,7
+2018/19,2018-10-07,Sporting,Portimonense,Fora,2,4,D,7
+2018/19,2018-10-27,Benfica,Belenenses,Fora,0,2,D,8
+2018/19,2018-10-28,Porto,Feirense,Casa,2,0,V,8
+2018/19,2018-10-28,Sporting,Boavista,Casa,3,0,V,8
+2018/19,2018-11-02,Benfica,Moreirense,Casa,1,3,D,9
+2018/19,2018-11-03,Porto,Marítimo,Fora,2,0,V,9
+2018/19,2018-11-04,Sporting,Santa Clara,Fora,2,1,V,9
+2018/19,2018-11-10,Porto,Braga,Casa,1,0,V,10
+2018/19,2018-11-11,Benfica,Tondela,Fora,3,1,V,10
+2018/19,2018-11-11,Sporting,Chaves,Casa,2,1,V,10
+2018/19,2018-12-01,Benfica,Feirense,Casa,4,0,V,11
+2018/19,2018-12-02,Porto,Boavista,Fora,1,0,V,11
+2018/19,2018-12-03,Sporting,Rio Ave,Fora,3,1,V,11
+2018/19,2018-12-07,Porto,Portimonense,Casa,4,1,V,12
+2018/19,2018-12-08,Benfica,Vitória FC,Fora,1,0,V,12
+2018/19,2018-12-09,Sporting,Aves,Casa,4,1,V,12
+2018/19,2018-12-15,Porto,Santa Clara,Fora,2,1,V,13
+2018/19,2018-12-16,Benfica,Marítimo,Fora,1,0,V,13
+2018/19,2018-12-16,Sporting,Nacional,Casa,5,2,V,13
+2018/19,2018-12-23,Benfica,Braga,Casa,6,2,V,14
+2018/19,2018-12-23,Porto,Rio Ave,Casa,2,1,V,14
+2018/19,2018-12-23,Sporting,Vitória SC,Fora,0,1,D,14
+2018/19,2019-01-02,Benfica,Portimonense,Fora,0,2,D,15
+2018/19,2019-01-03,Porto,Aves,Fora,1,0,V,15
+2018/19,2019-01-03,Sporting,Belenenses,Casa,2,1,V,15
+2018/19,2019-01-06,Benfica,Rio Ave,Casa,4,2,V,16
+2018/19,2019-01-07,Porto,Nacional,Casa,3,1,V,16
+2018/19,2019-01-07,Sporting,Tondela,Fora,1,2,D,16
+2018/19,2019-01-11,Benfica,Santa Clara,Fora,2,0,V,17
+2018/19,2019-01-12,Porto,Sporting,Fora,0,0,E,17
+2018/19,2019-01-12,Sporting,Porto,Casa,0,0,E,17
+2018/19,2019-01-18,Benfica,Vitória SC,Fora,1,0,V,18
+2018/19,2019-01-18,Porto,Chaves,Fora,4,1,V,18
+2018/19,2019-01-19,Sporting,Moreirense,Casa,2,1,V,18
+2018/19,2019-01-29,Benfica,Boavista,Casa,5,1,V,19
+2018/19,2019-01-30,Porto,Belenenses,Casa,3,0,V,19
+2018/19,2019-01-30,Sporting,Vitória FC,Fora,1,1,E,19
+2018/19,2019-02-03,Benfica,Sporting,Fora,4,2,V,20
+2018/19,2019-02-03,Porto,Vitória SC,Fora,0,0,E,20
+2018/19,2019-02-03,Sporting,Benfica,Casa,2,4,D,20
+2018/19,2019-02-08,Porto,Moreirense,Fora,1,1,E,21
+2018/19,2019-02-10,Benfica,Nacional,Casa,10,0,V,21
+2018/19,2019-02-10,Sporting,Feirense,Fora,3,1,V,21
+2018/19,2019-02-16,Porto,Vitória FC,Casa,2,0,V,22
+2018/19,2019-02-17,Sporting,Braga,Casa,3,0,V,22
+2018/19,2019-02-18,Benfica,Aves,Fora,3,0,V,22
+2018/19,2019-02-22,Porto,Tondela,Fora,3,0,V,23
+2018/19,2019-02-25,Benfica,Chaves,Casa,4,0,V,23
+2018/19,2019-02-25,Sporting,Marítimo,Fora,0,0,E,23
+2018/19,2019-03-02,Benfica,Porto,Fora,2,1,V,24
+2018/19,2019-03-02,Porto,Benfica,Casa,1,2,D,24
+2018/19,2019-03-03,Sporting,Portimonense,Casa,3,1,V,24
+2018/19,2019-03-09,Sporting,Boavista,Fora,2,1,V,25
+2018/19,2019-03-10,Porto,Feirense,Fora,2,1,V,25
+2018/19,2019-03-11,Benfica,Belenenses,Casa,2,2,E,25
+2018/19,2019-03-15,Sporting,Santa Clara,Casa,1,0,V,26
+2018/19,2019-03-16,Porto,Marítimo,Casa,3,0,V,26
+2018/19,2019-03-17,Benfica,Moreirense,Fora,4,0,V,26
+2018/19,2019-03-30,Benfica,Tondela,Casa,1,0,V,27
+2018/19,2019-03-30,Porto,Braga,Fora,3,2,V,27
+2018/19,2019-03-30,Sporting,Chaves,Fora,3,1,V,27
+2018/19,2019-04-05,Porto,Boavista,Casa,2,0,V,28
+2018/19,2019-04-07,Benfica,Feirense,Fora,4,1,V,28
+2018/19,2019-04-07,Sporting,Rio Ave,Casa,3,0,V,28
+2018/19,2019-04-13,Porto,Portimonense,Fora,3,0,V,29
+2018/19,2019-04-13,Sporting,Aves,Fora,3,1,V,29
+2018/19,2019-04-14,Benfica,Vitória FC,Casa,4,2,V,29
+2018/19,2019-04-19,Sporting,Nacional,Fora,1,0,V,30
+2018/19,2019-04-20,Porto,Santa Clara,Casa,1,0,V,30
+2018/19,2019-04-22,Benfica,Marítimo,Casa,6,0,V,30
+2018/19,2019-04-26,Porto,Rio Ave,Fora,2,2,E,31
+2018/19,2019-04-27,Sporting,Vitória SC,Casa,2,0,V,31
+2018/19,2019-04-28,Benfica,Braga,Fora,4,1,V,31
+2018/19,2019-05-04,Benfica,Portimonense,Casa,5,1,V,32
+2018/19,2019-05-04,Porto,Aves,Casa,4,0,V,32
+2018/19,2019-05-05,Sporting,Belenenses,Fora,8,1,V,32
+2018/19,2019-05-11,Sporting,Tondela,Casa,1,1,E,33
+2018/19,2019-05-12,Benfica,Rio Ave,Fora,3,2,V,33
+2018/19,2019-05-12,Porto,Nacional,Fora,4,0,V,33
+2018/19,2019-05-18,Benfica,Santa Clara,Casa,4,1,V,34
+2018/19,2019-05-18,Porto,Sporting,Casa,2,1,V,34
+2018/19,2019-05-18,Sporting,Porto,Fora,1,2,D,34
+2019/20,2019-08-10,Benfica,Paços de Ferreira,Casa,5,0,V,1
+2019/20,2019-08-10,Porto,Gil Vicente,Fora,1,2,D,1
+2019/20,2019-08-11,Sporting,Marítimo,Fora,1,1,E,1
+2019/20,2019-08-17,Benfica,Belenenses,Fora,2,0,V,2
+2019/20,2019-08-17,Porto,Vitória FC,Casa,4,0,V,2
+2019/20,2019-08-18,Sporting,Braga,Casa,2,1,V,2
+2019/20,2019-08-24,Benfica,Porto,Casa,0,2,D,3
+2019/20,2019-08-24,Porto,Benfica,Fora,2,0,V,3
+2019/20,2019-08-25,Sporting,Portimonense,Fora,3,1,V,3
+2019/20,2019-08-31,Sporting,Rio Ave,Casa,2,3,D,4
+2019/20,2019-09-01,Benfica,Braga,Fora,4,0,V,4
+2019/20,2019-09-01,Porto,Vitória SC,Casa,3,0,V,4
+2019/20,2019-09-14,Benfica,Gil Vicente,Casa,2,0,V,5
+2019/20,2019-09-15,Porto,Portimonense,Fora,3,2,V,5
+2019/20,2019-09-15,Sporting,Boavista,Fora,1,1,E,5
+2019/20,2019-09-21,Benfica,Moreirense,Fora,2,1,V,6
+2019/20,2019-09-22,Porto,Santa Clara,Casa,2,0,V,6
+2019/20,2019-09-23,Sporting,Famalicão,Casa,1,2,D,6
+2019/20,2019-09-28,Benfica,Vitória FC,Casa,1,0,V,7
+2019/20,2019-09-29,Porto,Rio Ave,Fora,1,0,V,7
+2019/20,2019-09-30,Sporting,Aves,Fora,1,0,V,7
+2019/20,2019-10-27,Benfica,Tondela,Fora,1,0,V,8
+2019/20,2019-10-27,Porto,Famalicão,Casa,3,0,V,8
+2019/20,2019-10-27,Sporting,Vitória SC,Casa,3,1,V,8
+2019/20,2019-10-30,Benfica,Portimonense,Casa,4,0,V,9
+2019/20,2019-10-30,Porto,Marítimo,Fora,1,1,E,9
+2019/20,2019-10-31,Sporting,Paços de Ferreira,Fora,2,1,V,9
+2019/20,2019-11-02,Benfica,Rio Ave,Casa,2,0,V,10
+2019/20,2019-11-03,Porto,Aves,Casa,1,0,V,10
+2019/20,2019-11-03,Sporting,Tondela,Fora,0,1,D,10
+2019/20,2019-11-09,Benfica,Santa Clara,Fora,2,1,V,11
+2019/20,2019-11-10,Porto,Boavista,Fora,1,0,V,11
+2019/20,2019-11-10,Sporting,Belenenses,Casa,2,0,V,11
+2019/20,2019-11-30,Benfica,Marítimo,Casa,4,0,V,12
+2019/20,2019-12-01,Sporting,Gil Vicente,Fora,1,3,D,12
+2019/20,2019-12-02,Porto,Paços de Ferreira,Casa,2,0,V,12
+2019/20,2019-12-06,Benfica,Boavista,Fora,4,1,V,13
+2019/20,2019-12-08,Porto,Belenenses,Fora,1,1,E,13
+2019/20,2019-12-08,Sporting,Moreirense,Casa,1,0,V,13
+2019/20,2019-12-14,Benfica,Famalicão,Casa,4,0,V,14
+2019/20,2019-12-16,Porto,Tondela,Casa,3,0,V,14
+2019/20,2019-12-16,Sporting,Santa Clara,Fora,4,0,V,14
+2019/20,2020-01-04,Benfica,Vitória SC,Fora,1,0,V,15
+2019/20,2020-01-05,Porto,Sporting,Fora,2,1,V,15
+2019/20,2020-01-05,Sporting,Porto,Casa,1,2,D,15
+2019/20,2020-01-10,Benfica,Aves,Casa,2,1,V,16
+2019/20,2020-01-10,Porto,Moreirense,Fora,4,2,V,16
+2019/20,2020-01-11,Sporting,Vitória FC,Fora,3,1,V,16
+2019/20,2020-01-17,Benfica,Sporting,Fora,2,0,V,17
+2019/20,2020-01-17,Porto,Braga,Casa,1,2,D,17
+2019/20,2020-01-17,Sporting,Benfica,Casa,0,2,D,17
+2019/20,2020-01-26,Benfica,Paços de Ferreira,Fora,2,0,V,18
+2019/20,2020-01-27,Sporting,Marítimo,Casa,1,0,V,18
+2019/20,2020-01-28,Porto,Gil Vicente,Casa,2,1,V,18
+2019/20,2020-01-31,Benfica,Belenenses,Casa,3,2,V,19
+2019/20,2020-02-01,Porto,Vitória FC,Fora,4,0,V,19
+2019/20,2020-02-02,Sporting,Braga,Fora,0,1,D,19
+2019/20,2020-02-08,Benfica,Porto,Fora,2,3,D,20
+2019/20,2020-02-08,Porto,Benfica,Casa,3,2,V,20
+2019/20,2020-02-09,Sporting,Portimonense,Casa,2,1,V,20
+2019/20,2020-02-15,Benfica,Braga,Casa,0,1,D,21
+2019/20,2020-02-15,Sporting,Rio Ave,Fora,1,1,E,21
+2019/20,2020-02-16,Porto,Vitória SC,Fora,2,1,V,21
+2019/20,2020-02-23,Porto,Portimonense,Casa,1,0,V,22
+2019/20,2020-02-23,Sporting,Boavista,Casa,2,0,V,22
+2019/20,2020-02-24,Benfica,Gil Vicente,Fora,1,0,V,22
+2019/20,2020-03-02,Benfica,Moreirense,Casa,1,1,E,23
+2019/20,2020-03-02,Porto,Santa Clara,Fora,2,0,V,23
+2019/20,2020-03-03,Sporting,Famalicão,Fora,1,3,D,23
+2019/20,2020-03-07,Benfica,Vitória FC,Fora,1,1,E,24
+2019/20,2020-03-07,Porto,Rio Ave,Casa,1,1,E,24
+2019/20,2020-03-08,Sporting,Aves,Casa,2,0,V,24
+2019/20,2020-06-03,Porto,Famalicão,Fora,1,2,D,25
+2019/20,2020-06-04,Benfica,Tondela,Casa,0,0,E,25
+2019/20,2020-06-04,Sporting,Vitória SC,Fora,2,2,E,25
+2019/20,2020-06-10,Benfica,Portimonense,Fora,2,2,E,26
+2019/20,2020-06-10,Porto,Marítimo,Casa,1,0,V,26
+2019/20,2020-06-12,Sporting,Paços de Ferreira,Casa,1,0,V,26
+2019/20,2020-06-16,Porto,Aves,Fora,0,0,E,27
+2019/20,2020-06-17,Benfica,Rio Ave,Fora,2,1,V,27
+2019/20,2020-06-18,Sporting,Tondela,Casa,2,0,V,27
+2019/20,2020-06-23,Benfica,Santa Clara,Casa,3,4,D,28
+2019/20,2020-06-23,Porto,Boavista,Casa,4,0,V,28
+2019/20,2020-06-26,Sporting,Belenenses,Fora,3,1,V,28
+2019/20,2020-06-29,Benfica,Marítimo,Fora,0,2,D,29
+2019/20,2020-06-29,Porto,Paços de Ferreira,Fora,1,0,V,29
+2019/20,2020-07-01,Sporting,Gil Vicente,Casa,2,1,V,29
+2019/20,2020-07-04,Benfica,Boavista,Casa,3,1,V,30
+2019/20,2020-07-05,Porto,Belenenses,Casa,5,0,V,30
+2019/20,2020-07-06,Sporting,Moreirense,Fora,0,0,E,30
+2019/20,2020-07-09,Benfica,Famalicão,Fora,1,1,E,31
+2019/20,2020-07-09,Porto,Tondela,Fora,3,1,V,31
+2019/20,2020-07-10,Sporting,Santa Clara,Casa,1,0,V,31
+2019/20,2020-07-14,Benfica,Vitória SC,Casa,2,0,V,32
+2019/20,2020-07-15,Porto,Sporting,Casa,2,0,V,32
+2019/20,2020-07-15,Sporting,Porto,Fora,0,2,D,32
+2019/20,2020-07-20,Porto,Moreirense,Casa,6,1,V,33
+2019/20,2020-07-21,Benfica,Aves,Fora,4,0,V,33
+2019/20,2020-07-21,Sporting,Vitória FC,Casa,0,0,E,33
+2019/20,2020-07-25,Benfica,Sporting,Casa,2,1,V,34
+2019/20,2020-07-25,Porto,Braga,Fora,1,2,D,34
+2019/20,2020-07-25,Sporting,Benfica,Fora,1,2,D,34
+2020/21,2020-09-18,Benfica,Famalicão,Fora,5,1,V,1
+2020/21,2020-09-19,Porto,Braga,Casa,3,1,V,1
+2020/21,2020-09-26,Benfica,Moreirense,Casa,2,0,V,2
+2020/21,2020-09-26,Porto,Boavista,Fora,5,0,V,2
+2020/21,2020-09-27,Sporting,Paços de Ferreira,Fora,2,0,V,1
+2020/21,2020-10-03,Porto,Marítimo,Casa,2,3,D,3
+2020/21,2020-10-04,Benfica,Farense,Casa,3,2,V,3
+2020/21,2020-10-04,Sporting,Portimonense,Fora,2,0,V,2
+2020/21,2020-10-17,Porto,Sporting,Fora,2,2,E,4
+2020/21,2020-10-17,Sporting,Porto,Casa,2,2,E,3
+2020/21,2020-10-18,Benfica,Rio Ave,Fora,3,0,V,4
+2020/21,2020-10-24,Porto,Gil Vicente,Casa,1,0,V,5
+2020/21,2020-10-24,Sporting,Santa Clara,Fora,2,1,V,4
+2020/21,2020-10-26,Benfica,Belenenses,Casa,2,0,V,5
+2020/21,2020-10-28,Sporting,Gil Vicente,Casa,3,1,V,5
+2020/21,2020-10-30,Porto,Paços de Ferreira,Fora,2,3,D,6
+2020/21,2020-11-01,Sporting,Tondela,Casa,4,0,V,6
+2020/21,2020-11-02,Benfica,Boavista,Fora,0,3,D,6
+2020/21,2020-11-07,Sporting,Vitória SC,Fora,4,0,V,7
+2020/21,2020-11-08,Benfica,Braga,Casa,2,3,D,7
+2020/21,2020-11-08,Porto,Portimonense,Casa,3,1,V,7
+2020/21,2020-11-28,Porto,Santa Clara,Fora,1,0,V,8
+2020/21,2020-11-28,Sporting,Moreirense,Casa,2,1,V,8
+2020/21,2020-11-30,Benfica,Marítimo,Fora,2,1,V,8
+2020/21,2020-12-05,Porto,Tondela,Casa,4,3,V,9
+2020/21,2020-12-05,Sporting,Famalicão,Fora,2,2,E,9
+2020/21,2020-12-06,Benfica,Paços de Ferreira,Casa,2,1,V,9
+2020/21,2020-12-19,Sporting,Farense,Casa,1,0,V,10
+2020/21,2020-12-20,Benfica,Gil Vicente,Fora,2,0,V,10
+2020/21,2020-12-20,Porto,Nacional,Casa,2,0,V,10
+2020/21,2020-12-27,Sporting,Belenenses,Fora,2,1,V,11
+2020/21,2020-12-29,Benfica,Portimonense,Casa,2,1,V,11
+2020/21,2020-12-29,Porto,Vitória SC,Fora,3,2,V,11
+2020/21,2021-01-02,Sporting,Braga,Casa,2,0,V,12
+2020/21,2021-01-03,Porto,Moreirense,Casa,3,0,V,12
+2020/21,2021-01-04,Benfica,Santa Clara,Fora,1,1,E,12
+2020/21,2021-01-08,Benfica,Tondela,Casa,2,0,V,13
+2020/21,2021-01-08,Porto,Famalicão,Fora,4,1,V,13
+2020/21,2021-01-08,Sporting,Nacional,Fora,2,0,V,13
+2020/21,2021-01-15,Benfica,Porto,Fora,1,1,E,14
+2020/21,2021-01-15,Porto,Benfica,Casa,1,1,E,14
+2020/21,2021-01-15,Sporting,Rio Ave,Casa,1,1,E,14
+2020/21,2021-01-25,Benfica,Nacional,Casa,1,1,E,15
+2020/21,2021-01-25,Porto,Farense,Fora,1,0,V,15
+2020/21,2021-01-26,Sporting,Boavista,Fora,2,0,V,15
+2020/21,2021-02-01,Benfica,Sporting,Fora,0,1,D,16
+2020/21,2021-02-01,Porto,Rio Ave,Casa,2,0,V,16
+2020/21,2021-02-01,Sporting,Benfica,Casa,1,0,V,16
+2020/21,2021-02-04,Porto,Belenenses,Fora,0,0,E,17
+2020/21,2021-02-05,Benfica,Vitória SC,Casa,0,0,E,17
+2020/21,2021-02-05,Sporting,Marítimo,Fora,2,0,V,17
+2020/21,2021-02-07,Porto,Braga,Fora,2,2,E,18
+2020/21,2021-02-08,Benfica,Famalicão,Casa,2,0,V,18
+2020/21,2021-02-09,Sporting,Gil Vicente,Fora,2,1,V,18
+2020/21,2021-02-13,Porto,Boavista,Casa,2,2,E,19
+2020/21,2021-02-14,Benfica,Moreirense,Fora,1,1,E,19
+2020/21,2021-02-15,Sporting,Paços de Ferreira,Casa,2,0,V,19
+2020/21,2021-02-20,Sporting,Portimonense,Casa,2,0,V,20
+2020/21,2021-02-21,Benfica,Farense,Fora,0,0,E,20
+2020/21,2021-02-22,Porto,Marítimo,Fora,2,1,V,20
+2020/21,2021-02-27,Porto,Sporting,Casa,0,0,E,21
+2020/21,2021-02-27,Sporting,Porto,Fora,0,0,E,21
+2020/21,2021-03-01,Benfica,Rio Ave,Casa,2,0,V,21
+2020/21,2021-03-05,Sporting,Santa Clara,Casa,2,1,V,22
+2020/21,2021-03-06,Porto,Gil Vicente,Fora,2,0,V,22
+2020/21,2021-03-08,Benfica,Belenenses,Fora,3,0,V,22
+2020/21,2021-03-13,Benfica,Boavista,Casa,2,0,V,23
+2020/21,2021-03-13,Sporting,Tondela,Fora,1,0,V,23
+2020/21,2021-03-14,Porto,Paços de Ferreira,Casa,2,0,V,23
+2020/21,2021-03-20,Porto,Portimonense,Fora,2,1,V,24
+2020/21,2021-03-20,Sporting,Vitória SC,Casa,1,0,V,24
+2020/21,2021-03-21,Benfica,Braga,Fora,2,0,V,24
+2020/21,2021-04-03,Porto,Santa Clara,Casa,2,1,V,25
+2020/21,2021-04-05,Benfica,Marítimo,Casa,1,0,V,25
+2020/21,2021-04-05,Sporting,Moreirense,Fora,1,1,E,25
+2020/21,2021-04-10,Benfica,Paços de Ferreira,Fora,5,0,V,26
+2020/21,2021-04-10,Porto,Tondela,Fora,2,0,V,26
+2020/21,2021-04-11,Sporting,Famalicão,Casa,1,1,E,26
+2020/21,2021-04-16,Sporting,Farense,Fora,1,0,V,27
+2020/21,2021-04-17,Benfica,Gil Vicente,Casa,1,2,D,27
+2020/21,2021-04-18,Porto,Nacional,Fora,1,0,V,27
+2020/21,2021-04-21,Sporting,Belenenses,Casa,2,2,E,28
+2020/21,2021-04-22,Benfica,Portimonense,Fora,5,1,V,28
+2020/21,2021-04-22,Porto,Vitória SC,Casa,1,0,V,28
+2020/21,2021-04-25,Sporting,Braga,Fora,1,0,V,29
+2020/21,2021-04-26,Benfica,Santa Clara,Casa,2,1,V,29
+2020/21,2021-04-26,Porto,Moreirense,Fora,1,1,E,29
+2020/21,2021-04-30,Benfica,Tondela,Fora,2,0,V,30
+2020/21,2021-04-30,Porto,Famalicão,Casa,3,2,V,30
+2020/21,2021-05-01,Sporting,Nacional,Casa,2,0,V,30
+2020/21,2021-05-05,Sporting,Rio Ave,Fora,2,0,V,31
+2020/21,2021-05-06,Benfica,Porto,Casa,1,1,E,31
+2020/21,2021-05-06,Porto,Benfica,Fora,1,1,E,31
+2020/21,2021-05-10,Porto,Farense,Casa,5,1,V,32
+2020/21,2021-05-11,Benfica,Nacional,Fora,3,1,V,32
+2020/21,2021-05-11,Sporting,Boavista,Casa,1,0,V,32
+2020/21,2021-05-15,Benfica,Sporting,Casa,4,3,V,33
+2020/21,2021-05-15,Porto,Rio Ave,Fora,3,0,V,33
+2020/21,2021-05-15,Sporting,Benfica,Fora,3,4,D,33
+2020/21,2021-05-19,Benfica,Vitória SC,Fora,3,1,V,34
+2020/21,2021-05-19,Porto,Belenenses,Casa,4,0,V,34
+2020/21,2021-05-19,Sporting,Marítimo,Casa,5,1,V,34
+2021/22,2021-08-06,Sporting,Vizela,Casa,3,0,V,1
+2021/22,2021-08-07,Benfica,Moreirense,Fora,2,1,V,1
+2021/22,2021-08-08,Porto,Belenenses,Casa,2,0,V,1
+2021/22,2021-08-14,Benfica,Arouca,Casa,2,0,V,2
+2021/22,2021-08-14,Sporting,Braga,Fora,2,1,V,2
+2021/22,2021-08-15,Porto,Famalicão,Fora,2,1,V,2
+2021/22,2021-08-21,Benfica,Gil Vicente,Fora,2,0,V,3
+2021/22,2021-08-21,Sporting,Belenenses,Casa,2,0,V,3
+2021/22,2021-08-22,Porto,Marítimo,Fora,1,1,E,3
+2021/22,2021-08-28,Porto,Arouca,Casa,3,0,V,4
+2021/22,2021-08-28,Sporting,Famalicão,Fora,1,1,E,4
+2021/22,2021-08-29,Benfica,Tondela,Casa,2,1,V,4
+2021/22,2021-09-11,Benfica,Santa Clara,Fora,5,0,V,5
+2021/22,2021-09-11,Porto,Sporting,Fora,1,1,E,5
+2021/22,2021-09-11,Sporting,Porto,Casa,1,1,E,5
+2021/22,2021-09-19,Porto,Moreirense,Casa,5,0,V,6
+2021/22,2021-09-19,Sporting,Estoril,Fora,1,0,V,6
+2021/22,2021-09-20,Benfica,Boavista,Casa,3,1,V,6
+2021/22,2021-09-24,Porto,Gil Vicente,Fora,2,1,V,7
+2021/22,2021-09-24,Sporting,Marítimo,Casa,1,0,V,7
+2021/22,2021-09-25,Benfica,Vitória SC,Fora,3,1,V,7
+2021/22,2021-10-02,Porto,Paços de Ferreira,Casa,2,1,V,8
+2021/22,2021-10-02,Sporting,Arouca,Fora,2,1,V,8
+2021/22,2021-10-03,Benfica,Portimonense,Casa,0,1,D,8
+2021/22,2021-10-23,Porto,Tondela,Fora,3,1,V,9
+2021/22,2021-10-23,Sporting,Moreirense,Casa,1,0,V,9
+2021/22,2021-10-24,Benfica,Vizela,Fora,1,0,V,9
+2021/22,2021-10-30,Benfica,Estoril,Fora,1,1,E,10
+2021/22,2021-10-30,Porto,Boavista,Casa,4,1,V,10
+2021/22,2021-10-30,Sporting,Vitória SC,Casa,1,0,V,10
+2021/22,2021-11-07,Benfica,Braga,Casa,6,1,V,11
+2021/22,2021-11-07,Porto,Santa Clara,Fora,3,0,V,11
+2021/22,2021-11-07,Sporting,Paços de Ferreira,Fora,2,0,V,11
+2021/22,2021-11-27,Benfica,Belenenses,Fora,7,0,V,12
+2021/22,2021-11-28,Porto,Vitória SC,Casa,2,1,V,12
+2021/22,2021-11-28,Sporting,Tondela,Casa,2,0,V,12
+2021/22,2021-12-03,Benfica,Sporting,Casa,1,3,D,13
+2021/22,2021-12-03,Porto,Portimonense,Fora,3,0,V,13
+2021/22,2021-12-03,Sporting,Benfica,Fora,3,1,V,13
+2021/22,2021-12-11,Sporting,Boavista,Casa,2,0,V,14
+2021/22,2021-12-12,Benfica,Famalicão,Fora,4,1,V,14
+2021/22,2021-12-12,Porto,Braga,Casa,1,0,V,14
+2021/22,2021-12-18,Sporting,Gil Vicente,Fora,3,0,V,15
+2021/22,2021-12-19,Benfica,Marítimo,Casa,7,1,V,15
+2021/22,2021-12-19,Porto,Vizela,Fora,4,0,V,15
+2021/22,2021-12-29,Sporting,Portimonense,Casa,3,2,V,16
+2021/22,2021-12-30,Benfica,Porto,Fora,1,3,D,16
+2021/22,2021-12-30,Porto,Benfica,Casa,3,1,V,16
+2021/22,2022-01-07,Sporting,Santa Clara,Fora,2,3,D,17
+2021/22,2022-01-08,Porto,Estoril,Fora,3,2,V,17
+2021/22,2022-01-09,Benfica,Paços de Ferreira,Casa,2,0,V,17
+2021/22,2022-01-15,Benfica,Moreirense,Casa,1,1,E,18
+2021/22,2022-01-16,Porto,Belenenses,Fora,4,1,V,18
+2021/22,2022-01-16,Sporting,Vizela,Fora,2,0,V,18
+2021/22,2022-01-21,Benfica,Arouca,Fora,2,0,V,19
+2021/22,2022-01-22,Sporting,Braga,Casa,1,2,D,19
+2021/22,2022-01-23,Porto,Famalicão,Casa,3,1,V,19
+2021/22,2022-01-30,Porto,Marítimo,Casa,2,1,V,20
+2021/22,2022-02-02,Benfica,Gil Vicente,Casa,1,2,D,20
+2021/22,2022-02-02,Sporting,Belenenses,Fora,4,1,V,20
+2021/22,2022-02-06,Porto,Arouca,Fora,2,0,V,21
+2021/22,2022-02-06,Sporting,Famalicão,Casa,2,0,V,21
+2021/22,2022-02-07,Benfica,Tondela,Fora,3,1,V,21
+2021/22,2022-02-11,Porto,Sporting,Casa,2,2,E,22
+2021/22,2022-02-11,Sporting,Porto,Fora,2,2,E,22
+2021/22,2022-02-12,Benfica,Santa Clara,Casa,2,1,V,22
+2021/22,2022-02-18,Benfica,Boavista,Fora,2,2,E,23
+2021/22,2022-02-20,Porto,Moreirense,Fora,1,0,V,23
+2021/22,2022-02-20,Sporting,Estoril,Casa,3,0,V,23
+2021/22,2022-02-26,Sporting,Marítimo,Fora,1,1,E,24
+2021/22,2022-02-27,Benfica,Vitória SC,Casa,3,0,V,24
+2021/22,2022-02-27,Porto,Gil Vicente,Casa,1,1,E,24
+2021/22,2022-03-05,Benfica,Portimonense,Fora,2,1,V,25
+2021/22,2022-03-05,Sporting,Arouca,Casa,2,0,V,25
+2021/22,2022-03-06,Porto,Paços de Ferreira,Fora,4,2,V,25
+2021/22,2022-03-11,Benfica,Vizela,Casa,1,1,E,26
+2021/22,2022-03-13,Porto,Tondela,Casa,4,0,V,26
+2021/22,2022-03-14,Sporting,Moreirense,Fora,2,0,V,26
+2021/22,2022-03-19,Sporting,Vitória SC,Fora,3,1,V,27
+2021/22,2022-03-20,Benfica,Estoril,Casa,2,1,V,27
+2021/22,2022-03-20,Porto,Boavista,Fora,1,0,V,27
+2021/22,2022-04-01,Benfica,Braga,Fora,2,3,D,28
+2021/22,2022-04-03,Sporting,Paços de Ferreira,Casa,2,0,V,28
+2021/22,2022-04-04,Porto,Santa Clara,Casa,3,0,V,28
+2021/22,2022-04-09,Benfica,Belenenses,Casa,3,1,V,29
+2021/22,2022-04-09,Sporting,Tondela,Fora,3,1,V,29
+2021/22,2022-04-10,Porto,Vitória SC,Fora,1,0,V,29
+2021/22,2022-04-16,Porto,Portimonense,Casa,7,0,V,30
+2021/22,2022-04-17,Benfica,Sporting,Fora,2,0,V,30
+2021/22,2022-04-17,Sporting,Benfica,Casa,0,2,D,30
+2021/22,2022-04-23,Benfica,Famalicão,Casa,0,0,E,31
+2021/22,2022-04-25,Porto,Braga,Fora,0,1,D,31
+2021/22,2022-04-25,Sporting,Boavista,Fora,3,0,V,31
+2021/22,2022-04-30,Benfica,Marítimo,Fora,1,0,V,32
+2021/22,2022-04-30,Porto,Vizela,Casa,4,2,V,32
+2021/22,2022-05-01,Sporting,Gil Vicente,Casa,4,1,V,32
+2021/22,2022-05-07,Benfica,Porto,Casa,0,1,D,33
+2021/22,2022-05-07,Porto,Benfica,Fora,1,0,V,33
+2021/22,2022-05-07,Sporting,Portimonense,Fora,3,2,V,33
+2021/22,2022-05-13,Benfica,Paços de Ferreira,Fora,2,0,V,34
+2021/22,2022-05-14,Porto,Estoril,Casa,2,0,V,34
+2021/22,2022-05-14,Sporting,Santa Clara,Casa,4,0,V,34
+2022/23,2022-08-05,Benfica,Arouca,Casa,4,0,V,1
+2022/23,2022-08-06,Porto,Marítimo,Casa,5,1,V,1
+2022/23,2022-08-07,Sporting,Braga,Fora,3,3,E,1
+2022/23,2022-08-13,Benfica,Casa Pia,Fora,1,0,V,2
+2022/23,2022-08-13,Sporting,Rio Ave,Casa,3,0,V,2
+2022/23,2022-08-14,Porto,Vizela,Fora,1,0,V,2
+2022/23,2022-08-20,Porto,Sporting,Casa,3,0,V,3
+2022/23,2022-08-20,Sporting,Porto,Fora,0,3,D,3
+2022/23,2022-08-27,Benfica,Boavista,Fora,3,0,V,3
+2022/23,2022-08-27,Sporting,Chaves,Casa,0,2,D,4
+2022/23,2022-08-28,Porto,Rio Ave,Fora,1,3,D,4
+2022/23,2022-08-30,Benfica,Paços de Ferreira,Casa,3,2,V,4
+2022/23,2022-09-02,Benfica,Vizela,Casa,2,1,V,5
+2022/23,2022-09-02,Sporting,Estoril,Fora,2,0,V,5
+2022/23,2022-09-03,Porto,Gil Vicente,Fora,2,0,V,5
+2022/23,2022-09-10,Benfica,Famalicão,Fora,1,0,V,6
+2022/23,2022-09-10,Porto,Chaves,Casa,3,0,V,6
+2022/23,2022-09-10,Sporting,Portimonense,Casa,4,0,V,6
+2022/23,2022-09-17,Porto,Estoril,Fora,1,1,E,7
+2022/23,2022-09-17,Sporting,Boavista,Fora,1,2,D,7
+2022/23,2022-09-18,Benfica,Marítimo,Casa,5,0,V,7
+2022/23,2022-09-30,Porto,Braga,Casa,4,1,V,8
+2022/23,2022-09-30,Sporting,Gil Vicente,Casa,3,1,V,8
+2022/23,2022-10-01,Benfica,Vitória SC,Fora,0,0,E,8
+2022/23,2022-10-08,Benfica,Rio Ave,Casa,4,2,V,9
+2022/23,2022-10-08,Porto,Portimonense,Fora,2,0,V,9
+2022/23,2022-10-08,Sporting,Santa Clara,Fora,2,1,V,9
+2022/23,2022-10-21,Benfica,Porto,Fora,1,0,V,10
+2022/23,2022-10-21,Porto,Benfica,Casa,0,1,D,10
+2022/23,2022-10-22,Sporting,Casa Pia,Casa,3,1,V,10
+2022/23,2022-10-29,Benfica,Chaves,Casa,5,0,V,11
+2022/23,2022-10-29,Porto,Santa Clara,Fora,1,1,E,11
+2022/23,2022-10-29,Sporting,Arouca,Fora,0,1,D,11
+2022/23,2022-11-05,Porto,Paços de Ferreira,Casa,4,0,V,12
+2022/23,2022-11-05,Sporting,Vitória SC,Casa,3,0,V,12
+2022/23,2022-11-06,Benfica,Estoril,Fora,5,1,V,12
+2022/23,2022-11-12,Porto,Boavista,Fora,4,1,V,13
+2022/23,2022-11-13,Benfica,Gil Vicente,Casa,3,1,V,13
+2022/23,2022-11-13,Sporting,Famalicão,Fora,2,1,V,13
+2022/23,2022-12-28,Porto,Arouca,Casa,5,1,V,14
+2022/23,2022-12-29,Sporting,Paços de Ferreira,Casa,3,0,V,14
+2022/23,2022-12-30,Benfica,Braga,Fora,0,3,D,14
+2022/23,2023-01-06,Benfica,Portimonense,Casa,1,0,V,15
+2022/23,2023-01-07,Porto,Casa Pia,Fora,0,0,E,15
+2022/23,2023-01-08,Sporting,Marítimo,Fora,0,1,D,15
+2022/23,2023-01-15,Benfica,Sporting,Casa,2,2,E,16
+2022/23,2023-01-15,Porto,Famalicão,Casa,4,1,V,16
+2022/23,2023-01-15,Sporting,Benfica,Fora,2,2,E,16
+2022/23,2023-01-20,Sporting,Vizela,Casa,2,1,V,17
+2022/23,2023-01-21,Benfica,Santa Clara,Fora,3,0,V,17
+2022/23,2023-01-21,Porto,Vitória SC,Fora,1,0,V,17
+2022/23,2023-01-26,Benfica,Paços de Ferreira,Fora,2,0,V,18
+2022/23,2023-01-31,Benfica,Arouca,Fora,3,0,V,19
+2022/23,2023-02-01,Porto,Marítimo,Fora,2,0,V,18
+2022/23,2023-02-01,Sporting,Braga,Casa,5,0,V,18
+2022/23,2023-02-04,Benfica,Casa Pia,Casa,3,0,V,20
+2022/23,2023-02-05,Porto,Vizela,Casa,2,0,V,19
+2022/23,2023-02-06,Sporting,Rio Ave,Fora,1,0,V,19
+2022/23,2023-02-12,Porto,Sporting,Fora,2,1,V,20
+2022/23,2023-02-12,Sporting,Porto,Casa,1,2,D,20
+2022/23,2023-02-18,Porto,Rio Ave,Casa,1,0,V,21
+2022/23,2023-02-20,Benfica,Boavista,Casa,3,1,V,21
+2022/23,2023-02-20,Sporting,Chaves,Fora,3,2,V,21
+2022/23,2023-02-25,Benfica,Vizela,Fora,2,0,V,22
+2022/23,2023-02-26,Porto,Gil Vicente,Casa,1,2,D,22
+2022/23,2023-02-27,Sporting,Estoril,Casa,2,0,V,22
+2022/23,2023-03-03,Benfica,Famalicão,Casa,2,0,V,23
+2022/23,2023-03-04,Porto,Chaves,Fora,3,1,V,23
+2022/23,2023-03-04,Sporting,Portimonense,Fora,1,0,V,23
+2022/23,2023-03-10,Porto,Estoril,Casa,3,2,V,24
+2022/23,2023-03-12,Benfica,Marítimo,Fora,3,0,V,24
+2022/23,2023-03-12,Sporting,Boavista,Casa,3,0,V,24
+2022/23,2023-03-18,Benfica,Vitória SC,Casa,5,1,V,25
+2022/23,2023-03-19,Porto,Braga,Fora,0,0,E,25
+2022/23,2023-04-01,Sporting,Santa Clara,Casa,3,0,V,25
+2022/23,2023-04-02,Benfica,Rio Ave,Fora,1,0,V,26
+2022/23,2023-04-02,Porto,Portimonense,Casa,1,0,V,26
+2022/23,2023-04-05,Sporting,Gil Vicente,Fora,0,0,E,26
+2022/23,2023-04-07,Benfica,Porto,Casa,1,2,D,27
+2022/23,2023-04-07,Porto,Benfica,Fora,2,1,V,27
+2022/23,2023-04-09,Sporting,Casa Pia,Fora,4,3,V,27
+2022/23,2023-04-15,Benfica,Chaves,Fora,0,1,D,28
+2022/23,2023-04-15,Porto,Santa Clara,Casa,2,1,V,28
+2022/23,2023-04-16,Sporting,Arouca,Casa,1,1,E,28
+2022/23,2023-04-22,Porto,Paços de Ferreira,Fora,2,0,V,29
+2022/23,2023-04-23,Benfica,Estoril,Casa,1,0,V,29
+2022/23,2023-04-24,Sporting,Vitória SC,Fora,2,0,V,29
+2022/23,2023-04-29,Benfica,Gil Vicente,Fora,2,0,V,30
+2022/23,2023-04-30,Porto,Boavista,Casa,1,0,V,30
+2022/23,2023-04-30,Sporting,Famalicão,Casa,2,1,V,30
+2022/23,2023-05-06,Benfica,Braga,Casa,1,0,V,31
+2022/23,2023-05-07,Sporting,Paços de Ferreira,Fora,4,0,V,31
+2022/23,2023-05-08,Porto,Arouca,Fora,1,0,V,31
+2022/23,2023-05-13,Benfica,Portimonense,Fora,5,1,V,32
+2022/23,2023-05-13,Sporting,Marítimo,Casa,2,1,V,32
+2022/23,2023-05-14,Porto,Casa Pia,Casa,2,1,V,32
+2022/23,2023-05-20,Porto,Famalicão,Fora,4,2,V,33
+2022/23,2023-05-21,Benfica,Sporting,Fora,2,2,E,33
+2022/23,2023-05-21,Sporting,Benfica,Casa,2,2,E,33
+2022/23,2023-05-26,Sporting,Vizela,Fora,2,1,V,34
+2022/23,2023-05-27,Benfica,Santa Clara,Casa,3,0,V,34
+2022/23,2023-05-27,Porto,Vitória SC,Casa,3,0,V,34
+2023/24,2023-08-12,Sporting,Vizela,Casa,3,2,V,1
+2023/24,2023-08-14,Benfica,Boavista,Fora,2,3,D,1
+2023/24,2023-08-14,Porto,Moreirense,Fora,2,1,V,1
+2023/24,2023-08-18,Sporting,Casa Pia,Fora,2,1,V,2
+2023/24,2023-08-19,Benfica,Estrela,Casa,2,0,V,2
+2023/24,2023-08-20,Porto,Farense,Casa,2,1,V,2
+2023/24,2023-08-26,Benfica,Gil Vicente,Fora,3,2,V,3
+2023/24,2023-08-27,Sporting,Famalicão,Casa,1,0,V,3
+2023/24,2023-08-28,Porto,Rio Ave,Fora,2,1,V,3
+2023/24,2023-09-02,Benfica,Vitória SC,Casa,4,0,V,4
+2023/24,2023-09-03,Porto,Arouca,Casa,1,1,E,4
+2023/24,2023-09-03,Sporting,Braga,Fora,1,1,E,4
+2023/24,2023-09-15,Porto,Estrela,Fora,1,0,V,5
+2023/24,2023-09-16,Benfica,Vizela,Fora,2,1,V,5
+2023/24,2023-09-17,Sporting,Moreirense,Casa,3,0,V,5
+2023/24,2023-09-23,Porto,Gil Vicente,Casa,2,1,V,6
+2023/24,2023-09-24,Benfica,Portimonense,Fora,3,1,V,6
+2023/24,2023-09-25,Sporting,Rio Ave,Casa,2,0,V,6
+2023/24,2023-09-29,Benfica,Porto,Casa,1,0,V,7
+2023/24,2023-09-29,Porto,Benfica,Fora,0,1,D,7
+2023/24,2023-09-30,Sporting,Farense,Fora,3,2,V,7
+2023/24,2023-10-07,Benfica,Estoril,Fora,1,0,V,8
+2023/24,2023-10-08,Porto,Portimonense,Casa,1,0,V,8
+2023/24,2023-10-08,Sporting,Arouca,Casa,2,1,V,8
+2023/24,2023-10-28,Benfica,Casa Pia,Casa,1,1,E,9
+2023/24,2023-10-29,Porto,Vizela,Fora,2,0,V,9
+2023/24,2023-10-30,Sporting,Boavista,Fora,2,0,V,9
+2023/24,2023-11-03,Porto,Estoril,Casa,0,1,D,10
+2023/24,2023-11-04,Benfica,Chaves,Fora,2,0,V,10
+2023/24,2023-11-05,Sporting,Estrela,Casa,3,2,V,10
+2023/24,2023-11-11,Porto,Vitória SC,Fora,2,1,V,11
+2023/24,2023-11-12,Benfica,Sporting,Casa,2,1,V,11
+2023/24,2023-11-12,Sporting,Benfica,Fora,1,2,D,11
+2023/24,2023-12-02,Porto,Famalicão,Fora,3,0,V,12
+2023/24,2023-12-03,Benfica,Moreirense,Fora,0,0,E,12
+2023/24,2023-12-04,Sporting,Gil Vicente,Casa,3,1,V,12
+2023/24,2023-12-08,Benfica,Farense,Casa,1,1,E,13
+2023/24,2023-12-09,Porto,Casa Pia,Casa,3,1,V,13
+2023/24,2023-12-09,Sporting,Vitória SC,Fora,2,3,D,13
+2023/24,2023-12-17,Benfica,Braga,Fora,1,0,V,14
+2023/24,2023-12-18,Porto,Sporting,Fora,0,2,D,14
+2023/24,2023-12-18,Sporting,Porto,Casa,2,0,V,14
+2023/24,2023-12-29,Benfica,Famalicão,Casa,3,0,V,15
+2023/24,2023-12-29,Porto,Chaves,Casa,1,0,V,15
+2023/24,2023-12-30,Sporting,Portimonense,Fora,2,1,V,15
+2023/24,2024-01-05,Porto,Boavista,Fora,1,1,E,16
+2023/24,2024-01-05,Sporting,Estoril,Casa,5,1,V,16
+2023/24,2024-01-06,Benfica,Arouca,Fora,3,0,V,16
+2023/24,2024-01-13,Sporting,Chaves,Fora,3,0,V,17
+2023/24,2024-01-14,Benfica,Rio Ave,Casa,4,1,V,17
+2023/24,2024-01-14,Porto,Braga,Casa,2,0,V,17
+2023/24,2024-01-18,Sporting,Vizela,Fora,5,2,V,18
+2023/24,2024-01-19,Benfica,Boavista,Casa,2,0,V,18
+2023/24,2024-01-20,Porto,Moreirense,Casa,5,0,V,18
+2023/24,2024-01-28,Porto,Farense,Fora,3,1,V,19
+2023/24,2024-01-29,Benfica,Estrela,Fora,4,1,V,19
+2023/24,2024-01-29,Sporting,Casa Pia,Casa,8,0,V,19
+2023/24,2024-02-03,Porto,Rio Ave,Casa,0,0,E,20
+2023/24,2024-02-04,Benfica,Gil Vicente,Casa,3,0,V,20
+2023/24,2024-02-11,Benfica,Vitória SC,Fora,2,2,E,21
+2023/24,2024-02-11,Sporting,Braga,Casa,5,0,V,20
+2023/24,2024-02-12,Porto,Arouca,Fora,2,3,D,21
+2023/24,2024-02-17,Porto,Estrela,Casa,2,0,V,22
+2023/24,2024-02-18,Benfica,Vizela,Casa,6,1,V,22
+2023/24,2024-02-19,Sporting,Moreirense,Fora,2,0,V,21
+2023/24,2024-02-25,Benfica,Portimonense,Casa,4,0,V,23
+2023/24,2024-02-25,Porto,Gil Vicente,Fora,1,1,E,23
+2023/24,2024-02-25,Sporting,Rio Ave,Fora,3,3,E,22
+2023/24,2024-03-03,Benfica,Porto,Fora,0,5,D,24
+2023/24,2024-03-03,Porto,Benfica,Casa,5,0,V,24
+2023/24,2024-03-03,Sporting,Farense,Casa,3,2,V,23
+2023/24,2024-03-08,Porto,Portimonense,Fora,3,0,V,25
+2023/24,2024-03-10,Benfica,Estoril,Casa,3,1,V,25
+2023/24,2024-03-10,Sporting,Arouca,Fora,3,0,V,24
+2023/24,2024-03-16,Porto,Vizela,Casa,4,1,V,26
+2023/24,2024-03-17,Benfica,Casa Pia,Fora,1,0,V,26
+2023/24,2024-03-17,Sporting,Boavista,Casa,6,1,V,25
+2023/24,2024-03-29,Benfica,Chaves,Casa,1,0,V,27
+2023/24,2024-03-29,Sporting,Estrela,Fora,2,1,V,26
+2023/24,2024-03-30,Porto,Estoril,Fora,0,1,D,27
+2023/24,2024-04-06,Benfica,Sporting,Fora,1,2,D,28
+2023/24,2024-04-06,Sporting,Benfica,Casa,2,1,V,27
+2023/24,2024-04-07,Porto,Vitória SC,Casa,1,2,D,28
+2023/24,2024-04-12,Sporting,Gil Vicente,Fora,4,0,V,28
+2023/24,2024-04-13,Porto,Famalicão,Casa,2,2,E,29
+2023/24,2024-04-14,Benfica,Moreirense,Casa,3,0,V,29
+2023/24,2024-04-16,Sporting,Famalicão,Fora,1,0,V,29
+2023/24,2024-04-21,Porto,Casa Pia,Fora,2,1,V,30
+2023/24,2024-04-21,Sporting,Vitória SC,Casa,3,0,V,30
+2023/24,2024-04-22,Benfica,Farense,Fora,3,1,V,30
+2023/24,2024-04-27,Benfica,Braga,Casa,3,1,V,31
+2023/24,2024-04-28,Porto,Sporting,Casa,2,2,E,31
+2023/24,2024-04-28,Sporting,Porto,Fora,2,2,E,31
+2023/24,2024-05-04,Porto,Chaves,Fora,3,0,V,32
+2023/24,2024-05-04,Sporting,Portimonense,Casa,3,0,V,32
+2023/24,2024-05-05,Benfica,Famalicão,Fora,0,2,D,32
+2023/24,2024-05-11,Sporting,Estoril,Fora,1,0,V,33
+2023/24,2024-05-12,Benfica,Arouca,Casa,5,0,V,33
+2023/24,2024-05-12,Porto,Boavista,Casa,2,1,V,33
+2023/24,2024-05-17,Benfica,Rio Ave,Fora,1,1,E,34
+2023/24,2024-05-18,Porto,Braga,Fora,1,0,V,34
+2023/24,2024-05-18,Sporting,Chaves,Casa,3,0,V,34
+2024/25,2024-08-09,Sporting,Rio Ave,Casa,3,1,V,1
+2024/25,2024-08-10,Porto,Gil Vicente,Casa,3,0,V,1
+2024/25,2024-08-11,Benfica,Famalicão,Fora,0,2,D,1
+2024/25,2024-08-16,Porto,Santa Clara,Fora,2,0,V,2
+2024/25,2024-08-17,Benfica,Casa Pia,Casa,3,0,V,2
+2024/25,2024-08-17,Sporting,Nacional,Fora,6,1,V,2
+2024/25,2024-08-23,Sporting,Farense,Fora,5,0,V,3
+2024/25,2024-08-24,Benfica,Estrela,Casa,1,0,V,3
+2024/25,2024-08-24,Porto,Rio Ave,Casa,2,0,V,3
+2024/25,2024-08-30,Benfica,Moreirense,Fora,1,1,E,4
+2024/25,2024-08-31,Porto,Sporting,Fora,0,2,D,4
+2024/25,2024-08-31,Sporting,Porto,Casa,2,0,V,4
+2024/25,2024-09-13,Sporting,Arouca,Fora,3,0,V,5
+2024/25,2024-09-14,Benfica,Santa Clara,Casa,4,1,V,5
+2024/25,2024-09-15,Porto,Farense,Casa,2,1,V,5
+2024/25,2024-09-21,Porto,Vitória SC,Fora,3,0,V,6
+2024/25,2024-09-22,Sporting,AVS,Casa,3,0,V,6
+2024/25,2024-09-23,Benfica,Boavista,Fora,3,0,V,6
+2024/25,2024-09-27,Sporting,Estoril,Fora,3,0,V,7
+2024/25,2024-09-28,Benfica,Gil Vicente,Casa,5,1,V,7
+2024/25,2024-09-29,Porto,Arouca,Casa,4,0,V,7
+2024/25,2024-10-05,Sporting,Casa Pia,Casa,2,0,V,8
+2024/25,2024-10-06,Porto,Braga,Casa,2,1,V,8
+2024/25,2024-10-26,Sporting,Famalicão,Fora,3,0,V,9
+2024/25,2024-10-27,Benfica,Rio Ave,Casa,5,0,V,8
+2024/25,2024-10-28,Porto,AVS,Fora,5,0,V,9
+2024/25,2024-11-01,Sporting,Estrela,Casa,5,1,V,10
+2024/25,2024-11-02,Benfica,Farense,Fora,2,1,V,9
+2024/25,2024-11-03,Porto,Estoril,Casa,4,0,V,10
+2024/25,2024-11-10,Benfica,Porto,Casa,4,1,V,10
+2024/25,2024-11-10,Porto,Benfica,Fora,1,4,D,11
+2024/25,2024-11-10,Sporting,Braga,Fora,4,2,V,11
+2024/25,2024-11-30,Sporting,Santa Clara,Casa,0,1,D,12
+2024/25,2024-12-01,Benfica,Arouca,Fora,2,0,V,11
+2024/25,2024-12-02,Porto,Casa Pia,Casa,2,0,V,12
+2024/25,2024-12-05,Sporting,Moreirense,Fora,1,2,D,13
+2024/25,2024-12-07,Benfica,Vitória SC,Casa,1,0,V,12
+2024/25,2024-12-07,Porto,Famalicão,Fora,1,1,E,13
+2024/25,2024-12-14,Sporting,Boavista,Casa,3,2,V,14
+2024/25,2024-12-15,Benfica,AVS,Fora,1,1,E,13
+2024/25,2024-12-16,Porto,Estrela,Casa,2,0,V,14
+2024/25,2024-12-19,Benfica,Nacional,Fora,2,0,V,14
+2024/25,2024-12-21,Porto,Moreirense,Fora,3,0,V,15
+2024/25,2024-12-22,Sporting,Gil Vicente,Fora,0,0,E,15
+2024/25,2024-12-23,Benfica,Estoril,Casa,3,0,V,15
+2024/25,2024-12-28,Porto,Boavista,Casa,4,0,V,16
+2024/25,2024-12-29,Benfica,Sporting,Fora,0,1,D,16
+2024/25,2024-12-29,Sporting,Benfica,Casa,1,0,V,16
+2024/25,2025-01-03,Sporting,Vitória SC,Fora,4,4,E,17
+2024/25,2025-01-04,Benfica,Braga,Casa,1,2,D,17
+2024/25,2025-01-12,Porto,Nacional,Fora,0,2,D,17
+2024/25,2025-01-17,Benfica,Famalicão,Casa,4,0,V,18
+2024/25,2025-01-18,Sporting,Rio Ave,Fora,3,0,V,18
+2024/25,2025-01-19,Porto,Gil Vicente,Fora,1,3,D,18
+2024/25,2025-01-25,Benfica,Casa Pia,Fora,1,3,D,19
+2024/25,2025-01-25,Sporting,Nacional,Casa,2,0,V,19
+2024/25,2025-01-26,Porto,Santa Clara,Casa,1,1,E,19
+2024/25,2025-02-02,Benfica,Estrela,Fora,3,2,V,20
+2024/25,2025-02-02,Sporting,Farense,Casa,3,1,V,20
+2024/25,2025-02-03,Porto,Rio Ave,Fora,2,2,E,20
+2024/25,2025-02-07,Porto,Sporting,Casa,1,1,E,21
+2024/25,2025-02-07,Sporting,Porto,Fora,1,1,E,21
+2024/25,2025-02-08,Benfica,Moreirense,Casa,3,2,V,21
+2024/25,2025-02-15,Benfica,Santa Clara,Fora,1,0,V,22
+2024/25,2025-02-15,Sporting,Arouca,Casa,2,2,E,22
+2024/25,2025-02-16,Porto,Farense,Fora,1,0,V,22
+2024/25,2025-02-22,Benfica,Boavista,Casa,3,0,V,23
+2024/25,2025-02-23,Sporting,AVS,Fora,2,2,E,23
+2024/25,2025-02-24,Porto,Vitória SC,Casa,1,1,E,23
+2024/25,2025-03-01,Porto,Arouca,Fora,2,0,V,24
+2024/25,2025-03-03,Sporting,Estoril,Casa,3,1,V,24
+2024/25,2025-03-08,Benfica,Nacional,Casa,3,0,V,24
+2024/25,2025-03-08,Porto,Braga,Fora,0,1,D,25
+2024/25,2025-03-09,Sporting,Casa Pia,Fora,3,1,V,25
+2024/25,2025-03-15,Porto,AVS,Casa,2,0,V,26
+2024/25,2025-03-15,Sporting,Famalicão,Casa,3,1,V,26
+2024/25,2025-03-16,Benfica,Rio Ave,Fora,3,2,V,25
+2024/25,2025-03-28,Benfica,Gil Vicente,Fora,3,0,V,26
+2024/25,2025-03-29,Sporting,Estrela,Fora,3,0,V,27
+2024/25,2025-03-30,Porto,Estoril,Fora,2,1,V,27
+2024/25,2025-04-02,Benfica,Farense,Casa,3,2,V,27
+2024/25,2025-04-06,Benfica,Porto,Fora,4,1,V,28
+2024/25,2025-04-06,Porto,Benfica,Casa,1,4,D,28
+2024/25,2025-04-07,Sporting,Braga,Casa,1,1,E,28
+2024/25,2025-04-12,Porto,Casa Pia,Fora,1,0,V,29
+2024/25,2025-04-12,Sporting,Santa Clara,Fora,1,0,V,29
+2024/25,2025-04-13,Benfica,Arouca,Casa,2,2,E,29
+2024/25,2025-04-18,Porto,Famalicão,Casa,2,1,V,30
+2024/25,2025-04-18,Sporting,Moreirense,Casa,3,1,V,30
+2024/25,2025-04-19,Benfica,Vitória SC,Fora,3,0,V,30
+2024/25,2025-04-26,Porto,Estrela,Fora,0,2,D,31
+2024/25,2025-04-27,Benfica,AVS,Casa,6,0,V,31
+2024/25,2025-04-27,Sporting,Boavista,Fora,5,0,V,31
+2024/25,2025-05-02,Porto,Moreirense,Casa,3,1,V,32
+2024/25,2025-05-03,Benfica,Estoril,Fora,2,1,V,32
+2024/25,2025-05-04,Sporting,Gil Vicente,Casa,2,1,V,32
+2024/25,2025-05-10,Benfica,Sporting,Casa,1,1,E,33
+2024/25,2025-05-10,Sporting,Benfica,Fora,1,1,E,33
+2024/25,2025-05-11,Porto,Boavista,Fora,2,1,V,33
+2024/25,2025-05-17,Benfica,Braga,Fora,1,1,E,34
+2024/25,2025-05-17,Porto,Nacional,Casa,3,0,V,34
+2024/25,2025-05-17,Sporting,Vitória SC,Casa,2,0,V,34
+2025/26,2025-08-08,Sporting,Casa Pia,Fora,2,0,V,1
+2025/26,2025-08-11,Porto,Vitória SC,Casa,3,0,V,1
+2025/26,2025-08-16,Benfica,Estrela,Fora,1,0,V,1
+2025/26,2025-08-17,Sporting,Arouca,Casa,6,0,V,2
+2025/26,2025-08-18,Porto,Gil Vicente,Fora,2,0,V,2
+2025/26,2025-08-23,Benfica,Tondela,Casa,3,0,V,2
+2025/26,2025-08-23,Sporting,Nacional,Fora,4,1,V,3
+2025/26,2025-08-24,Porto,Casa Pia,Casa,4,0,V,3
+2025/26,2025-08-30,Porto,Sporting,Fora,2,1,V,4
+2025/26,2025-08-30,Sporting,Porto,Casa,1,2,D,4
+2025/26,2025-08-31,Benfica,Alverca,Fora,2,1,V,3
+2025/26,2025-09-12,Benfica,Santa Clara,Casa,1,1,E,4
+2025/26,2025-09-13,Porto,Nacional,Casa,1,0,V,5
+2025/26,2025-09-13,Sporting,Famalicão,Fora,2,1,V,5
+2025/26,2025-09-19,Porto,Rio Ave,Fora,3,0,V,6
+2025/26,2025-09-20,Benfica,AVS,Fora,3,0,V,5
+2025/26,2025-09-22,Sporting,Moreirense,Casa,3,0,V,6
+2025/26,2025-09-23,Benfica,Rio Ave,Casa,1,1,E,6
+2025/26,2025-09-26,Benfica,Gil Vicente,Casa,2,1,V,7
+2025/26,2025-09-27,Sporting,Estoril,Fora,1,0,V,7
+2025/26,2025-09-29,Porto,Arouca,Fora,4,0,V,7
+2025/26,2025-10-05,Benfica,Porto,Fora,0,0,E,8
+2025/26,2025-10-05,Porto,Benfica,Casa,0,0,E,8
+2025/26,2025-10-05,Sporting,Braga,Casa,1,1,E,8
+2025/26,2025-10-25,Benfica,Arouca,Casa,5,0,V,9
+2025/26,2025-10-26,Sporting,Tondela,Fora,3,0,V,9
+2025/26,2025-10-27,Porto,Moreirense,Fora,2,1,V,9
+2025/26,2025-10-31,Sporting,Alverca,Casa,2,0,V,10
+2025/26,2025-11-01,Benfica,Vitória SC,Fora,3,0,V,10
+2025/26,2025-11-02,Porto,Braga,Casa,2,1,V,10
+2025/26,2025-11-08,Sporting,Santa Clara,Fora,2,1,V,11
+2025/26,2025-11-09,Benfica,Casa Pia,Casa,2,2,E,11
+2025/26,2025-11-09,Porto,Famalicão,Fora,1,0,V,11
+2025/26,2025-11-29,Benfica,Nacional,Fora,2,1,V,12
+2025/26,2025-11-30,Porto,Estoril,Casa,1,0,V,12
+2025/26,2025-11-30,Sporting,Estrela,Casa,4,0,V,12
+2025/26,2025-12-05,Benfica,Sporting,Casa,1,1,E,13
+2025/26,2025-12-05,Sporting,Benfica,Fora,1,1,E,13
+2025/26,2025-12-07,Porto,Tondela,Fora,2,0,V,13
+2025/26,2025-12-13,Sporting,AVS,Casa,6,0,V,14
+2025/26,2025-12-14,Benfica,Moreirense,Fora,4,0,V,14
+2025/26,2025-12-15,Porto,Estrela,Casa,3,1,V,14
+2025/26,2025-12-22,Benfica,Famalicão,Casa,1,0,V,15
+2025/26,2025-12-22,Porto,Alverca,Fora,3,0,V,15
+2025/26,2025-12-23,Sporting,Vitória SC,Fora,4,1,V,15
+2025/26,2025-12-28,Benfica,Braga,Fora,2,2,E,16
+2025/26,2025-12-28,Sporting,Rio Ave,Casa,4,0,V,16
+2025/26,2025-12-29,Porto,AVS,Casa,2,0,V,16
+2025/26,2026-01-02,Sporting,Gil Vicente,Fora,1,1,E,17
+2025/26,2026-01-03,Benfica,Estoril,Casa,3,1,V,17
+2025/26,2026-01-04,Porto,Santa Clara,Fora,1,0,V,17
+2025/26,2026-01-16,Sporting,Casa Pia,Casa,3,0,V,18
+2025/26,2026-01-17,Benfica,Rio Ave,Fora,2,0,V,18
+2025/26,2026-01-18,Porto,Vitória SC,Fora,1,0,V,18
+2025/26,2026-01-24,Sporting,Arouca,Fora,2,1,V,19
+2025/26,2026-01-25,Benfica,Estrela,Casa,4,0,V,19
+2025/26,2026-01-26,Porto,Gil Vicente,Casa,3,0,V,19
+2025/26,2026-02-01,Benfica,Tondela,Fora,0,0,E,20
+2025/26,2026-02-01,Sporting,Nacional,Casa,2,1,V,20
+2025/26,2026-02-02,Porto,Casa Pia,Fora,1,2,D,20
+2025/26,2026-02-08,Benfica,Alverca,Casa,2,1,V,21
+2025/26,2026-02-09,Porto,Sporting,Casa,1,1,E,21
+2025/26,2026-02-09,Sporting,Porto,Fora,1,1,E,21
+2025/26,2026-02-13,Benfica,Santa Clara,Fora,2,1,V,22
+2025/26,2026-02-15,Porto,Nacional,Fora,1,0,V,22
+2025/26,2026-02-15,Sporting,Famalicão,Casa,1,0,V,22
+2025/26,2026-02-21,Benfica,AVS,Casa,3,0,V,23
+2025/26,2026-02-21,Sporting,Moreirense,Fora,3,0,V,23
+2025/26,2026-02-22,Porto,Rio Ave,Casa,1,0,V,23
+2025/26,2026-02-27,Porto,Arouca,Casa,3,1,V,24
+2025/26,2026-02-27,Sporting,Estoril,Casa,3,0,V,24
+2025/26,2026-03-02,Benfica,Gil Vicente,Fora,2,1,V,24
+2025/26,2026-03-07,Sporting,Braga,Fora,2,2,E,25
+2025/26,2026-03-08,Benfica,Porto,Casa,2,2,E,25
+2025/26,2026-03-08,Porto,Benfica,Fora,2,2,E,25
+2025/26,2026-03-14,Benfica,Arouca,Fora,2,1,V,26
+2025/26,2026-03-15,Porto,Moreirense,Casa,3,0,V,26
+2025/26,2026-03-21,Benfica,Vitória SC,Casa,3,0,V,27
+2025/26,2026-03-22,Porto,Braga,Fora,2,1,V,27
+2025/26,2026-03-22,Sporting,Alverca,Fora,4,1,V,26
+2025/26,2026-04-03,Sporting,Santa Clara,Casa,4,2,V,27
+2025/26,2026-04-04,Porto,Famalicão,Casa,2,2,E,28
+2025/26,2026-04-06,Benfica,Casa Pia,Fora,1,1,E,28
+2025/26,2026-04-11,Sporting,Estrela,Fora,1,0,V,28
+2025/26,2026-04-12,Benfica,Nacional,Casa,2,0,V,29
+2025/26,2026-04-12,Porto,Estoril,Fora,3,1,V,29
+2025/26,2026-04-19,Benfica,Sporting,Fora,2,1,V,30
+2025/26,2026-04-19,Porto,Tondela,Casa,2,0,V,30
+2025/26,2026-04-19,Sporting,Benfica,Casa,1,2,D,29
+2025/26,2026-04-25,Benfica,Moreirense,Casa,4,1,V,31
+2025/26,2026-04-26,Porto,Estrela,Fora,2,1,V,31
+2025/26,2026-04-26,Sporting,AVS,Fora,1,1,E,30
+2025/26,2026-04-29,Sporting,Tondela,Casa,2,2,E,31
+2025/26,2026-05-02,Benfica,Famalicão,Fora,2,2,E,32
+2025/26,2026-05-02,Porto,Alverca,Casa,1,0,V,32
+2025/26,2026-05-04,Sporting,Vitória SC,Casa,5,1,V,32
+2025/26,2026-05-10,Porto,AVS,Fora,1,3,D,33
+2025/26,2026-05-11,Benfica,Braga,Casa,2,2,E,33
+2025/26,2026-05-11,Sporting,Rio Ave,Fora,4,1,V,33
+2025/26,2026-05-16,Benfica,Estoril,Fora,3,1,V,34
+2025/26,2026-05-16,Porto,Santa Clara,Casa,1,0,V,34
+2025/26,2026-05-16,Sporting,Gil Vicente,Casa,3,0,V,34
+2026/27,2026-08-08,Sporting,Estrela,Fora,2,2,E,1
+2026/27,2026-08-09,Benfica,Académico de Viseu,Casa,2,2,E,1
+2026/27,2026-08-09,Porto,Alverca,Casa,2,0,V,1
+2026/27,2026-08-14,Sporting,Vitória SC,Casa,3,2,V,2
+2026/27,2026-08-15,Porto,Rio Ave,Fora,2,0,V,2
+2026/27,2026-08-17,Benfica,Casa Pia,Fora,7,0,V,2
+2026/27,2026-08-22,Sporting,Alverca,Casa,3,1,V,3
+2026/27,2026-08-23,Porto,Arouca,Casa,2,0,V,3
+2026/27,2026-08-28,Sporting,Rio Ave,Fora,4,0,V,4
+2026/27,2026-08-29,Porto,Académico de Viseu,Fora,3,0,V,4
+2026/27,2026-08-31,Benfica,Estoril,Casa,2,1,V,3
+2026/27,2026-09-04,Porto,Moreirense,Casa,2,1,V,5
+2026/27,2026-09-05,Benfica,Marítimo,Fora,3,0,V,4
+2026/27,2026-09-05,Sporting,Nacional,Casa,2,0,V,5
+2026/27,2026-09-09,Benfica,Moreirense,Fora,4,0,V,5
+2026/27,2026-09-12,Porto,Casa Pia,Fora,4,1,V,6
+2026/27,2026-09-13,Benfica,Gil Vicente,Casa,3,1,V,6
+2026/27,2026-09-13,Sporting,Famalicão,Fora,1,1,E,6
+2026/27,2026-09-19,Sporting,Arouca,Casa,2,2,E,7
+2026/27,2026-09-20,Benfica,Porto,Fora,1,3,D,7
+2026/27,2026-09-20,Porto,Benfica,Casa,3,1,V,7
+2026/27,2026-10-09,Sporting,Braga,Fora,3,1,V,8
+2026/27,2026-10-10,Porto,Marítimo,Fora,2,1,V,8
+2026/27,2026-10-11,Benfica,Vitória SC,Casa,2,0,V,8
+2026/27,2026-10-24,Porto,Gil Vicente,Fora,1,0,V,9
+2026/27,2026-10-25,Sporting,Académico de Viseu,Casa,1,2,D,9
+2026/27,2026-10-26,Benfica,Santa Clara,Fora,2,1,V,9
+2026/27,2026-10-30,Sporting,Casa Pia,Fora,2,0,V,10
+2026/27,2026-10-31,Porto,Estoril,Casa,4,0,V,10
+2026/27,2026-11-02,Benfica,Alverca,Casa,1,0,V,10
+2026/27,2026-11-07,Sporting,Moreirense,Casa,1,0,V,11
+2026/27,2026-11-08,Benfica,Estrela,Fora,3,2,V,11
+2026/27,2026-11-08,Porto,Vitória SC,Fora,2,1,V,11

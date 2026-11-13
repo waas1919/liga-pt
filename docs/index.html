@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Benfica ainda pode ser campeão?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: coluna única de leitura, com gráficos e tabelas a toda a largura da coluna. */
+  --bg: #f6f5f4; --surface: #ffffff; --ink: #1d1b1b; --muted: #6b6464; --line: #e4dfdd;
+  --benfica: #d0021b; --porto: #1f5fbf; --sporting: #138a4a; --tint: #fbeaec;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141213; --surface: #1d1a1b; --ink: #f1eded; --muted: #a59d9d; --line: #352f30;
+    --benfica: #ff4d5e; --porto: #5c96ef; --sporting: #36b871; --tint: #3a1d21; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141213; --surface: #1d1a1b; --ink: #f1eded; --muted: #a59d9d; --line: #352f30;
+  --benfica: #ff4d5e; --porto: #5c96ef; --sporting: #36b871; --tint: #3a1d21; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--body); }
+main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; display: grid; gap: 44px; }
+h1, h2 { font-family: var(--display); font-weight: 700; letter-spacing: .01em; text-wrap: balance; margin: 0; line-height: 1.05; }
+h1 { font-size: clamp(40px, 8vw, 64px); }
+h2 { font-size: 30px; }
+h3 { font-size: 17px; margin: 0; }
+p { margin: 0; max-width: 65ch; }
+section { display: grid; gap: 16px; }
+.kicker { color: var(--muted); font-size: 15px; }
+.answer { font-size: 21px; }
+.answer b { color: var(--benfica); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px; display: grid; gap: 14px; }
+.probs { display: grid; gap: 10px; }
+.prob { display: grid; grid-template-columns: 84px 1fr 56px; align-items: center; gap: 12px; font-variant-numeric: tabular-nums; }
+.prob .pn { font-weight: 600; }
+.prob .pv { text-align: right; font-family: var(--display); font-size: 26px; }
+.prob.me .pv { color: var(--benfica); font-size: 34px; }
+.track { height: 14px; background: var(--line); border-radius: 7px; overflow: hidden; }
+.fill { display: block; height: 100%; border-radius: 7px; }
+.note { color: var(--muted); font-size: 15px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.two .card { border-top: 4px solid var(--muted); }
+.two .card.down { border-top-color: var(--porto); }
+.two .card.up { border-top-color: var(--benfica); }
+.big { font-family: var(--display); font-size: 40px; line-height: 1; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+svg { width: 100%; height: auto; display: block; }
+svg .grid { stroke: var(--line); stroke-width: 1; }
+svg .ax { fill: var(--muted); font: 12px var(--body); }
+svg .lbl { font: 700 14px var(--body); }
+svg .bar { fill: var(--muted); opacity: .45; }
+svg .bar.dim { opacity: .2; }
+svg .bar.hi { fill: var(--benfica); opacity: 1; }
+svg .hi-t { fill: var(--benfica); }
+.tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.tbl.scroll { max-height: 420px; overflow-y: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; }
+th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-size: 13px; color: var(--muted); font-weight: 600; position: sticky; top: 0; background: var(--surface); }
+td.num, th.num { text-align: right; }
+tbody tr:last-child td { border-bottom: 0; }
+tr.me td { background: var(--tint); }
+td small { color: var(--muted); }
+.chip { font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--muted); color: var(--muted); }
+footer { color: var(--muted); font-size: 14px; display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 20px; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--benfica); outline-offset: 2px; }
+@media (max-width: 600px) {
+  .two { grid-template-columns: 1fr; }
+  .prob { grid-template-columns: 72px 1fr 50px; }
+  main { gap: 36px; padding-top: 28px; }
+}
+</style>
+</head>
+<body>
+<main>
+<header style="display:grid;gap:14px">
+  <p class="kicker">1ª Liga 2026/27 · após a 11.ª jornada · dados até 8 de novembro de 2026</p>
+  <h1>O Benfica ainda pode ser campeão?</h1>
+  <p class="answer">Pode, mas é o menos provável: <b>cerca de 1 hipótese em 4</b>. O Porto lidera com 33 pontos
+  e só vitórias; o Benfica está 5 pontos atrás.</p>
+</header>
+
+<section class="card" aria-labelledby="p-h">
+  <h3 id="p-h">Probabilidade de ser campeão</h3>
+  <div class="probs"><div class="prob"><span class="pn">Porto</span><span class="track"><span class="fill" style="width:62.8%;background:var(--porto)"></span></span><span class="pv">63%</span></div><div class="prob me"><span class="pn">Benfica</span><span class="track"><span class="fill" style="width:26.6%;background:var(--benfica)"></span></span><span class="pv">27%</span></div><div class="prob"><span class="pn">Sporting</span><span class="track"><span class="fill" style="width:10.6%;background:var(--sporting)"></span></span><span class="pv">11%</span></div></div>
+  <p class="note">Simulação dos 208 jogos que faltam, repetida 50 000 vezes.
+  O desempate é pelo confronto direto, como no regulamento. Pelo histórico, a estimativa para o Benfica é mais baixa: 11–18%.</p>
+</section>
+
+<section aria-labelledby="race-h">
+  <h2 id="race-h">A corrida até agora</h2>
+  <svg viewBox="0 0 640 300" role="img" aria-label="Pontos acumulados de Porto, Benfica e Sporting em cada jornada de 2026/27"><line x1="40" x2="550" y1="266.0" y2="266.0" class="grid"/><text x="32" y="270.0" class="ax" text-anchor="end">0</text><line x1="40" x2="550" y1="224.3" y2="224.3" class="grid"/><text x="32" y="228.3" class="ax" text-anchor="end">6</text><line x1="40" x2="550" y1="182.7" y2="182.7" class="grid"/><text x="32" y="186.7" class="ax" text-anchor="end">12</text><line x1="40" x2="550" y1="141.0" y2="141.0" class="grid"/><text x="32" y="145.0" class="ax" text-anchor="end">18</text><line x1="40" x2="550" y1="99.3" y2="99.3" class="grid"/><text x="32" y="103.3" class="ax" text-anchor="end">24</text><line x1="40" x2="550" y1="57.7" y2="57.7" class="grid"/><text x="32" y="61.7" class="ax" text-anchor="end">30</text><line x1="40" x2="550" y1="16.0" y2="16.0" class="grid"/><text x="32" y="20.0" class="ax" text-anchor="end">36</text><text x="86.4" y="284" class="ax" text-anchor="middle">1</text><text x="132.7" y="284" class="ax" text-anchor="middle">2</text><text x="179.1" y="284" class="ax" text-anchor="middle">3</text><text x="225.5" y="284" class="ax" text-anchor="middle">4</text><text x="271.8" y="284" class="ax" text-anchor="middle">5</text><text x="318.2" y="284" class="ax" text-anchor="middle">6</text><text x="364.5" y="284" class="ax" text-anchor="middle">7</text><text x="410.9" y="284" class="ax" text-anchor="middle">8</text><text x="457.3" y="284" class="ax" text-anchor="middle">9</text><text x="503.6" y="284" class="ax" text-anchor="middle">10</text><text x="550.0" y="284" class="ax" text-anchor="middle">11</text><text x="295.0" y="298" class="ax" text-anchor="middle">jornada</text><polyline points="40.0,266.0 86.4,245.2 132.7,224.3 179.1,203.5 225.5,182.7 271.8,161.8 318.2,141.0 364.5,120.2 410.9,99.3 457.3,78.5 503.6,57.7 550.0,36.8" fill="none" stroke="var(--porto)" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/><circle cx="550.0" cy="36.8" r="4.5" fill="var(--porto)"/><text x="560.0" y="40.8" class="lbl" fill="var(--porto)">Porto 33</text><polyline points="40.0,266.0 86.4,259.1 132.7,238.2 179.1,217.4 225.5,196.6 271.8,175.7 318.2,154.9 364.5,154.9 410.9,134.1 457.3,113.2 503.6,92.4 550.0,71.6" fill="none" stroke="var(--benfica)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="550.0" cy="71.6" r="4.5" fill="var(--benfica)"/><text x="560.0" y="75.6" class="lbl" fill="var(--benfica)">Benfica 28</text><polyline points="40.0,266.0 86.4,259.1 132.7,238.2 179.1,217.4 225.5,196.6 271.8,175.7 318.2,168.8 364.5,161.8 410.9,141.0 457.3,141.0 503.6,120.2 550.0,99.3" fill="none" stroke="var(--sporting)" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/><circle cx="550.0" cy="99.3" r="4.5" fill="var(--sporting)"/><text x="560.0" y="103.3" class="lbl" fill="var(--sporting)">Sporting 24</text></svg>
+  <div class="tbl "><table><thead><tr><th class=num>#</th><th>Equipa</th><th class=num>J</th><th class=num>V</th><th class=num>E</th><th class=num>D</th><th class=num>Golos</th><th class=num>Pts</th><th class=num>Título</th></tr></thead><tbody><tr><td class=num>1</td><td>Porto</td><td class=num>11</td><td class=num>11</td><td class=num>0</td><td class=num>0</td><td class=num>27–5</td><td class=num><b>33</b></td><td class=num>63%</td></tr><tr class="me"><td class=num>2</td><td>Benfica</td><td class=num>11</td><td class=num>9</td><td class=num>1</td><td class=num>1</td><td class=num>30–10</td><td class=num><b>28</b></td><td class=num>27%</td></tr><tr><td class=num>3</td><td>Sporting</td><td class=num>11</td><td class=num>7</td><td class=num>3</td><td class=num>1</td><td class=num>24–11</td><td class=num><b>24</b></td><td class=num>11%</td></tr><tr><td class=num>4</td><td>Santa Clara</td><td class=num>11</td><td class=num>6</td><td class=num>3</td><td class=num>2</td><td class=num>16–8</td><td class=num><b>21</b></td><td class=num>0%</td></tr><tr><td class=num>5</td><td>Arouca</td><td class=num>11</td><td class=num>6</td><td class=num>2</td><td class=num>3</td><td class=num>13–8</td><td class=num><b>20</b></td><td class=num>0%</td></tr><tr><td class=num>6</td><td>Académico de Viseu</td><td class=num>11</td><td class=num>6</td><td class=num>2</td><td class=num>3</td><td class=num>15–13</td><td class=num><b>20</b></td><td class=num>0%</td></tr></tbody></table></div>
+</section>
+
+<section aria-labelledby="why-h">
+  <h2 id="why-h">Os argumentos de cada lado</h2>
+  <div class="two">
+    <div class="card down">
+      <div class="big">0 em 6</div>
+      <p><b>A história é pessimista.</b> Segundos classificados a 4–6 pontos do líder à 11.ª jornada que foram campeões desde 2000/01.</p>
+      <ul>
+        <li>Nenhum líder com 4 ou mais pontos de vantagem à 11.ª jornada perdeu o título.</li>
+        <li>O Porto ganhou 3–1 no Dragão. Em caso de empate em pontos, o Benfica tem de ganhar na Luz por 3 ou mais golos para ficar à frente.</li>
+        <li>O único líder com 100% de vitórias à 11.ª jornada (Sporting 2024/25) foi campeão.</li>
+      </ul>
+    </div>
+    <div class="card up">
+      <div class="big">27%</div>
+      <p><b>O modelo é mais otimista.</b> Em golos, o Benfica está ao nível do Porto.</p>
+      <ul>
+        <li>Tem mais golos marcados (30 contra 27).</li>
+        <li>Ainda recebe o Porto na Luz e vai a Alvalade.</li>
+        <li>À 11.ª jornada o líder só foi campeão 54% das vezes.</li>
+        <li>Já houve remontadas de 7 pontos: Benfica 2015/16 e 2018/19, Porto 2019/20.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="hist-h">
+  <h2 id="hist-h">O que dizem 26 épocas de história</h2>
+  <p>Todos os jogos da 1ª Liga de 2000/01 a 2025/26. Campeões: Porto 13 · Benfica 8 · Sporting 4 · Boavista 1.</p>
+  <h3>O líder de cada jornada foi campeão quantas vezes?</h3>
+  <svg viewBox="0 0 640 220" role="img" aria-label="Percentagem de vezes que o líder de cada jornada foi campeão"><line x1="40" x2="630" y1="186.0" y2="186.0" class="grid"/><text x="32" y="190.0" class="ax" text-anchor="end">0%</text><line x1="40" x2="630" y1="143.0" y2="143.0" class="grid"/><text x="32" y="147.0" class="ax" text-anchor="end">25%</text><line x1="40" x2="630" y1="100.0" y2="100.0" class="grid"/><text x="32" y="104.0" class="ax" text-anchor="end">50%</text><line x1="40" x2="630" y1="57.0" y2="57.0" class="grid"/><text x="32" y="61.0" class="ax" text-anchor="end">75%</text><line x1="40" x2="630" y1="14.0" y2="14.0" class="grid"/><text x="32" y="18.0" class="ax" text-anchor="end">100%</text><rect x="41.5" y="166.2" width="14.4" height="19.8" class="bar"><title>Jornada 1: 3 em 26 (12%)</title></rect><text x="48.7" y="204" class="ax" text-anchor="middle">1</text><rect x="58.9" y="146.3" width="14.4" height="39.7" class="bar"><title>Jornada 2: 6 em 26 (23%)</title></rect><rect x="76.2" y="146.3" width="14.4" height="39.7" class="bar"><title>Jornada 3: 6 em 26 (23%)</title></rect><rect x="93.6" y="113.2" width="14.4" height="72.8" class="bar"><title>Jornada 4: 11 em 26 (42%)</title></rect><rect x="110.9" y="80.2" width="14.4" height="105.8" class="bar"><title>Jornada 5: 16 em 26 (62%)</title></rect><text x="118.1" y="204" class="ax" text-anchor="middle">5</text><rect x="128.3" y="73.5" width="14.4" height="112.5" class="bar"><title>Jornada 6: 17 em 26 (65%)</title></rect><rect x="145.6" y="80.2" width="14.4" height="105.8" class="bar"><title>Jornada 7: 16 em 26 (62%)</title></rect><rect x="163.0" y="73.5" width="14.4" height="112.5" class="bar"><title>Jornada 8: 17 em 26 (65%)</title></rect><rect x="180.3" y="80.2" width="14.4" height="105.8" class="bar"><title>Jornada 9: 16 em 26 (62%)</title></rect><rect x="197.7" y="73.5" width="14.4" height="112.5" class="bar"><title>Jornada 10: 17 em 26 (65%)</title></rect><text x="204.9" y="204" class="ax" text-anchor="middle">10</text><rect x="215.0" y="93.4" width="14.4" height="92.6" class="bar hi"><title>Jornada 11: 14 em 26 (54%)</title></rect><text x="222.2" y="204" class="ax" text-anchor="middle">11</text><rect x="232.4" y="73.5" width="14.4" height="112.5" class="bar"><title>Jornada 12: 17 em 26 (65%)</title></rect><rect x="249.7" y="66.9" width="14.4" height="119.1" class="bar"><title>Jornada 13: 18 em 26 (69%)</title></rect><rect x="267.1" y="73.5" width="14.4" height="112.5" class="bar"><title>Jornada 14: 17 em 26 (65%)</title></rect><rect x="284.4" y="66.9" width="14.4" height="119.1" class="bar"><title>Jornada 15: 18 em 26 (69%)</title></rect><text x="291.6" y="204" class="ax" text-anchor="middle">15</text><rect x="301.8" y="53.7" width="14.4" height="132.3" class="bar"><title>Jornada 16: 20 em 26 (77%)</title></rect><rect x="319.1" y="47.1" width="14.4" height="138.9" class="bar"><title>Jornada 17: 21 em 26 (81%)</title></rect><rect x="336.5" y="47.1" width="14.4" height="138.9" class="bar"><title>Jornada 18: 21 em 26 (81%)</title></rect><rect x="353.9" y="53.7" width="14.4" height="132.3" class="bar"><title>Jornada 19: 20 em 26 (77%)</title></rect><rect x="371.2" y="33.8" width="14.4" height="152.2" class="bar"><title>Jornada 20: 23 em 26 (88%)</title></rect><text x="378.4" y="204" class="ax" text-anchor="middle">20</text><rect x="388.6" y="40.5" width="14.4" height="145.5" class="bar"><title>Jornada 21: 22 em 26 (85%)</title></rect><rect x="405.9" y="47.1" width="14.4" height="138.9" class="bar"><title>Jornada 22: 21 em 26 (81%)</title></rect><rect x="423.3" y="40.5" width="14.4" height="145.5" class="bar"><title>Jornada 23: 22 em 26 (85%)</title></rect><rect x="440.6" y="33.8" width="14.4" height="152.2" class="bar"><title>Jornada 24: 23 em 26 (88%)</title></rect><rect x="458.0" y="27.2" width="14.4" height="158.8" class="bar"><title>Jornada 25: 24 em 26 (92%)</title></rect><text x="465.1" y="204" class="ax" text-anchor="middle">25</text><rect x="475.3" y="20.6" width="14.4" height="165.4" class="bar"><title>Jornada 26: 25 em 26 (96%)</title></rect><rect x="492.7" y="27.2" width="14.4" height="158.8" class="bar"><title>Jornada 27: 24 em 26 (92%)</title></rect><rect x="510.0" y="33.8" width="14.4" height="152.2" class="bar"><title>Jornada 28: 23 em 26 (88%)</title></rect><rect x="527.4" y="20.6" width="14.4" height="165.4" class="bar"><title>Jornada 29: 25 em 26 (96%)</title></rect><rect x="544.7" y="14.0" width="14.4" height="172.0" class="bar"><title>Jornada 30: 26 em 26 (100%)</title></rect><text x="551.9" y="204" class="ax" text-anchor="middle">30</text><rect x="562.1" y="14.0" width="14.4" height="172.0" class="bar dim"><title>Jornada 31: 18 em 18 (100%)</title></rect><rect x="579.4" y="23.6" width="14.4" height="162.4" class="bar dim"><title>Jornada 32: 17 em 18 (94%)</title></rect><rect x="596.8" y="14.0" width="14.4" height="172.0" class="bar dim"><title>Jornada 33: 18 em 18 (100%)</title></rect><rect x="614.1" y="14.0" width="14.4" height="172.0" class="bar dim"><title>Jornada 34: 18 em 18 (100%)</title></rect><text x="621.3" y="204" class="ax" text-anchor="middle">34</text><text x="222.2" y="87.4" class="lbl hi-t" text-anchor="middle">54%</text><text x="335.0" y="218" class="ax" text-anchor="middle">jornada</text></svg>
+  <p class="note">Barras mais claras: jornadas 31–34, que só existiram nas épocas com 18 equipas. Em vermelho: a jornada atual.</p>
+
+  <h3>Um dos 3 grandes atrás do líder por X pontos foi campeão quantas vezes?</h3>
+  <div class="tbl "><table><thead><tr><th class=num>Jornada</th><th class=num>1-2 pts atrás</th><th class=num>3-4 pts atrás</th><th class=num>5-6 pts atrás</th><th class=num>7-8 pts atrás</th><th class=num>9+ pts atrás</th></tr></thead><tbody><tr><td class=num>5</td><td class=num>17% <small>(3/18)</small></td><td class=num>21% <small>(3/14)</small></td><td class=num>7% <small>(1/14)</small></td><td class=num>0% <small>(0/3)</small></td><td class=num>0% <small>(0/1)</small></td></tr><tr><td class=num>8</td><td class=num>17% <small>(2/12)</small></td><td class=num>6% <small>(1/16)</small></td><td class=num>31% <small>(4/13)</small></td><td class=num>0% <small>(0/5)</small></td><td class=num>0% <small>(0/6)</small></td></tr><tr class="me"><td class=num>11</td><td class=num>40% <small>(4/10)</small></td><td class=num>8% <small>(1/13)</small></td><td class=num>18% <small>(2/11)</small></td><td class=num>0% <small>(0/7)</small></td><td class=num>0% <small>(0/8)</small></td></tr><tr><td class=num>15</td><td class=num>25% <small>(3/12)</small></td><td class=num>20% <small>(2/10)</small></td><td class=num>0% <small>(0/7)</small></td><td class=num>11% <small>(1/9)</small></td><td class=num>0% <small>(0/11)</small></td></tr><tr><td class=num>17</td><td class=num>0% <small>(0/7)</small></td><td class=num>10% <small>(1/10)</small></td><td class=num>20% <small>(2/10)</small></td><td class=num>11% <small>(1/9)</small></td><td class=num>0% <small>(0/14)</small></td></tr><tr><td class=num>20</td><td class=num>17% <small>(1/6)</small></td><td class=num>29% <small>(2/7)</small></td><td class=num>0% <small>(0/10)</small></td><td class=num>0% <small>(0/9)</small></td><td class=num>0% <small>(0/18)</small></td></tr><tr><td class=num>25</td><td class=num>0% <small>(0/4)</small></td><td class=num>14% <small>(1/7)</small></td><td class=num>0% <small>(0/9)</small></td><td class=num>0% <small>(0/7)</small></td><td class=num>0% <small>(0/23)</small></td></tr><tr><td class=num>28</td><td class=num>43% <small>(3/7)</small></td><td class=num>0% <small>(0/8)</small></td><td class=num>0% <small>(0/5)</small></td><td class=num>0% <small>(0/8)</small></td><td class=num>0% <small>(0/24)</small></td></tr></tbody></table></div>
+
+  <h3>O cenário atual: 2º classificado a 4–6 pontos do líder à 11.ª jornada</h3>
+  <div class="tbl "><table><thead><tr><th>Época</th><th>2º classificado</th><th class=num>Pts atrás</th><th>Líder</th><th>Campeão</th></tr></thead><tbody><tr><td>2002/03</td><td>Sporting</td><td class=num>5</td><td>Porto</td><td>Porto</td></tr><tr><td>2007/08</td><td>Benfica</td><td class=num>4</td><td>Porto</td><td>Porto</td></tr><tr><td>2016/17</td><td>Sporting</td><td class=num>5</td><td>Benfica</td><td>Benfica</td></tr><tr><td>2017/18</td><td>Sporting</td><td class=num>4</td><td>Porto</td><td>Porto</td></tr><tr><td>2022/23</td><td>Braga</td><td class=num>6</td><td>Benfica</td><td>Benfica</td></tr><tr><td>2024/25</td><td>Benfica</td><td class=num>5</td><td>Sporting</td><td>Sporting</td></tr></tbody></table></div>
+
+  <h3>A partir de que vantagem o líder foi sempre campeão?</h3>
+  <div class="tbl "><table><thead><tr><th class=num>Jornada</th><th>Vantagem que deu sempre título</th><th class=num>Maior vantagem perdida</th><th>Quem a perdeu</th></tr></thead><tbody><tr><td class=num>5</td><td><b>3+ pts</b></td><td class=num>2</td><td>Benfica 2021/22</td></tr><tr><td class=num>8</td><td><b>6+ pts</b></td><td class=num>5</td><td>Porto 2013/14</td></tr><tr class="me"><td class=num>11</td><td><b>4+ pts</b></td><td class=num>3</td><td>Boavista 2001/02</td></tr><tr><td class=num>13</td><td><b>5+ pts</b></td><td class=num>4</td><td>Benfica 2019/20</td></tr><tr><td class=num>15</td><td><b>6+ pts</b></td><td class=num>5</td><td>Porto 2018/19</td></tr><tr><td class=num>17</td><td><b>8+ pts</b></td><td class=num>7</td><td>Benfica 2019/20</td></tr><tr><td class=num>20</td><td><b>5+ pts</b></td><td class=num>4</td><td>Benfica 2019/20</td></tr><tr><td class=num>23</td><td><b>5+ pts</b></td><td class=num>4</td><td>Benfica 2012/13</td></tr><tr><td class=num>25</td><td><b>5+ pts</b></td><td class=num>4</td><td>Benfica 2012/13</td></tr><tr><td class=num>28</td><td><b>3+ pts</b></td><td class=num>2</td><td>Benfica 2024/25</td></tr><tr><td class=num>30</td><td><b>1+ pts</b></td><td class=num>—</td><td>nunca aconteceu</td></tr></tbody></table></div>
+  <p class="note">Por exemplo: à 28.ª jornada, nenhum líder com 3 ou mais pontos de vantagem deixou fugir o título.</p>
+
+  <h3>Maiores remontadas: a quantos pontos estava o futuro campeão?</h3>
+  <div class="tbl "><table><thead><tr><th class=num>Jornada</th><th class=num>Pontos atrás do líder</th><th>Campeão</th><th>Época</th><th class=num>Posição na altura</th></tr></thead><tbody><tr><td class=num>5</td><td class=num><b>5</b></td><td>Sporting</td><td>2001/02</td><td class=num>9º</td></tr><tr><td class=num>8</td><td class=num><b>6</b></td><td>Boavista</td><td>2000/01</td><td class=num>5º</td></tr><tr class="me"><td class=num>11</td><td class=num><b>6</b></td><td>Boavista</td><td>2000/01</td><td class=num>4º</td></tr><tr><td class=num>13</td><td class=num><b>7</b></td><td>Benfica</td><td>2015/16</td><td class=num>3º</td></tr><tr><td class=num>15</td><td class=num><b>7</b></td><td>Benfica</td><td>2018/19</td><td class=num>4º</td></tr><tr><td class=num>17</td><td class=num><b>7</b></td><td>Porto</td><td>2019/20</td><td class=num>2º</td></tr><tr><td class=num>20</td><td class=num><b>4</b></td><td>Porto</td><td>2019/20</td><td class=num>2º</td></tr><tr><td class=num>23</td><td class=num><b>4</b></td><td>Porto</td><td>2012/13</td><td class=num>2º</td></tr><tr><td class=num>25</td><td class=num><b>4</b></td><td>Porto</td><td>2012/13</td><td class=num>2º</td></tr><tr><td class=num>28</td><td class=num><b>2</b></td><td>Porto</td><td>2012/13</td><td class=num>2º</td></tr><tr><td class=num>30</td><td class=num><b>0</b></td><td>Boavista</td><td>2000/01</td><td class=num>1º</td></tr></tbody></table></div>
+
+  <h3>Começos perfeitos</h3>
+  <div class="tbl "><table><thead><tr><th class=num>Jornada</th><th>Só vitórias → campeões</th><th>Quem (✓ = campeão)</th><th>Invictos → campeões</th></tr></thead><tbody><tr><td class=num>5</td><td>6 em 10</td><td>Porto 2007/08 ✓, Braga 2009/10, Porto 2010/11 ✓, Porto 2017/18 ✓, Sporting 2017/18, Benfica 2020/21, Benfica 2021/22, Benfica 2022/23 ✓, Sporting 2024/25 ✓, Porto 2025/26 ✓</td><td>30%</td></tr><tr><td class=num>8</td><td>2 em 2</td><td>Porto 2007/08 ✓, Sporting 2024/25 ✓</td><td>42%</td></tr><tr><td class=num>11</td><td>1 em 1</td><td>Sporting 2024/25 ✓</td><td>54%</td></tr></tbody></table></div>
+</section>
+
+<section aria-labelledby="bt-h">
+  <h2 id="bt-h">Este modelo acerta?</h2>
+  <p>Testei-o nas épocas passadas, mostrando-lhe apenas os jogos até à 11.ª jornada de cada uma. O favorito do modelo foi campeão
+  18 vezes em 24, e o campeão recebeu em média 56%. Quando dava a uma equipa 20–40%, essa equipa foi
+  campeã 25% das vezes, ou seja, se erra é por ser um pouco generoso com quem persegue o líder.</p>
+  <div class="tbl scroll"><table><thead><tr><th>Época</th><th>Campeão</th><th class=num>Probabilidade que o modelo lhe dava à J11</th><th>Favorito do modelo</th></tr></thead><tbody><tr><td>2002/03</td><td>Porto</td><td class=num><b>76%</b></td><td>Porto</td></tr><tr><td>2003/04</td><td>Porto</td><td class=num><b>87%</b></td><td>Porto</td></tr><tr><td>2004/05</td><td>Benfica</td><td class=num><b>33%</b></td><td>Porto <span class="chip">surpresa</span></td></tr><tr><td>2005/06</td><td>Porto</td><td class=num><b>42%</b></td><td>Porto</td></tr><tr><td>2006/07</td><td>Porto</td><td class=num><b>69%</b></td><td>Porto</td></tr><tr><td>2007/08</td><td>Porto</td><td class=num><b>71%</b></td><td>Porto</td></tr><tr><td>2008/09</td><td>Porto</td><td class=num><b>50%</b></td><td>Porto</td></tr><tr><td>2009/10</td><td>Benfica</td><td class=num><b>41%</b></td><td>Benfica</td></tr><tr><td>2010/11</td><td>Porto</td><td class=num><b>97%</b></td><td>Porto</td></tr><tr><td>2011/12</td><td>Porto</td><td class=num><b>68%</b></td><td>Porto</td></tr><tr><td>2012/13</td><td>Porto</td><td class=num><b>71%</b></td><td>Porto</td></tr><tr><td>2013/14</td><td>Benfica</td><td class=num><b>54%</b></td><td>Benfica</td></tr><tr><td>2014/15</td><td>Benfica</td><td class=num><b>65%</b></td><td>Benfica</td></tr><tr><td>2015/16</td><td>Benfica</td><td class=num><b>25%</b></td><td>Porto <span class="chip">surpresa</span></td></tr><tr><td>2016/17</td><td>Benfica</td><td class=num><b>84%</b></td><td>Benfica</td></tr><tr><td>2017/18</td><td>Porto</td><td class=num><b>70%</b></td><td>Porto</td></tr><tr><td>2018/19</td><td>Benfica</td><td class=num><b>18%</b></td><td>Porto <span class="chip">surpresa</span></td></tr><tr><td>2019/20</td><td>Porto</td><td class=num><b>36%</b></td><td>Benfica <span class="chip">surpresa</span></td></tr><tr><td>2020/21</td><td>Sporting</td><td class=num><b>28%</b></td><td>Porto <span class="chip">surpresa</span></td></tr><tr><td>2021/22</td><td>Porto</td><td class=num><b>43%</b></td><td>Porto</td></tr><tr><td>2022/23</td><td>Benfica</td><td class=num><b>67%</b></td><td>Benfica</td></tr><tr><td>2023/24</td><td>Sporting</td><td class=num><b>28%</b></td><td>Benfica <span class="chip">surpresa</span></td></tr><tr><td>2024/25</td><td>Sporting</td><td class=num><b>82%</b></td><td>Sporting</td></tr><tr><td>2025/26</td><td>Porto</td><td class=num><b>50%</b></td><td>Porto</td></tr></tbody></table></div>
+</section>
+
+<footer>
+  <p><b>Como funciona.</b> Cada equipa tem uma força de ataque e de defesa, estimada a partir dos jogos dos últimos 3 anos
+  (os mais recentes pesam mais). Cada jogo em falta é simulado com essas forças e um pequeno fator casa, com alguma
+  incerteza adicional em cada simulação. Não entra com lesões, mercado de inverno, trocas de treinador nem o cansaço das provas europeias.</p>
+  <p>Dados: <a href="https://www.football-data.co.uk/portugalm.php">football-data.co.uk</a>. «Jornada n» é a classificação
+  depois de cada equipa ter feito n jogos.</p>
+</footer>
+</main>
+</body>
+</html>
