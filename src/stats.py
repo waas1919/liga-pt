@@ -81,8 +81,20 @@ def fit_logistic(X, y, iters=50, l2=1e-3):
     return b
 
 
-def main(target_team="Benfica", target_round=11, target_gap=-5):
+def current_state(con, team="Benfica"):
+    """Jornada atual (mínimo de jogos dos 3 grandes) e diferença de `team` para o líder."""
+    season = con.execute("SELECT MAX(season) FROM matches").fetchone()[0]
+    rnd = con.execute("SELECT MIN(mx) FROM (SELECT MAX(round) mx FROM standings WHERE season=? "
+                      "AND team IN ('Benfica','Porto','Sporting') GROUP BY team)", (season,)).fetchone()[0]
+    gap = con.execute("SELECT gap_to_leader FROM standings WHERE season=? AND round=? AND team=?",
+                      (season, rnd, team)).fetchone()[0]
+    return rnd, gap
+
+
+def main(target_team="Benfica", target_round=None, target_gap=None):
     con, champs, st = load()
+    if target_round is None or target_gap is None:
+        target_round, target_gap = current_state(con, target_team)
     n_seasons = len(champs)
     md = [f"# Estatísticas históricas da corrida ao título — 1ª Liga {min(champs)} a {max(champs)}\n",
           f"{n_seasons} épocas completas. \"Jornada n\" = classificação depois de cada equipa ter feito n jogos.\n"]

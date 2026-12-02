@@ -1,7 +1,7 @@
 {
  "season": "2026/27",
- "sims": 50000,
- "remaining": 208,
+ "sims": 20000,
+ "remaining": 199,
  "classicos": [
   [
    "Benfica",
@@ -9,10 +9,6 @@
   ],
   [
    "Benfica",
-   "Sporting"
-  ],
-  [
-   "Porto",
    "Sporting"
   ],
   [
@@ -27,109 +23,109 @@
  "teams": {
   "Académico de Viseu": {
    "pts": 20,
-   "exp_pts": 55.5,
-   "title": 0.0001,
-   "top2": 0.003
+   "exp_pts": 52.1,
+   "title": 0.0,
+   "top2": 0.0004
   },
   "Alverca": {
-   "pts": 12,
-   "exp_pts": 40.6,
+   "pts": 15,
+   "exp_pts": 44.0,
    "title": 0.0,
    "top2": 0.0
   },
   "Arouca": {
-   "pts": 20,
-   "exp_pts": 50.3,
-   "title": 2e-05,
-   "top2": 0.00046
+   "pts": 21,
+   "exp_pts": 49.0,
+   "title": 0.0,
+   "top2": 0.00015
   },
   "Benfica": {
-   "pts": 28,
-   "exp_pts": 78.1,
-   "title": 0.26596,
-   "top2": 0.71924
+   "pts": 31,
+   "exp_pts": 79.9,
+   "title": 0.268,
+   "top2": 0.82965
   },
   "Braga": {
-   "pts": 17,
-   "exp_pts": 55.3,
-   "title": 0.00024,
-   "top2": 0.00282
+   "pts": 18,
+   "exp_pts": 54.0,
+   "title": 5e-05,
+   "top2": 0.00085
   },
   "Casa Pia": {
-   "pts": 8,
-   "exp_pts": 29.3,
+   "pts": 9,
+   "exp_pts": 30.3,
    "title": 0.0,
    "top2": 0.0
   },
   "Estoril": {
    "pts": 2,
-   "exp_pts": 28.9,
+   "exp_pts": 26.9,
    "title": 0.0,
    "top2": 0.0
   },
   "Estrela": {
-   "pts": 10,
-   "exp_pts": 34.2,
+   "pts": 11,
+   "exp_pts": 34.5,
    "title": 0.0,
    "top2": 0.0
   },
   "Famalicão": {
    "pts": 13,
-   "exp_pts": 46.1,
+   "exp_pts": 44.5,
    "title": 0.0,
-   "top2": 2e-05
+   "top2": 0.0
   },
   "Gil Vicente": {
-   "pts": 18,
-   "exp_pts": 49.9,
-   "title": 4e-05,
-   "top2": 0.0004
+   "pts": 21,
+   "exp_pts": 52.4,
+   "title": 5e-05,
+   "top2": 0.0003
   },
   "Marítimo": {
    "pts": 8,
-   "exp_pts": 27.8,
+   "exp_pts": 25.9,
    "title": 0.0,
    "top2": 0.0
   },
   "Moreirense": {
    "pts": 14,
-   "exp_pts": 41.0,
+   "exp_pts": 39.3,
    "title": 0.0,
    "top2": 0.0
   },
   "Nacional": {
-   "pts": 10,
-   "exp_pts": 34.7,
+   "pts": 13,
+   "exp_pts": 36.4,
    "title": 0.0,
    "top2": 0.0
   },
   "Porto": {
-   "pts": 33,
-   "exp_pts": 82.5,
-   "title": 0.6277,
-   "top2": 0.89548
+   "pts": 36,
+   "exp_pts": 84.6,
+   "title": 0.70245,
+   "top2": 0.9586
   },
   "Rio Ave": {
-   "pts": 7,
-   "exp_pts": 28.6,
+   "pts": 8,
+   "exp_pts": 29.0,
    "title": 0.0,
    "top2": 0.0
   },
   "Santa Clara": {
-   "pts": 21,
-   "exp_pts": 53.0,
-   "title": 6e-05,
-   "top2": 0.00108
+   "pts": 24,
+   "exp_pts": 55.6,
+   "title": 0.0001,
+   "top2": 0.00115
   },
   "Sporting": {
    "pts": 24,
-   "exp_pts": 73.5,
-   "title": 0.10588,
-   "top2": 0.3775
+   "exp_pts": 71.7,
+   "title": 0.02935,
+   "top2": 0.2089
   },
   "Vitória SC": {
-   "pts": 9,
-   "exp_pts": 39.9,
+   "pts": 10,
+   "exp_pts": 38.9,
    "title": 0.0,
    "top2": 0.0
   }
@@ -590,6 +586,105 @@
      0.09533333333333334
     ]
    ]
+  }
+ ],
+ "round": 12,
+ "evolucao": [
+  {
+   "round": 1,
+   "probs": {
+    "Benfica": 0.2745,
+    "Porto": 0.1975,
+    "Sporting": 0.472
+   }
+  },
+  {
+   "round": 2,
+   "probs": {
+    "Benfica": 0.3635,
+    "Porto": 0.2211,
+    "Sporting": 0.3978
+   }
+  },
+  {
+   "round": 3,
+   "probs": {
+    "Benfica": 0.4114,
+    "Porto": 0.2184,
+    "Sporting": 0.3645
+   }
+  },
+  {
+   "round": 4,
+   "probs": {
+    "Benfica": 0.3169,
+    "Porto": 0.2662,
+    "Sporting": 0.4143
+   }
+  },
+  {
+   "round": 5,
+   "probs": {
+    "Benfica": 0.3781,
+    "Porto": 0.2347,
+    "Sporting": 0.3854
+   }
+  },
+  {
+   "round": 6,
+   "probs": {
+    "Benfica": 0.4017,
+    "Porto": 0.291,
+    "Sporting": 0.3045
+   }
+  },
+  {
+   "round": 7,
+   "probs": {
+    "Benfica": 0.296,
+    "Porto": 0.4937,
+    "Sporting": 0.2072
+   }
+  },
+  {
+   "round": 8,
+   "probs": {
+    "Benfica": 0.2929,
+    "Porto": 0.4697,
+    "Sporting": 0.2357
+   }
+  },
+  {
+   "round": 9,
+   "probs": {
+    "Benfica": 0.337,
+    "Porto": 0.5387,
+    "Sporting": 0.1218
+   }
+  },
+  {
+   "round": 10,
+   "probs": {
+    "Benfica": 0.2976,
+    "Porto": 0.5944,
+    "Sporting": 0.1056
+   }
+  },
+  {
+   "round": 11,
+   "probs": {
+    "Benfica": 0.2661,
+    "Porto": 0.6244,
+    "Sporting": 0.1092
+   }
+  },
+  {
+   "round": 12,
+   "probs": {
+    "Benfica": 0.268,
+    "Porto": 0.70245,
+    "Sporting": 0.02935
+   }
   }
  ]
 }

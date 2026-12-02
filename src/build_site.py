@@ -6,6 +6,7 @@ Uso: python3 src/build_site.py
 import csv
 import html
 import json
+import math
 import os
 import sqlite3
 from datetime import date
@@ -110,6 +111,46 @@ def leader_chart(rows):
             f'jornada foi campeão">{"".join(g)}</svg>')
 
 
+def prob_chart(evol):
+    """Evolução da probabilidade de título dos 3 grandes, jornada a jornada (SVG)."""
+    if not evol:
+        return ""
+    n = evol[-1]["round"]
+    W, H, L, R, T, B = 640, 280, 44, 104, 14, 34
+    x = lambda r: L + (W - L - R) * (r - 1) / max(n - 1, 1)
+    y = lambda v: T + (H - T - B) * (1 - v)
+    g = []
+    for v in (0, .25, .5, .75, 1):
+        g.append(f'<line x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}" class="grid"/>'
+                 f'<text x="{L - 8}" y="{y(v) + 4:.1f}" class="ax" text-anchor="end">{int(v * 100)}%</text>')
+    for e_ in evol:
+        r = e_["round"]
+        g.append(f'<text x="{x(r):.1f}" y="{H - B + 18}" class="ax" text-anchor="middle">{r}</text>')
+    g.append(f'<text x="{(L + W - R) / 2}" y="{H - 2}" class="ax" text-anchor="middle">jornada</text>')
+    ends = sorted(((evol[-1]["probs"][t], t) for t in BIG3), reverse=True)
+    label_y, last = {}, None
+    for v, t in ends:
+        yy = y(v)
+        if last is not None and yy - last < 16:
+            yy = last + 16
+        label_y[t] = yy; last = yy
+    for t in BIG3:
+        pts = [(x(e_["round"]), y(e_["probs"][t]), e_["round"], e_["probs"][t]) for e_ in evol]
+        d = " ".join(f"{a:.1f},{b:.1f}" for a, b, _, _ in pts)
+        w = 3.5 if t == "Benfica" else 2.25
+        g.append(f'<polyline points="{d}" fill="none" stroke="{COLORS[t]}" stroke-width="{w}" '
+                 f'stroke-linejoin="round" stroke-linecap="round"/>')
+        for a, b, r, v in pts:
+            last_pt = r == n
+            g.append(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="{4.5 if last_pt else 2.5}" fill="{COLORS[t]}">'
+                     f'<title>{t}, jornada {r}: {pct(v)}</title></circle>')
+        ex, ey = pts[-1][0], pts[-1][1]
+        g.append(f'<text x="{ex + 10:.1f}" y="{label_y[t] + 4:.1f}" class="lbl" fill="{COLORS[t]}">'
+                 f'{t} {pct(evol[-1]["probs"][t])}</text>')
+    return (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Evolução da probabilidade de título de Porto, '
+            f'Benfica e Sporting jornada a jornada">{"".join(g)}</svg>')
+
+
 def main():
     con = sqlite3.connect(DB)
     sim = json.load(open(os.path.join(ROOT, "reports", "simulacao.json"), encoding="utf-8"))
@@ -124,6 +165,62 @@ def main():
     gap = por["pts"] - ben["pts"]
     goals = {r[1]: r[6] for r in table_now}
     sims_txt = f'{sim["sims"]:,}'.replace(",", " ")
+
+    # Factos históricos calculados para a jornada e a diferença atuais
+    done = "season IN (SELECT season FROM final_table)"
+    coef = read_csv("modelo_logistico_coef.csv")[0]
+    z = float(coef["intercepto"]) + float(coef["coef_gap_sqrt"]) * (-gap) / math.sqrt(34 - rnd + 1)
+    p_logit = 1 / (1 + math.exp(-z))
+    lo, hi = max(1, (gap + 1) // 2 * 2 - 1), (gap + 1) // 2 * 2  # baldes 1-2, 3-4, 5-6...
+    k, n = con.execute(f"""SELECT SUM(f.pos=1 AND f.team=s.team), COUNT(*) FROM standings s
+        JOIN final_table f ON f.season=s.season AND f.team=s.team
+        WHERE s.round=? AND s.team IN ('Benfica','Porto','Sporting') AND -s.gap_to_leader BETWEEN ? AND ?""",
+                       (rnd, lo, hi)).fetchone()
+    p_bucket = k / n if n else p_logit
+    hist_lo, hist_hi = sorted((p_logit, p_bucket))
+    hist_txt = (f"{round(100 * hist_lo)}–{round(100 * hist_hi)}%" if round(100 * hist_lo) != round(100 * hist_hi)
+                else pct(hist_lo))
+    lead_n, lead_ok = con.execute(f"""SELECT COUNT(*), SUM(f.pos=1) FROM standings s
+        JOIN final_table f ON f.season=s.season AND f.team=s.team
+        WHERE s.round=? AND s.pos=1 AND s.gap_to_next>=? AND s.{done}""", (rnd, gap)).fetchone()
+    lead_lost = con.execute(f"""SELECT s.team || ' ' || s.season FROM standings s
+        JOIN final_table f ON f.season=s.season AND f.team=s.team
+        WHERE s.round=? AND s.pos=1 AND s.gap_to_next>=? AND f.pos>1 AND s.{done}""", (rnd, gap)).fetchall()
+    if lead_n and not lead_lost:
+        lead_txt = f"Nenhum líder com {gap} ou mais pontos de vantagem à {rnd}.ª jornada perdeu o título ({lead_n} em {lead_n})."
+    else:
+        lead_txt = (f"Líderes com {gap} ou mais pontos de vantagem à {rnd}.ª jornada foram campeões {lead_ok} vezes em "
+                    f"{lead_n}. A exceção: {', '.join(r[0] for r in lead_lost)}.")
+    perfect = con.execute(f"""SELECT s.team || ' ' || s.season, f.pos=1 FROM standings s
+        JOIN final_table f ON f.season=s.season AND f.team=s.team
+        WHERE s.round=? AND s.pos=1 AND s.w=s.round AND s.{done} ORDER BY s.season""", (rnd,)).fetchall()
+    if not perfect:
+        leader_now = table_now[0]
+        perfect_txt = (f"Desde 2000/01, nenhum líder tinha chegado à {rnd}.ª jornada só com vitórias"
+                       + (f": o {leader_now[1]} é o primeiro." if leader_now[3] == rnd else "."))
+    else:
+        perfect_txt = (f"Líderes com 100% de vitórias à {rnd}.ª jornada: " +
+                       ", ".join(f"{t} ({'campeão' if c else 'não foi campeão'})" for t, c in perfect) + ".")
+    odds = round(1 / ben["title"]) if ben["title"] > 0.02 else None
+    if odds and odds >= 2:
+        answer = f"Pode, mas é o menos provável: <b>cerca de 1 hipótese em {odds}</b>."
+    elif odds:
+        answer = f"Sim: <b>{pct(ben['title'])}</b> de probabilidade."
+    else:
+        answer = "Muito dificilmente: <b>menos de 2%</b>."
+    evol = sim.get("evolucao", [])
+    evol_note = ""
+    if len(evol) >= 2:
+        bp = [e_["probs"]["Benfica"] for e_ in evol]
+        diffs = [(bp[i] - bp[i - 1], evol[i]["round"]) for i in range(1, len(bp))]
+        dn, up = min(diffs), max(diffs)
+        lastd = bp[-1] - bp[-2]
+        trend = ("subiu" if lastd > 0.005 else "desceu" if lastd < -0.005 else "ficou igual")
+        evol_note = (f'<p class="note">Nesta jornada a probabilidade do Benfica {trend}'
+                     f'{"" if trend == "ficou igual" else f" {abs(round(100 * lastd))} pontos percentuais"}. '
+                     f'Máximo da época: {pct(max(bp))} (J{evol[bp.index(max(bp))]["round"]}). '
+                     f'Maior queda: J{dn[1]} ({round(100 * dn[0])} p.p.). '
+                     f'Os pontos antes da jornada atual usam {"10 000"} simulações cada.</p>')
 
     # Probabilidades
     prob_rows = ""
@@ -312,7 +409,7 @@ a:focus-visible {{ outline: 2px solid var(--benfica); outline-offset: 2px; }}
 <header style="display:grid;gap:14px">
   <p class="kicker">1ª Liga {season} · após a {rnd}.ª jornada · dados até {updated}</p>
   <h1>O Benfica ainda pode ser campeão?</h1>
-  <p class="answer">Pode, mas é o menos provável: <b>cerca de 1 hipótese em 4</b>. O Porto lidera com {por["pts"]} pontos
+  <p class="answer">{answer} O Porto lidera com {por["pts"]} pontos
   e só vitórias; o Benfica está {gap} pontos atrás.</p>
 </header>
 
@@ -320,7 +417,14 @@ a:focus-visible {{ outline: 2px solid var(--benfica); outline-offset: 2px; }}
   <h3 id="p-h">Probabilidade de ser campeão</h3>
   <div class="probs">{prob_rows}</div>
   <p class="note">Simulação dos {sim["remaining"]} jogos que faltam, repetida {sims_txt} vezes.
-  O desempate é pelo confronto direto, como no regulamento. Pelo histórico, a estimativa para o Benfica é mais baixa: 11–18%.</p>
+  O desempate é pelo confronto direto, como no regulamento. Pelo histórico, a estimativa para o Benfica é {"mais baixa" if hist_hi < ben["title"] else "parecida"}: {hist_txt}.</p>
+</section>
+
+<section aria-labelledby="evol-h">
+  <h2 id="evol-h">Como a probabilidade foi mudando</h2>
+  <p>Probabilidade de título depois de cada jornada, calculada só com os jogos disputados até essa altura.</p>
+  {prob_chart(evol)}
+  {evol_note}
 </section>
 
 <section aria-labelledby="race-h">
@@ -336,9 +440,9 @@ a:focus-visible {{ outline: 2px solid var(--benfica); outline-offset: 2px; }}
       <div class="big">{scen_won} em {len(scen)}</div>
       <p><b>A história é pessimista.</b> Segundos classificados a 4–6 pontos do líder à {rnd}.ª jornada que foram campeões desde {first}.</p>
       <ul>
-        <li>Nenhum líder com 4 ou mais pontos de vantagem à {rnd}.ª jornada perdeu o título.</li>
+        <li>{lead_txt}</li>
         <li>O Porto ganhou 3–1 no Dragão. Em caso de empate em pontos, o Benfica tem de ganhar na Luz por 3 ou mais golos para ficar à frente.</li>
-        <li>O único líder com 100% de vitórias à {rnd}.ª jornada (Sporting 2024/25) foi campeão.</li>
+        <li>{perfect_txt}</li>
       </ul>
     </div>
     <div class="card up">

@@ -3,29 +3,13 @@
 Base de dados de **todos os jogos da 1ª Liga desde 2000/01** (7 526 jogos, 27 épocas), com a classificação
 jornada a jornada, estatísticas históricas da corrida ao título e um simulador Monte Carlo da época em curso.
 
-## Resposta curta (após a jornada 11, 11/11/2026)
+## Resposta curta
 
-| | Porto | Benfica | Sporting |
-|---|---|---|---|
-| Pontos | 33 (11V) | 28 (9V 1E 1D) | 24 |
-| **Simulação Monte Carlo (50 000 épocas)** | 63% | **27%** | 11% |
-| Pontos finais esperados | 82,5 | 78,1 | 73,5 |
+A versão sempre atualizada está no site: https://waas1919.github.io/liga-pt/ (com um gráfico da
+probabilidade jornada a jornada). Para atualizar: `./atualizar.sh`, depois commit e push.
 
-**O Benfica tem uma probabilidade real de cerca de 1 em 4 (20–27%).**
-
-- **A história é mais pessimista (11–18%)**: desde 2000/01, nenhum dos 6 segundos classificados a 4–6 pontos
-  do líder na J11 foi campeão. Entre os 3 grandes a 5–6 pontos do líder na J11, foram campeões 2 em 11 (18%). A
-  regressão logística sobre todas as jornadas dá 11%.
-- **O modelo é mais otimista (27%)** porque, no jogo jogado, o Benfica está ao nível do Porto: marcou mais golos
-  (30 contra 27) e a força de ataque estimada é superior. Além disso, ainda recebe o Porto na Luz e vai a Alvalade.
-- **Contra o Benfica:**
-  - O Porto tem 100% de vitórias. O único precedente desde 2000 (Sporting 2024/25) acabou campeão.
-  - Perdeu 1‑3 no Dragão. Em caso de empate pontual, para ficar à frente no confronto direto tem de ganhar
-    na Luz por 3 ou mais golos (com uma vitória por 2, decide o critério seguinte).
-  - Nenhum líder da J11 com 4 ou mais pontos de vantagem perdeu o título (6 em 6).
-- **A favor do Benfica:**
-  - Na J11 o líder só foi campeão 54% das vezes.
-  - Já houve remontadas de 7 pontos (Benfica 2015/16 na J13, Benfica 2018/19 na J15, Porto 2019/20 na J17).
+Após a 12.ª jornada (30/11/2026): Porto 36 pts (12V), Benfica 31, Sporting 24. Simulação: Porto 70%,
+**Benfica 27%**, Sporting 3%. Pelo histórico, a estimativa para o Benfica fica nos 11–20%.
 
 Detalhes: [reports/estatisticas.md](reports/estatisticas.md).
 

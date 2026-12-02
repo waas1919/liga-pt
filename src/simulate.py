@@ -181,6 +181,7 @@ def main():
     ap.add_argument("--sims", type=int, default=20000)
     ap.add_argument("--backtest", action="store_true")
     ap.add_argument("--round", type=int, default=11)
+    ap.add_argument("--evol-sims", type=int, default=10000)
     args = ap.parse_args()
     con = sqlite3.connect(DB)
 
@@ -212,10 +213,26 @@ def main():
         print(f"  Brier médio (3 grandes): {brier:.3f}   log-loss do campeão: {ll:.3f}")
         out["backtest"] = [{"season": s, "champ": c, "p": p, "top": top} for s, c, p, top in res]
     path = os.path.join(ROOT, "reports", "simulacao.json")
-    if os.path.exists(path) and "backtest" not in out:  # manter o último backtest
-        old = json.load(open(path, encoding="utf-8"))
-        if "backtest" in old:
-            out["backtest"] = old["backtest"]
+    old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+    if "backtest" not in out and "backtest" in old:  # manter o último backtest
+        out["backtest"] = old["backtest"]
+
+    # Evolução da probabilidade jornada a jornada (só com os dados até cada jornada).
+    # As jornadas já fechadas não mudam, por isso reaproveitam-se as calculadas antes;
+    # a jornada atual usa o resultado da simulação principal.
+    cur = con.execute("SELECT MIN(mx) FROM (SELECT MAX(round) mx FROM standings WHERE season=? "
+                      "AND team IN ('Benfica','Porto','Sporting') GROUP BY team)", (args.season,)).fetchone()[0]
+    prev = {e["round"]: e for e in old.get("evolucao", []) if old.get("season") == args.season}
+    evol = []
+    for n in range(1, cur):
+        if n not in prev:
+            p_n, _ = simulate(con, args.season, upto_round=n, sims=args.evol_sims)
+            prev[n] = {"round": n, "probs": {t: p_n.get(t, 0) for t in BIG3}}
+            print(f"  evolução J{n}: " + ", ".join(f"{t} {100 * prev[n]['probs'][t]:.0f}%" for t in BIG3))
+        evol.append(prev[n])
+    evol.append({"round": cur, "probs": {t: probs.get(t, 0) for t in BIG3}})
+    out["round"] = cur
+    out["evolucao"] = evol
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
