@@ -190,7 +190,7 @@ def main():
         lead_txt = f"Nenhum líder com {gap} ou mais pontos de vantagem à {rnd}.ª jornada perdeu o título ({lead_n} em {lead_n})."
     else:
         lead_txt = (f"Líderes com {gap} ou mais pontos de vantagem à {rnd}.ª jornada foram campeões {lead_ok} vezes em "
-                    f"{lead_n}. A exceção: {', '.join(r[0] for r in lead_lost)}.")
+                    f"{lead_n}. {'A exceção' if len(lead_lost) == 1 else 'As exceções'}: {', '.join(r[0] for r in lead_lost)}.")
     perfect = con.execute(f"""SELECT s.team || ' ' || s.season, f.pos=1 FROM standings s
         JOIN final_table f ON f.season=s.season AND f.team=s.team
         WHERE s.round=? AND s.pos=1 AND s.w=s.round AND s.{done} ORDER BY s.season""", (rnd,)).fetchall()
@@ -202,13 +202,20 @@ def main():
         perfect_txt = (f"Líderes com 100% de vitórias à {rnd}.ª jornada: " +
                        ", ".join(f"{t} ({'campeão' if c else 'não foi campeão'})" for t, c in perfect) + ".")
     odds = round(1 / ben["title"]) if ben["title"] > 0.02 else None
-    if odds and odds >= 2:
+    if ben["title"] >= 0.35 and ben["title"] < por["title"]:
+        answer = (f"Pode, e está cada vez mais perto: <b>{pct(ben['title'])}</b>, "
+                  f"contra {pct(por['title'])} do Porto.")
+    elif odds and odds >= 2:
         answer = f"Pode, mas é o menos provável: <b>cerca de 1 hipótese em {odds}</b>."
     elif odds:
         answer = f"Sim: <b>{pct(ben['title'])}</b> de probabilidade."
     else:
         answer = "Muito dificilmente: <b>menos de 2%</b>."
     evol = sim.get("evolucao", [])
+    lw, ld, ll = next((r[3], r[4], r[5]) for r in table_now if r[1] == "Porto")
+    record = ("só vitórias" if lw == rnd else
+              ", ".join(x for x in (f"{lw} vitórias", f"{ld} empate{'s' if ld != 1 else ''}" if ld else "",
+                                   f"{ll} derrota{'s' if ll != 1 else ''}" if ll else "") if x))
     evol_note = ""
     if len(evol) >= 2:
         bp = [e_["probs"]["Benfica"] for e_ in evol]
@@ -219,7 +226,7 @@ def main():
         evol_note = (f'<p class="note">Nesta jornada a probabilidade do Benfica {trend}'
                      f'{"" if trend == "ficou igual" else f" {abs(round(100 * lastd))} pontos percentuais"}. '
                      f'Máximo da época: {pct(max(bp))} (J{evol[bp.index(max(bp))]["round"]}). '
-                     f'Maior queda: J{dn[1]} ({round(100 * dn[0])} p.p.). '
+                     f'Maior subida: J{up[1]} (+{round(100 * up[0])} p.p.). Maior queda: J{dn[1]} ({round(100 * dn[0])} p.p.). '
                      f'Os pontos antes da jornada atual usam {"10 000"} simulações cada.</p>')
 
     # Probabilidades
@@ -284,11 +291,14 @@ def main():
     scen = con.execute("""SELECT s.season, s.team, -s.gap_to_leader, l.team, f.team
         FROM standings s JOIN standings l ON l.season=s.season AND l.round=s.round AND l.pos=1
         JOIN final_table f ON f.season=s.season AND f.pos=1
-        WHERE s.round=? AND s.pos=2 AND s.gap_to_leader BETWEEN -6 AND -4 ORDER BY s.season""",
-                       (rnd,)).fetchall()
+        WHERE s.round=? AND s.pos=2 AND s.gap_to_leader BETWEEN ? AND ? ORDER BY s.season""",
+                       (rnd, -gap - 1, -gap + 1)).fetchall()
     scen_tbl = table(["Época", "2º classificado", "Pts atrás", "Líder", "Campeão"],
                      [[s, e(t), g, e(l), e(c)] for s, t, g, l, c in scen], num_cols=(2,))
     scen_won = sum(1 for s, t, g, l, c in scen if t == c)
+    scen_rate = scen_won / len(scen) if scen else 0
+    hist_head = "A história dá alguma esperança." if scen_rate >= ben["title"] else "A história é pessimista."
+    small_note = " (amostra pequena)" if 0 < len(scen) < 8 else ""
 
     perf_rows = []
     for r in perf:
@@ -410,7 +420,7 @@ a:focus-visible {{ outline: 2px solid var(--benfica); outline-offset: 2px; }}
   <p class="kicker">1ª Liga {season} · após a {rnd}.ª jornada · dados até {updated}</p>
   <h1>O Benfica ainda pode ser campeão?</h1>
   <p class="answer">{answer} O Porto lidera com {por["pts"]} pontos
-  e só vitórias; o Benfica está {gap} pontos atrás.</p>
+  ({record}); o Benfica está {gap} pontos atrás.</p>
 </header>
 
 <section class="card" aria-labelledby="p-h">
@@ -438,7 +448,7 @@ a:focus-visible {{ outline: 2px solid var(--benfica); outline-offset: 2px; }}
   <div class="two">
     <div class="card down">
       <div class="big">{scen_won} em {len(scen)}</div>
-      <p><b>A história é pessimista.</b> Segundos classificados a 4–6 pontos do líder à {rnd}.ª jornada que foram campeões desde {first}.</p>
+      <p><b>{hist_head}</b> Segundos classificados a {gap - 1}–{gap + 1} pontos do líder à {rnd}.ª jornada que foram campeões desde {first}{small_note}.</p>
       <ul>
         <li>{lead_txt}</li>
         <li>O Porto ganhou 3–1 no Dragão. Em caso de empate em pontos, o Benfica tem de ganhar na Luz por 3 ou mais golos para ficar à frente.</li>
@@ -468,7 +478,7 @@ a:focus-visible {{ outline: 2px solid var(--benfica); outline-offset: 2px; }}
   <h3>Um dos 3 grandes atrás do líder por X pontos foi campeão quantas vezes?</h3>
   {ba_tbl}
 
-  <h3>O cenário atual: 2º classificado a 4–6 pontos do líder à {rnd}.ª jornada</h3>
+  <h3>O cenário atual: 2º classificado a {gap - 1}–{gap + 1} pontos do líder à {rnd}.ª jornada</h3>
   {scen_tbl}
 
   <h3>A partir de que vantagem o líder foi sempre campeão?</h3>
