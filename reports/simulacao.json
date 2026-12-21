@@ -1,7 +1,7 @@
 {
  "season": "2026/27",
  "sims": 20000,
- "remaining": 181,
+ "remaining": 174,
  "classicos": [
   [
    "Benfica",
@@ -23,108 +23,108 @@
  "teams": {
   "Académico de Viseu": {
    "pts": 21,
-   "exp_pts": 48.3,
+   "exp_pts": 48.2,
    "title": 0.0,
    "top2": 0.0
   },
   "Alverca": {
    "pts": 18,
-   "exp_pts": 44.7,
+   "exp_pts": 42.7,
    "title": 0.0,
    "top2": 0.0
   },
   "Arouca": {
-   "pts": 22,
-   "exp_pts": 48.2,
+   "pts": 23,
+   "exp_pts": 47.0,
    "title": 0.0,
    "top2": 0.0
   },
   "Benfica": {
-   "pts": 37,
-   "exp_pts": 82.1,
-   "title": 0.41005,
-   "top2": 0.86295
+   "pts": 40,
+   "exp_pts": 82.5,
+   "title": 0.3918,
+   "top2": 0.869
   },
   "Braga": {
    "pts": 21,
    "exp_pts": 54.8,
-   "title": 0.0,
-   "top2": 0.0003
+   "title": 5e-05,
+   "top2": 0.0001
   },
   "Casa Pia": {
-   "pts": 10,
-   "exp_pts": 28.6,
+   "pts": 11,
+   "exp_pts": 28.9,
    "title": 0.0,
    "top2": 0.0
   },
   "Estoril": {
    "pts": 6,
-   "exp_pts": 29.2,
+   "exp_pts": 29.3,
    "title": 0.0,
    "top2": 0.0
   },
   "Estrela": {
-   "pts": 14,
-   "exp_pts": 37.0,
+   "pts": 15,
+   "exp_pts": 35.9,
    "title": 0.0,
    "top2": 0.0
   },
   "Famalicão": {
    "pts": 17,
-   "exp_pts": 46.3,
+   "exp_pts": 45.5,
    "title": 0.0,
    "top2": 0.0
   },
   "Gil Vicente": {
-   "pts": 21,
-   "exp_pts": 48.1,
+   "pts": 24,
+   "exp_pts": 50.3,
    "title": 0.0,
    "top2": 0.0
   },
   "Marítimo": {
-   "pts": 8,
-   "exp_pts": 25.4,
+   "pts": 9,
+   "exp_pts": 26.0,
    "title": 0.0,
    "top2": 0.0
   },
   "Moreirense": {
-   "pts": 15,
-   "exp_pts": 38.0,
+   "pts": 16,
+   "exp_pts": 37.7,
    "title": 0.0,
    "top2": 0.0
   },
   "Nacional": {
-   "pts": 16,
-   "exp_pts": 37.1,
+   "pts": 17,
+   "exp_pts": 36.7,
    "title": 0.0,
    "top2": 0.0
   },
   "Porto": {
-   "pts": 40,
-   "exp_pts": 83.2,
-   "title": 0.54495,
-   "top2": 0.9164
+   "pts": 43,
+   "exp_pts": 84.2,
+   "title": 0.57155,
+   "top2": 0.93035
   },
   "Rio Ave": {
    "pts": 12,
-   "exp_pts": 30.6,
+   "exp_pts": 30.2,
    "title": 0.0,
    "top2": 0.0
   },
   "Santa Clara": {
-   "pts": 25,
-   "exp_pts": 53.4,
-   "title": 5e-05,
-   "top2": 0.00035
+   "pts": 26,
+   "exp_pts": 52.7,
+   "title": 0.0,
+   "top2": 0.0001
   },
   "Sporting": {
    "pts": 30,
-   "exp_pts": 73.2,
-   "title": 0.04495,
-   "top2": 0.22
+   "exp_pts": 73.4,
+   "title": 0.0366,
+   "top2": 0.20045
   },
   "Vitória SC": {
-   "pts": 14,
+   "pts": 15,
    "exp_pts": 40.2,
    "title": 0.0,
    "top2": 0.0
@@ -588,7 +588,7 @@
    ]
   }
  ],
- "round": 14,
+ "round": 15,
  "evolucao": [
   {
    "round": 1,
@@ -700,6 +700,14 @@
     "Benfica": 0.41005,
     "Porto": 0.54495,
     "Sporting": 0.04495
+   }
+  },
+  {
+   "round": 15,
+   "probs": {
+    "Benfica": 0.3918,
+    "Porto": 0.57155,
+    "Sporting": 0.0366
    }
   }
  ]

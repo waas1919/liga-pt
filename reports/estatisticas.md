@@ -107,47 +107,50 @@ Maior vantagem alguma vez desperdiçada por um líder a essa jornada (desde 2000
 | 15 | 0 | 0 | — |  | 14 | 64% |
 | 17 | 0 | 0 | — |  | 12 | 67% |
 
-## 8. O cenário atual: 2º classificado a 3 pontos do líder à jornada 14
+## 8. O cenário atual: 2º classificado a 3 pontos do líder à jornada 15
 
-2º lugar entre 2 e 4 pontos atrás à jornada 14:
+2º lugar entre 2 e 4 pontos atrás à jornada 15:
 
 
 | Época | 2º | Diferença | Líder | Campeão | 2º foi campeão? |
 |---|---|---|---|---|---|
+| 2000/01 | Boavista | -2 | Porto | Boavista | SIM |
+| 2005/06 | Nacional | -4 | Porto | Porto | não |
 | 2011/12 | Porto | -2 | Benfica | Porto | SIM |
+| 2013/14 | Sporting | -2 | Benfica | Benfica | não |
+| 2015/16 | Porto | -2 | Sporting | Benfica | não |
 | 2016/17 | Porto | -4 | Benfica | Benfica | não |
-| 2018/19 | Benfica | -4 | Porto | Benfica | SIM |
 | 2019/20 | Porto | -4 | Benfica | Porto | SIM |
 | 2020/21 | Porto | -4 | Sporting | Sporting | não |
 
 
-**3 em 5** recuperaram e foram campeões.
+**3 em 8** recuperaram e foram campeões.
 
 
-Líderes com 100% de vitórias à jornada 14: 
+Líderes com 100% de vitórias à jornada 15: 
 
 
-Épocas em que o Benfica estava atrás à jornada 14:
+Épocas em que o Benfica estava atrás à jornada 15:
 
 
 | Época | Pos | Pts atrás | Campeão |
 |---|---|---|---|
-| 2000/01 | 6 | 10 | Boavista |
-| 2001/02 | 3 | 2 | Sporting |
+| 2000/01 | 6 | 9 | Boavista |
+| 2001/02 | 4 | 2 | Sporting |
 | 2002/03 | 2 | 7 | Porto |
 | 2003/04 | 3 | 6 | Porto |
-| 2004/05 | 4 | 3 | Benfica |
+| 2004/05 | 3 | 1 | Benfica |
 | 2005/06 | 5 | 6 | Porto |
 | 2006/07 | 3 | 8 | Porto |
-| 2007/08 | 2 | 7 | Porto |
+| 2007/08 | 2 | 9 | Porto |
+| 2008/09 | 2 | 1 | Porto |
 | 2010/11 | 2 | 8 | Porto |
-| 2015/16 | 3 | 5 | Benfica |
+| 2015/16 | 3 | 4 | Benfica |
 | 2017/18 | 3 | 3 | Porto |
-| 2018/19 | 2 | 4 | Benfica |
-| 2020/21 | 3 | 4 | Sporting |
+| 2018/19 | 4 | 7 | Benfica |
+| 2020/21 | 3 | 6 | Sporting |
 | 2021/22 | 3 | 4 | Porto |
 | 2023/24 | 2 | 1 | Sporting |
-| 2024/25 | 2 | 1 | Sporting |
 | 2025/26 | 3 | 8 | Porto |
 
 ## 9. Modelo estatístico (regressão logística sobre todas as jornadas)
@@ -168,4 +171,4 @@ Ajustado a todas as posições dos 3 grandes no top-3, em todas as jornadas desd
 | -10 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 
-**Estimativa histórica para -3 pts à J14: 16.8%**
+**Estimativa histórica para -3 pts à J15: 16.5%**

@@ -18,6 +18,7 @@ from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
+MANUAL = os.path.join(ROOT, "data", "manual")
 DB = os.path.join(ROOT, "data", "liga.db")
 
 # Nomes usados no football-data -> nomes em português
@@ -44,13 +45,21 @@ def season_label(code):
 
 
 def load_matches():
-    rows = []
-    for path in sorted(glob.glob(os.path.join(RAW, "P1_*.csv"))):
+    rows, seen = [], set()
+    # data/manual/P1_XXYY.csv: resultados acrescentados à mão (ex.: jornada que o football-data
+    # ainda não publicou). Só contam se o jogo não existir já nos dados oficiais.
+    paths = sorted(glob.glob(os.path.join(RAW, "P1_*.csv"))) + sorted(glob.glob(os.path.join(MANUAL, "P1_*.csv")))
+    for path in paths:
         season = season_label(os.path.basename(path)[3:7])
-        with open(path, encoding="latin-1") as fh:
+        manual = os.path.dirname(path) == MANUAL
+        with open(path, encoding="utf-8" if manual else "latin-1") as fh:
             for r in csv.DictReader(fh):
                 if not r.get("HomeTeam") or r.get("FTHG", "") == "":
                     continue
+                key = (season, r["HomeTeam"].strip(), r["AwayTeam"].strip())
+                if key in seen:
+                    continue
+                seen.add(key)
                 d = r["Date"]
                 fmt = "%d/%m/%Y" if len(d.split("/")[-1]) == 4 else "%d/%m/%y"
                 home = RENAME.get(r["HomeTeam"].strip(), r["HomeTeam"].strip())

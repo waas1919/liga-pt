@@ -220,7 +220,7 @@ def main():
     # Evolução da probabilidade jornada a jornada (só com os dados até cada jornada).
     # As jornadas já fechadas não mudam, por isso reaproveitam-se as calculadas antes;
     # a jornada atual usa o resultado da simulação principal.
-    cur = con.execute("SELECT MIN(mx) FROM (SELECT MAX(round) mx FROM standings WHERE season=? "
+    cur = con.execute("SELECT MAX(mx) FROM (SELECT MAX(round) mx FROM standings WHERE season=? "
                       "AND team IN ('Benfica','Porto','Sporting') GROUP BY team)", (args.season,)).fetchone()[0]
     prev = {e["round"]: e for e in old.get("evolucao", []) if old.get("season") == args.season}
     evol = []

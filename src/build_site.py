@@ -155,7 +155,7 @@ def main():
     con = sqlite3.connect(DB)
     sim = json.load(open(os.path.join(ROOT, "reports", "simulacao.json"), encoding="utf-8"))
     season = sim["season"]
-    rnd = con.execute("SELECT MIN(mx) FROM (SELECT MAX(round) mx FROM standings WHERE season=? "
+    rnd = con.execute("SELECT MAX(mx) FROM (SELECT MAX(round) mx FROM standings WHERE season=? "
                       "AND team IN ('Benfica','Porto','Sporting') GROUP BY team)", (season,)).fetchone()[0]
     last_date = con.execute("SELECT MAX(date) FROM matches WHERE season=?", (season,)).fetchone()[0]
     table_now = con.execute("SELECT pos, team, played, w, d, l, gf, ga, pts FROM standings "
@@ -164,6 +164,9 @@ def main():
     ben, por = T["Benfica"], T["Porto"]
     gap = por["pts"] - ben["pts"]
     goals = {r[1]: r[6] for r in table_now}
+    behind = [r[1] for r in table_now if r[2] < rnd]
+    behind_note = (f'<p class="note">Com jogos em atraso: {", ".join(behind)}. A simulação conta com esses jogos.</p>'
+                   if behind else "")
     sims_txt = f'{sim["sims"]:,}'.replace(",", " ")
 
     # Factos históricos calculados para a jornada e a diferença atuais
@@ -203,7 +206,7 @@ def main():
                        ", ".join(f"{t} ({'campeão' if c else 'não foi campeão'})" for t, c in perfect) + ".")
     odds = round(1 / ben["title"]) if ben["title"] > 0.02 else None
     if ben["title"] >= 0.35 and ben["title"] < por["title"]:
-        answer = (f"Pode, e está cada vez mais perto: <b>{pct(ben['title'])}</b>, "
+        answer = (f"Pode, e está perto: <b>{pct(ben['title'])}</b>, "
                   f"contra {pct(por['title'])} do Porto.")
     elif odds and odds >= 2:
         answer = f"Pode, mas é o menos provável: <b>cerca de 1 hipótese em {odds}</b>."
@@ -297,7 +300,9 @@ def main():
                      [[s, e(t), g, e(l), e(c)] for s, t, g, l, c in scen], num_cols=(2,))
     scen_won = sum(1 for s, t, g, l, c in scen if t == c)
     scen_rate = scen_won / len(scen) if scen else 0
-    hist_head = "A história dá alguma esperança." if scen_rate >= ben["title"] else "A história é pessimista."
+    hist_head = ("A história dá alguma esperança." if scen_rate >= ben["title"] + 0.05 else
+                 "A história diz quase o mesmo." if scen_rate >= ben["title"] - 0.05 else
+                 "A história é pessimista.")
     small_note = " (amostra pequena)" if 0 < len(scen) < 8 else ""
 
     perf_rows = []
@@ -441,6 +446,7 @@ a:focus-visible {{ outline: 2px solid var(--benfica); outline-offset: 2px; }}
   <h2 id="race-h">A corrida até agora</h2>
   {race_chart(con, season)}
   {now_tbl}
+  {behind_note}
 </section>
 
 <section aria-labelledby="why-h">

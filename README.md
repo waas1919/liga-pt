@@ -8,8 +8,9 @@ jornada a jornada, estatísticas históricas da corrida ao título e um simulado
 A versão sempre atualizada está no site: https://waas1919.github.io/liga-pt/ (com um gráfico da
 probabilidade jornada a jornada). Para atualizar: `./atualizar.sh`, depois commit e push.
 
-Após a 14.ª jornada (14/12/2026): Porto 40 pts, Benfica 37, Sporting 30. Simulação: Porto 54%,
-**Benfica 41%**, Sporting 4%. Pelo histórico, a estimativa para o Benfica fica nos 17–27%.
+Após a 15.ª jornada (21/12/2026): Porto 43 pts, Benfica 40, Sporting 30 (com um jogo a menos). Simulação:
+Porto 57%, **Benfica 39%**, Sporting 4%. Os resultados de 19–21/12 entraram à mão em `data/manual/`
+(o football-data.co.uk ainda não os tinha); quando os publicar, os oficiais têm prioridade.
 
 Detalhes: [reports/estatisticas.md](reports/estatisticas.md).
 

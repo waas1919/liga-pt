@@ -82,9 +82,9 @@ def fit_logistic(X, y, iters=50, l2=1e-3):
 
 
 def current_state(con, team="Benfica"):
-    """Jornada atual (mínimo de jogos dos 3 grandes) e diferença de `team` para o líder."""
+    """Jornada atual (máximo de jogos dos 3 grandes; quem tiver jogos em atraso fica com menos) e diferença de `team` para o líder."""
     season = con.execute("SELECT MAX(season) FROM matches").fetchone()[0]
-    rnd = con.execute("SELECT MIN(mx) FROM (SELECT MAX(round) mx FROM standings WHERE season=? "
+    rnd = con.execute("SELECT MAX(mx) FROM (SELECT MAX(round) mx FROM standings WHERE season=? "
                       "AND team IN ('Benfica','Porto','Sporting') GROUP BY team)", (season,)).fetchone()[0]
     gap = con.execute("SELECT gap_to_leader FROM standings WHERE season=? AND round=? AND team=?",
                       (season, rnd, team)).fetchone()[0]
